@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:22:06+00:00",
+ "updated": "2026-11-29T14:24:45+00:00",
  "warnings": [],
  "items": [
   {
@@ -9590,39 +9590,6 @@
     "GW",
     "LISA",
     "data analysis"
-   ]
-  },
-  {
-   "id": "2511.23219",
-   "recid": "3087571",
-   "arxiv": "2511.23219",
-   "title": "Witten-O'Raifeartaigh potential revisited in the context of Warm Inflation",
-   "authors": [
-    "Suratna Das",
-    "Umang Kumar",
-    "Swagat S. Mishra",
-    "Varun Sahni"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph",
-    "hep-th"
-   ],
-   "abstract": "Warm Inflation is a scenario in which the inflaton field dissipates its energy during inflation to maintain a subdominant constant radiation bath. Two of its remarkable features are (i) inflation can be realized even by very steep potentials and (ii) such a scenario doesn't call for a separate post-inflation reheating phase. We exploit the first feature to show that Warm Inflation can successfully take place on the very steep left wing of the Witten-O'Raifeartaigh potential while remaining in excellent agreement with current cosmological data (joint analysis of Planck, ACT and DESI). The Witten-O'Raifeartaigh potential has a flatter right wing as well, which opens up the possibility of dark energy when the field rolls along this wing. However in order to successfully realize quintessential inflation one needs to (i) normalize the two wings of the Witten-O'Raifeartaigh potential differently in order to bridge between the two extreme energy scales of inflation and dark energy, (ii) allow the quintessence field to be dissipative, which is consistent with the presence of a dissipative term in warm inflation. The dissipative dynamics of the quintessence field is needed in order to sustain slow-roll in the right wing. With these modifications, we demonstrate that the Witten-O'Raifeartaigh potential can give rise to a unified model of warm inflation (on the left wing) and transient dark energy (on the right wing).",
-   "date": "2025-11-28",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Swampland"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
    ]
   },
   {
