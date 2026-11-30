@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:54:36+00:00",
+ "updated": "2026-11-30T22:57:03+00:00",
  "warnings": [],
  "items": [
   {
@@ -28,8 +28,7 @@
     }
    ],
    "tags": [
-    "data analysis",
-    "signals analysis"
+    "data analysis"
    ]
   },
   {
@@ -767,8 +766,7 @@
    "tags": [
     "GW",
     "LISA",
-    "data analysis",
-    "signals analysis"
+    "data analysis"
    ]
   },
   {
