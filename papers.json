@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:57:03+00:00",
+ "updated": "2026-11-30T22:59:36+00:00",
  "warnings": [],
  "items": [
   {
@@ -24,7 +24,7 @@
    "why": [
     {
      "kind": "cites",
-     "label": "The WDM time-frequency transform in gravitational-wave da…"
+     "label": "WDM II"
     }
    ],
    "tags": [
@@ -748,7 +748,7 @@
    "why": [
     {
      "kind": "cites",
-     "label": "The WDM time-frequency transform in gravitational-wave da…"
+     "label": "WDM II"
     },
     {
      "kind": "author",
