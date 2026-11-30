@@ -15,7 +15,8 @@
     {"label": "Palti swampland review", "recid": "1725205", "tags": ["swampland","strings"]},
     {"label": "GWTA", "recid": "1877713", "tags": ["GW","data analysis"]},
     {"label": "Rapid turn sugra", "recid": "1942221", "tags": ["inflation","strings"]},
-    {"label": "SGWBinner release", "recid": "1740929", "tags": ["GW","LISA","data analysis"]}
+    {"label": "SGWBinner release", "recid": "1740929", "tags": ["GW","LISA","data analysis"]},
+    {"label": "The WDM time-frequency transform in gravitational-wave da…", "recid": "3215045", "tags": ["data analysis","signals analysis"]}
   ],
   "authors": [
     {"label": "Ana Achucarro", "bai": "A.Achucarro.1", "tags": ["inflation","cosmology"]},
