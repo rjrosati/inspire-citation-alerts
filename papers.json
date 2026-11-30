@@ -1,7 +1,37 @@
 {
- "updated": "2026-11-30T17:10:31+00:00",
+ "updated": "2026-11-30T22:54:36+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2611.33215",
+   "recid": "3233797",
+   "arxiv": "2611.33215",
+   "title": "Modeling the LISA response in the time-frequency domain",
+   "authors": [
+    "Tomasz Kinowski",
+    "Christopher J. Moore"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "gr-qc",
+    "physics.ins-det"
+   ],
+   "abstract": "Time-frequency methods are a promising approach to LISA data analysis. This paper presents a model for the LISA response directly in the time-frequency domain using the Wilson-Daubechies-Meyer (WDM) transformation. The implementation is vectorized using JAX and can efficiently evaluate the response for batches of signals, achieving white-noise mismatches of $\\sim 10^{-9}$ compared to existing implementations of the LISA one-arm response. Our results demonstrate that the LISA response can be modeled accurately and efficiently in the time-frequency domain, providing an important component of an end-to-end time-frequency LISA analysis framework.",
+   "date": "2026-11-23",
+   "added": "2026-11-30T22:54:36+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "The WDM time-frequency transform in gravitational-wave da…"
+    }
+   ],
+   "tags": [
+    "data analysis",
+    "signals analysis"
+   ]
+  },
   {
    "id": "inspire:3234164",
    "recid": "3234164",
@@ -718,6 +748,10 @@
    "added": "2026-11-17T08:46:07+00:00",
    "why": [
     {
+     "kind": "cites",
+     "label": "The WDM time-frequency transform in gravitational-wave da…"
+    },
+    {
      "kind": "author",
      "label": "Quentin Baghi"
     },
@@ -733,7 +767,8 @@
    "tags": [
     "GW",
     "LISA",
-    "data analysis"
+    "data analysis",
+    "signals analysis"
    ]
   },
   {
