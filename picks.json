@@ -2,39 +2,6 @@
  "triaged_through": "2026-11-17T07:43:17+00:00",
  "items": [
   {
-   "id": "2611.21413",
-   "arxiv": "2611.21413",
-   "recid": null,
-   "title": "Non-Canonical Q-balls in Polyattractor Inflation Models",
-   "authors": [
-    "Kimberley Siret",
-    "Rhys Abercromby",
-    "Kit Lloyd-Stubbs",
-    "John McDonald"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "hep-ph",
-    "astro-ph.CO",
-    "hep-th"
-   ],
-   "abstract": "We show that Q-balls can exist in supergravity-based polyattractor inflation models that interpolate between $α$-attractor T-models and polynomial attractor models. We consider both the original polyattractor potential and a natural generalisation. We find that Q-balls solutions exist when the model deviates significantly from the T-model $α$-attractor, whereas in the T-model limit no Q-balls exist. These are non-canonical Q-balls due to the non-canonical kinetic term of the complex inflaton field. Such Q-balls could have significant cosmological consequences if they are produced at the end of inflation. In particular, if the global $\\mathrm{U}(1)$ symmetry of the supergravity-based polyattractor model is unbroken, the Q-balls can be absolutely stable and could account for dark matter.",
-   "date": "2026-11-16",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Q-ball solutions for the complex inflaton in supergravity polyattractor models with non-canonical kinetic terms; multifield-type supergravity inflation with dark-matter implications.",
-     "score": 2
-    }
-   ]
-  },
-  {
    "id": "2611.20919",
    "arxiv": "2611.20919",
    "recid": null,
@@ -130,42 +97,6 @@
      "kind": "agent",
      "label": "Injection-recovery analysis of superradiant cloud phase imprints in the LISA band for stellar-mass binaries; a LISA data-analysis component is a significant part.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2611.19293",
-   "arxiv": "2611.19293",
-   "recid": null,
-   "title": "Bayesian Time-Varying Spectral Estimation for LISA with P-Splines",
-   "authors": [
-    "Avi Vajpeyi",
-    "Giorgio Mentasti",
-    "Ollie Burke",
-    "Renate Meyer",
-    "Patricio Maturana-Russel",
-    "Quentin Baghi"
-   ],
-   "author_count": 6,
-   "collaborations": [],
-   "categories": [
-    "stat.ME",
-    "astro-ph.IM",
-    "gr-qc"
-   ],
-   "abstract": "We model the evolutionary spectrum of a slowly time-varying process by a linear combination of products of time- and frequency-dependent B-splines, placing a Gaussian tensor-product penalty prior on the coefficients. The posterior distribution is obtained by updating the prior using a Whittle-type likelihood approximation of the Wilson-Daubechies-Meyer time-frequency coefficients. Separate regularisation in time and frequency allows non-stationary spectral structure to be inferred. An adaptive coarse-grained likelihood reduces the computational cost while preserving fine resolution around sharp spectral features. We first validate the method using repeated simulations of a locally stationary process with known spectrum, showing lower reconstruction errors and narrower posterior intervals as the sample size increases. We then apply it to a year-long simulated LISA data set with stationary instrumental single link spectra, an evolving time-delay interferometry (TDI) response, and a modulated Galactic foreground. We compare a flexible total power spectral density (PSD) model with models incorporating progressively stronger physical information and examine both continuous and gapped observations. Allowing time variation substantially improves reconstruction relative to a stationary model, while incorporating physical information about the TDI response further improves recovery, particularly near its moving spectral features. The results illustrate the trade-off between spectral flexibility, physical assumptions, and posterior uncertainty in non-stationary LISA noise estimation.",
-   "date": "2026-11-14",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Bayesian P-spline estimation of time-varying LISA noise spectra with TDI response, gaps and foreground; directly core LISA noise modelling and data analysis.",
-     "score": 3
     }
    ]
   },
@@ -508,36 +439,6 @@
     {
      "kind": "agent",
      "label": "Bayesian GW inference across data gaps with abrupt PSD jumps in WDM domain, aimed at next-generation missions; a data-gap method that transfers to LISA-type analyses, though generic in target.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2609.37039",
-   "arxiv": "2609.37039",
-   "recid": null,
-   "title": "Beyond circular and equatorial orbits: Bayesian constraint on vector charge with the adiabatic inspirals of generic Kerr geodesics",
-   "authors": [
-    "Tieguang Zi",
-    "Genliang Li"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "gr-qc"
-   ],
-   "abstract": "Extreme-mass-ratio inspirals (EMRIs) offer a powerful probe of additional fundamental fields through their cumulative influence on gravitational-wave phases. However, modeling vector radiation from generic Kerr orbits requires the evolution of the Carter constant, which cannot be determined from energy and angular-momentum balance alone. Here we derive the orbit-averaged electromagnetic Carter-constant flux for eccentric and inclined, nonresonant Kerr geodesics, including sections at infinity and event horizon. Combining the gravitational and electromagnetic energy and angular-momentum fluxes, we construct generic adiabatic inspirals using a four-dimensional Chebyshev interpolation mathod. We incorporate the relativistic trajectories into the state of the art of FastEMRIWaveform package and perform Bayesian inference of vector charge carried by secondaries. Our analysis reveals substantial correlations between the charge and intrinsic source parameters, with vector charge constraints exhibiting a nonmonotonic dependence on orbital inclination. These results establish a framework for investigating additional vector-radiation channels in generic EMRIs and their implications for tests of gravity with future space-based gravitational wave observations.",
-   "date": "2026-09-29",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Bayesian inference of vector charge from adiabatic generic-Kerr EMRI inspirals with FastEMRIWaveform, a LISA-type forecast with a transferable inference framework.",
      "score": 2
     }
    ]
@@ -1832,43 +1733,6 @@
      "kind": "agent",
      "label": "Ekpyrotic cyclic model with a kinetically coupled entropy field, a multifield entropic mechanism setting n_s; not inflation, so adjacent only.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2609.05890",
-   "arxiv": "2609.05890",
-   "recid": null,
-   "title": "Self-supervised reconstruction of transients in data from space-borne gravitational-wave detectors",
-   "authors": [
-    "Yuxiang Xu",
-    "Minghui Du",
-    "Bo Liang",
-    "Zihao Xiao",
-    "Tianyu Zhao",
-    "Peng Xu"
-   ],
-   "author_count": 6,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.GA",
-    "astro-ph.IM",
-    "hep-ph"
-   ],
-   "abstract": "Space-based gravitational-wave (GW) data may contain transient signals whose waveform morphologies are not known in advance. Extracting these signals is important for characterizing new sources and mitigating instrumental anomalies. However, existing deep neural network (DNN)-based extraction approaches rely on clean training targets and waveform-class-specific examples, which may limit their applicability when the transient morphology is not specified in advance. This work develops a Noise2Noise (N2N)-inspired self-supervised framework that learns from noisy observations without clean training targets and requires no transient-specific waveform templates at inference. A single model trained on noisy massive black-hole binary (MBHB) observations provides high-overlap MBHB recovery and recovers the dominant morphologies of instrumental glitches and other GW transient signals such as cosmic string bursts in source-confused test data. Beyond waveform recovery, when independent information identifies a candidate transient as instrumental, its extracted waveform can be subtracted from the data without an anomaly-specific template. In a simulated continuous data stream, this procedure substantially suppresses the injected-anomaly power within the glitch-dominated frequency band. These results support the use of self-supervised extraction for initial waveform estimation of candidate transients with unknown morphologies, enabling subsequent characterization and, where appropriate, conditional subtraction of instrumental anomalies.",
-   "date": "2026-09-05",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Self-supervised Noise2Noise extraction of glitches and transients from space-borne GW data, with subtraction of instrumental anomalies; directly LISA data analysis.",
-     "score": 3
     }
    ]
   },
@@ -6540,36 +6404,6 @@
     {
      "kind": "agent",
      "label": "Forecasts LISA detectability of dark-matter subhalo wave-optics imprints on strongly lensed GWs, with a matched-filter significance analysis; a concrete LISA data-analysis forecast.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2606.21473",
-   "arxiv": "2606.21473",
-   "recid": null,
-   "title": "The WDM Time-Frequency Transform in Gravitational-Wave Data Analysis I: Formalism",
-   "authors": [
-    "Aaron Johnson",
-    "Katerina Chatziioannou",
-    "Jake Summers"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "gr-qc"
-   ],
-   "abstract": "For slowly-varying noise, time-frequency methods offer a natural middle ground between the efficiency of the frequency domain and the generality of the more expensive time domain. Despite growing adoption, such methods remain less well documented and less familiar in the gravitational-wave literature, compared to the ubiquitous frequency domain. Aimed at gravitational-wave analysts, in this paper we present a self-contained account of time-frequency methods, detail derivations for a specific basis, namely the Wilson-Daubechies-Meyer (WDM) basis, and share intuition and lessons learned. We document key concepts: the orthogonality and good time-frequency localization of the basis, the edge effects at the DC and Nyquist frequencies, the forward and inverse transforms and their practical implementation, and the noise covariance matrix and likelihood in the time-frequency domain.",
-   "date": "2026-06-19",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Documents the WDM time-frequency transform and noise likelihood for slowly varying noise, a method that transfers directly to LISA-style global-fit analysis.",
      "score": 2
     }
    ]
@@ -15455,40 +15289,6 @@
    ]
   },
   {
-   "id": "2611.17421",
-   "arxiv": "2611.17421",
-   "recid": null,
-   "title": "The Gravitational Wave Foreground from Galactic Cataclysmic Variables in LISA",
-   "authors": [
-    "Levi Schult",
-    "Alexander Criswell",
-    "Stephen R. Taylor",
-    "Katelyn Breivik"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.SR",
-    "astro-ph.GA",
-    "gr-qc"
-   ],
-   "abstract": "Electromagnetic observations have been the primary medium for studying cataclysmic variable (CV) systems, capitalizing on the invaluable opportunity they present to study binary stellar evolution and accretion. The launch of the Laser Interferometer Space Antenna (LISA) mission, however, will enable a multi-messenger perspective of the population. We extend previous work to explore the gravitational wave (GW) spectra sourced by a local and Galactic population of CVs. Using the Bayesian LISA Inference Package (BLIP), we simulate LISA data containing these CV populations to understand their impact and our ability to jointly model CV and double white dwarf (DWD) GW spectra. While we find that a local CV population has negligible effect on the LISA datastream, a Galactic CV population will have a signal-to-noise ratio of approximately 76, depending on the characteristics of the DWD population present, and will bias existing DWD spectral models if ignored. Current approaches struggle to accurately recover both populations' respective spectra, calling for the creation of multi-component spectral models that include GW contributions from both CVs and DWDs. These results point toward a promising future for the study of CVs with LISA.",
-   "date": "2026-11-12",
-   "added": "2026-11-16T17:06:26+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Simulates LISA data with BLIP to model the Galactic CV foreground jointly with double white dwarfs, showing spectral bias if ignored.",
-     "score": 3
-    }
-   ]
-  },
-  {
    "id": "2611.17411",
    "arxiv": "2611.17411",
    "recid": null,
@@ -15969,40 +15769,6 @@
      "kind": "agent",
      "label": "Computes PBH abundance and scalar-induced GW spectra from an inflation model with history-dependent dissipation; inflationary PBH/SIGW mechanism, though single-field, spanning LISA band.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2611.03911",
-   "arxiv": "2611.03911",
-   "recid": null,
-   "title": "Noisy pipelines II: Non-parametric Noise Inference for LISA",
-   "authors": [
-    "Charlie Hoy",
-    "Joseph Bayley",
-    "Ollie Burke",
-    "Laura K. Nuttall"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.HE",
-    "astro-ph.IM"
-   ],
-   "abstract": "The Laser Interferometer Space Antenna (LISA) is expected to observe gravitational-wave signals from massive black hole binaries, extreme mass ratio inspirals, and more. Despite the significant scientific potential, accurately extracting these signals from the data will only be possible if LISA's instrumental noise is understood: poor noise modelling will result in lost signals, biased parameter estimates, and incorrect astrophysical insights. Modelling LISA's instrumental noise is more challenging than its ground-based counterpart since the data is highly correlated, meaning that the noise covariance matrix can no longer be assumed diagonal in frequency and in the different data streams. In this work, we present an initial approach to perform non-parametric noise inference for LISA that requires no prior knowledge of the LISA observatory. By fitting the full noise covariance matrix with a combination of splines and inverse Lorentzians, we show that our model can estimate the power and cross spectral densities for LISA from 7 days of simulated noise-only data. We find that the median estimate from our non-parametric model whitens the data according to the expected unit normal distribution. We envision that our non-parametric model can be used as part of the global fit, as well as in combination with modelled approaches to identify, quantify, and constrain the frequency dependence of unknown noise artifacts.",
-   "date": "2026-11-02",
-   "added": "2026-11-16T17:07:46+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Develops non-parametric inference of the full LISA noise covariance matrix, usable within the global fit; directly core LISA noise modelling.",
-     "score": 3
     }
    ]
   },
@@ -16703,72 +16469,6 @@
      "kind": "agent",
      "label": "Shows prior volume effect from red-noise priors inflates the PTA GWB amplitude; stochastic-background analysis method insight transferable to LISA.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2610.28726",
-   "arxiv": "2610.28726",
-   "recid": null,
-   "title": "Noisy Pipelines I: An end-to-end pipeline to perform multivariate noise inference for LISA",
-   "authors": [
-    "Ollie Burke",
-    "Joseph Bayley",
-    "Charlie Hoy",
-    "Laura Nuttall"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.IM"
-   ],
-   "abstract": "Instrumental data from the Laser Interferometer Space Antenna (LISA) must be post-processed prior to any global-fit based analysis. For example, it is critical to filter, downsample, segment and window the data in order to perform inference of both the signal and noise parameters in the frequency domain. Each step alters the noise process, requiring a correction to the noise covariance matrix that describes the underlying data stream. We present $\\texttt{lisa-noise}$, a JAX-based noise inference pipeline that returns a spectral estimate of the noise process subject to post-processing effects. We fit splines to the underlying secondary noises and fit the full multivariate $3 \\times 3$ covariance matrix of the Michelson channels. We assume unequal and non-constant arm-lengths throughout. The drift of the zeros of the transfer functions, a non-stationary effect, is captured by averaging the transfer functions over a number of epochs within each segment. On 30 days of conditioned simulated data, a likelihood evaluation costs $3\\,$ms on a current laptop for a 7 day segment. A gradient-based fit from a tight prior recovers the injected spectra in a fraction of a second. A multi-start search over large priors $\\pm 10$ in $\\log_{10}$ centred on the simulated truth obtains a noise estimate consistent with the data, verified by Bayesian techniques. The fitted covariance whitens the conditioned data in every band and through every zero of the transfer functions, in a form that global-fit pipelines can use directly.",
-   "date": "2026-10-20",
-   "added": "2026-11-16T17:07:46+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Presents lisa-noise, JAX pipeline for multivariate noise inference with post-processing effects and unequal arms, for global fit; directly LISA noise modelling.",
-     "score": 3
-    }
-   ]
-  },
-  {
-   "id": "2610.27642",
-   "arxiv": "2610.27642",
-   "recid": null,
-   "title": "Untangling Extreme Mass Ratio Inspirals and Massive Black Hole Binaries in LISA Data",
-   "authors": [
-    "Rishav Agrawal",
-    "Clémence Allietta",
-    "Ollie Burke",
-    "Alvin J. K. Chua"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.IM"
-   ],
-   "abstract": "The Laser Interferometer Space Antenna (LISA) will observe sources in the millihertz regime, such as Galactic Binaries (GBs), Massive Black Hole Binaries (MBHBs), and Extreme Mass Ratio Inspirals (EMRIs), so its data stream will be a superposition of an unknown number of gravitational-wave sources. We consider the joint inference of various representative combinations of MBHB and EMRI signals in LISA data (with assumed instrumental noise and stochastic GB foreground). Our Bayesian analyses confirm the expectation of weak inter-source coupling between EMRIs, and between EMRIs and MBHBs, despite strong intra-source parameter correlations. Weak EMRI-MBHB coupling enables a hierarchically sequential approach to EMRI and MBHB inference, rather than fully joint inference. We further show that imperfect MBHB subtraction, arising from missing modes or overlapping MBHBs, has only a weak impact on EMRI inference. For multiple MBHBs, we mitigate inference errors through a joint MBHB fit. We demonstrate this strategy on simulated LISA data containing noise, three MBHBs, and three EMRIs, jointly fitting and subtracting the MBHBs before sequentially inferring the EMRIs - ultimately observing little to no bias on all recovered astrophysical parameters. The notions described throughout our work are highly relevant to informing optimal strategies for the global-fit-based pipelines that are currently being developed for LISA.",
-   "date": "2026-10-20",
-   "added": "2026-11-16T17:07:46+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Bayesian joint inference of EMRIs and massive black hole binaries in simulated LISA data, directly informing global-fit pipeline strategy.",
-     "score": 3
     }
    ]
   },
