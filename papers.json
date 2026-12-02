@@ -1,46 +1,7 @@
 {
- "updated": "2026-12-02T04:30:35+00:00",
+ "updated": "2026-12-02T04:33:08+00:00",
  "warnings": [],
  "items": [
-  {
-   "id": "2611.40150",
-   "recid": "3235704",
-   "arxiv": "2611.40150",
-   "title": "Measurement of the time-dependent $CP$ asymmetry in $B^0\\toρ^0γ$ decays",
-   "authors": [
-    "M. Abumusabh",
-    "I. Adachi",
-    "A. Aggarwal",
-    "H. Ahmed",
-    "Y. Ahn",
-    "H. Aihara",
-    "M. Akdag",
-    "N. Akopov"
-   ],
-   "author_count": 439,
-   "collaborations": [
-    "Belle-II",
-    "Belle"
-   ],
-   "categories": [
-    "hep-ex"
-   ],
-   "abstract": "We present a measurement of the time-dependent $CP$ asymmetry in $B^{0}\\rightarrowρ^{0}γ$ decays using a large data sample of $1.29\\times 10^9$$B\\overline{B}$ pairs collected by the Belle and Belle II experiments in $e^{+}e^{-}$ collisions at the $Υ(4S)$ resonance. We perform a simultaneous fit to the Belle and Belle II datasets and measure $CP$-violating parameters $C_{ργ}=0.59\\pm 0.23\\pm 0.05$ and $S_{ργ}=-0.86\\pm 0.51\\pm 0.12$. These are the most precise measurements to date of $CP$ violation in this radiative penguin decay. The measured values are consistent with expectations based on the Standard Model.",
-   "date": "2026-11-29",
-   "added": "2026-12-02T00:02:46+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Aaron D. Johnson"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "PTAs",
-    "data analysis"
-   ]
-  },
   {
    "id": "2611.33215",
    "recid": "3233797",
@@ -379,12 +340,17 @@
    "added": "2026-11-23T20:50:43+00:00",
    "why": [
     {
+     "kind": "cites",
+     "label": "TTL w/ signals"
+    },
+    {
      "kind": "author",
      "label": "Ollie Burke"
     }
    ],
    "tags": [
     "GW",
+    "L01",
     "LISA",
     "data analysis"
    ]
@@ -557,12 +523,17 @@
      "label": "SGWBinner release"
     },
     {
+     "kind": "cites",
+     "label": "TTL w/ signals"
+    },
+    {
      "kind": "author",
      "label": "Quentin Baghi"
     }
    ],
    "tags": [
     "GW",
+    "L01",
     "LISA",
     "data analysis"
    ]
