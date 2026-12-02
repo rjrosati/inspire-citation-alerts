@@ -1,7 +1,46 @@
 {
- "updated": "2026-11-30T22:59:36+00:00",
+ "updated": "2026-12-02T00:02:46+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2611.40150",
+   "recid": "3235704",
+   "arxiv": "2611.40150",
+   "title": "Measurement of the time-dependent $CP$ asymmetry in $B^0\\toρ^0γ$ decays",
+   "authors": [
+    "M. Abumusabh",
+    "I. Adachi",
+    "A. Aggarwal",
+    "H. Ahmed",
+    "Y. Ahn",
+    "H. Aihara",
+    "M. Akdag",
+    "N. Akopov"
+   ],
+   "author_count": 439,
+   "collaborations": [
+    "Belle-II",
+    "Belle"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "abstract": "We present a measurement of the time-dependent $CP$ asymmetry in $B^{0}\\rightarrowρ^{0}γ$ decays using a large data sample of $1.29\\times 10^9$$B\\overline{B}$ pairs collected by the Belle and Belle II experiments in $e^{+}e^{-}$ collisions at the $Υ(4S)$ resonance. We perform a simultaneous fit to the Belle and Belle II datasets and measure $CP$-violating parameters $C_{ργ}=0.59\\pm 0.23\\pm 0.05$ and $S_{ργ}=-0.86\\pm 0.51\\pm 0.12$. These are the most precise measurements to date of $CP$ violation in this radiative penguin decay. The measured values are consistent with expectations based on the Standard Model.",
+   "date": "2026-11-29",
+   "added": "2026-12-02T00:02:46+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Aaron D. Johnson"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "PTAs",
+    "data analysis"
+   ]
+  },
   {
    "id": "2611.33215",
    "recid": "3233797",
@@ -9594,35 +9633,6 @@
    "tags": [
     "strings",
     "swampland"
-   ]
-  },
-  {
-   "id": "inspire:3091559",
-   "recid": "3091559",
-   "arxiv": null,
-   "title": "Sky Localization of Massive Black Hole Binaries with LISA: Applying Coronagraphic Time-delay Interferometry to Low-latency Searches",
-   "authors": [
-    "R. Costa Barroso",
-    "Y. Lemière",
-    "F. Mauger",
-    "Q. Baghi"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [],
-   "abstract": "The Laser Interferometer Space Antenna (LISA) will be a space-borne gravitational wave (GW) detector to be launched in the next decade. Central to LISA data analysis is time-delay interferometry (TDI), a numerical procedure which drastically reduces otherwise overwhelming laser frequency noise. LISA data analysis is usually performed on subsets of TDI variables which form a basis e.g., Michelson variables $(X, Y, Z)$ or quasiorthogonal variables $(A, E, T)$. We investigate a less standard TDI variable, denoted $\\kappa$, which depends on time and two parameters $(\\beta, \\lambda)$. For any GW source located at sky position $(\\beta_\\star, \\lambda_\\star)$, $\\kappa$ has the singular property of canceling GW signal when $(\\beta, \\lambda)$ tend to $(\\beta_\\star, \\lambda_\\star)$, very much like a coronagraph. Thanks to this property, coronagraphic TDI has the potential to be an efficient model-agnostic method for sky localization of GW sources with LISA. These characteristics make it relevant for low-latency searches of sources with a high multi-messenger potential, such as Massive Black Hole Binaries (MBHBs). Building upon previous theoretical work, and a first assessment of the sky localization capabilities of $\\kappa$ in the current LISA configuration, we investigate a sky localization algorithm based on coronagraphic TDI. We discuss the results in the context of the accuracy required by facilities susceptible of detecting electromagnetic counterparts emitted by such sources.",
-   "date": "2025-12-01",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Quentin Baghi"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
    ]
   },
   {
