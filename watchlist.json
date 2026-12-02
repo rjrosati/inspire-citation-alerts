@@ -17,7 +17,8 @@
     {"label": "Rapid turn sugra", "recid": "1942221", "tags": ["inflation","strings"]},
     {"label": "SGWBinner release", "recid": "1740929", "tags": ["GW","LISA","data analysis"]},
     {"label": "WDM II", "recid": "3215045", "tags": ["data analysis"]},
-    {"label": "TDI w/o clocks", "recid": "2024755", "tags": ["LISA","L01"]}
+    {"label": "TDI w/o clocks", "recid": "2024755", "tags": ["LISA","L01"]},
+    {"label": "TTL w/ signals", "recid": "2850578", "tags": ["LISA","L01"]}
   ],
   "authors": [
     {"label": "Ana Achucarro", "bai": "A.Achucarro.1", "tags": ["inflation","cosmology"]},
