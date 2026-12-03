@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-02T04:33:08+00:00",
+ "updated": "2026-12-03T05:19:21+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2611.41749",
+   "recid": "3236136",
+   "arxiv": "2611.41749",
+   "title": "Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration",
+   "authors": [
+    "Zheng Wu",
+    "Manuel Piarulli",
+    "Sylvain Marsat",
+    "Nicola Tamanini"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "abstract": "We consider massive black hole (MBH) binary signals observed by the future space-borne gravitational wave detector LISA, and investigate binaries whose center-of-mass undergoes a small acceleration, assumed constant during detection, such as when it orbits a distant tertiary mass. The line-of-sight acceleration (LOSA) is incorporated as a new parameter that perturbs the IMRPhenomXHM waveform model. The LOSA most significantly modifies the wave phase in the low-frequency portion of the signal, so lower-mass MBH binaries ($10^4$--$10^5\\, M_\\odot$) with extended inspiral in the LISA band are the most effective targets for detecting this effect. Our Bayesian analysis reveals that LOSA measurement precision improves steadily for longer observational times in such low-mass systems, while high-mass systems ($10^7\\, M_\\odot$) are insensitive to the effect. We also show that neglecting a sufficiently strong LOSA could induce systematic biases in other waveform parameters, in particular the chirp mass and the mass ratio. Finally, we assess the validity of the constant LOSA approximation in realistic astrophysical scenarios and map the LOSA detectability to the mass-separation space of a possible nearby third body. The LOSA induced by a $10^8\\, M_\\odot$ MBH circumbinary companion at separations up to 1 pc could, for example, be detected in the signal of $10^4$--$10^5\\, M_\\odot$ MBH binaries. Our results establish the LOSA effect as a novel probe of MBH binary environments and as a possible mechanism to obtain information on MBH formation channels.",
+   "date": "2026-11-30",
+   "added": "2026-12-03T05:19:21+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "TDI w/o clocks"
+    }
+   ],
+   "tags": [
+    "L01",
+    "LISA"
+   ]
+  },
   {
    "id": "2611.33215",
    "recid": "3233797",
