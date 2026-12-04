@@ -1,7 +1,102 @@
 {
- "updated": "2026-12-03T05:19:21+00:00",
+ "updated": "2026-12-04T06:08:49+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.03307",
+   "recid": "3236920",
+   "arxiv": "2612.03307",
+   "title": "Normalized WDM Inference for Gravitational-Wave Data with Noise Power Jumps Across Gaps",
+   "authors": [
+    "Jian-Ming Yan",
+    "Zong-Kuan Guo"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "In the near future, space-based detectors will be able to track gravitational-wave signals for months or even years. During a long observation, a brief interruption can leave a gap between two stretches of data with different noise levels. The wavelet gap-filling method of Pearson and Cornish can accommodate gradual changes in noise power, but a large jump across a short gap can violate its assumption that the spectrum varies little within a wavelet pixel. Our earlier adaptive gap expanding method addresses this problem by widening the gap. However, the additional data discarded in this way sometimes can lose a lot of information. Here we show that a wavelet analysis can retain every measured sample on both sides of the gap when the same noise process persists through the interruption and only its overall amplitude changes. For a simulated binary with a gap just before merger, our analysis yields posteriors for the source parameters and noise powers that agree closely with those from an exact time-domain analysis.",
+   "date": "2026-12-02",
+   "added": "2026-12-04T06:08:49+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "WDM II"
+    }
+   ],
+   "tags": [
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.04133",
+   "recid": "3237073",
+   "arxiv": "2612.04133",
+   "title": "Event reconstruction of low-energy neutrino interactions in DUNE's Far Detectors",
+   "authors": [
+    "Saeed Abbaslu",
+    "Fatima Abd Alrahman",
+    "Adam Abed Abud",
+    "Roberto Acciarri",
+    "Mario Acero",
+    "Marcio Adames",
+    "George Adamov",
+    "Mark Adamowski"
+   ],
+   "author_count": 1316,
+   "collaborations": [
+    "DUNE"
+   ],
+   "categories": [
+    "hep-ex",
+    "physics.ins-det"
+   ],
+   "abstract": "The Deep Underground Neutrino Experiment (DUNE) will have unique capabilities to detect 4-70 MeV neutrinos from astrophysical sources such as core-collapse supernovae and the Sun, requiring dedicated reconstruction tools that accurately estimate the energy of short particle tracks in the presence of radioactive backgrounds. This paper presents the first end-to-end reconstruction pipeline for low-energy neutrino interactions in the DUNE Phase I far detector modules: Horizontal-Drift (HD) and Vertical-Drift (VD). We describe two complementary approaches: a near-threshold 3D-clustering method evaluated for 4-30 MeV and optimized for the 4-19 MeV solar neutrino range, and an adapted version of the Pandora multi-algorithm Time Projection Chamber (TPC) pattern recognition framework tailored for supernova neutrino energies up to 70 MeV. These methods address key challenges, including abundant radioactive backgrounds and the topological transition of electron interactions from point-like to track- and finally shower-like signatures, with shower dominance above the critical energy of 30.5 MeV. We demonstrate high electron detection efficiency and incorporate Convolutional Neural Networks for signal-background discrimination and vertex identification, and a Boosted Decision Tree for two-dimensional cluster merging. We discuss the challenges of full 3D vertex reconstruction, which requires matching charge and light signals, and project a vertex resolution of 5-7 mm and a drift-dependent TPC-PDS matching efficiency (fraction of events matched to a flash with a traceable signal contribution) averaging 66% for HD and 35% for VD. Using the near-threshold Selected Energy method (4-20 MeV) and the Pandora reconstruction assuming a perfect interaction time (30-70 MeV), we achieve neutrino energy resolutions of 14% and 17% for HD, and 18% and 17% for VD, respectively.",
+   "date": "2026-12-02",
+   "added": "2026-12-04T06:08:49+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Aaron D. Johnson"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "PTAs",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.02879",
+   "recid": "3236877",
+   "arxiv": "2612.02879",
+   "title": "Scale separation as a stability condition under a positive vacuum energy",
+   "authors": [
+    "Min-Seok Seo"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "In string model where a modulus slowly rolls down a positive potential, scale separation between the tower mass scale and the IR cutoff (Hubble parameter) provides a stability condition of the background. This arises from the fact that both the tower mass scale and the IR cutoff vary with the modulus, thus time. If the tower mass scale decreases faster than the IR cutoff as the modulus increases in time, scale separation will eventually break down, indicating that the background is unstable. In this case, the lifetime of the unstable background is enhanced compared to the prediction of the trans-Planckian censorship conjecture by a factor of $1/\\sqrt{ε_H}$, where $ε_H$ is a slow-roll parameter. We also note that the AdS distance conjecture applies to the stable background with respect to scale separation, and the instability condition is more or less consistent with that used to support the dS swampland conjecture, which combines the distance conjecture with the covariant entropy bound.",
+   "date": "2026-12-01",
+   "added": "2026-12-04T06:08:49+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2611.41749",
    "recid": "3236136",
@@ -9567,74 +9662,6 @@
     "GW",
     "LISA",
     "data analysis"
-   ]
-  },
-  {
-   "id": "2512.04199",
-   "recid": "3089324",
-   "arxiv": "2512.04199",
-   "title": "Primordial Black Holes from Inflation with a Spectator Field",
-   "authors": [
-    "Dario L. Lorenzoni",
-    "Sarah R. Geller",
-    "David I. Kaiser",
-    "Evan McDonough"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph",
-    "hep-th"
-   ],
-   "abstract": "How is the production of primordial black holes (PBHs) in single-field models of inflation impacted by the presence of additional scalar fields? We consider the effect of a spectator field - a free scalar field with sub-Hubble mass and no direct coupling to the inflaton and which makes a subdominant contribution to the total energy density - in the context of single-field models of inflation featuring a transient phase of ultra-slow-roll evolution. Despite the modest title, a spectator field can have a dramatic impact: the slow-roll evolution of the spectator prevents the combined inflaton-and-spectator system from entering into ultra-slow-roll, which naively might be expected to preclude the production of PBHs. However, we demonstrate that the growth of perturbations is maintained or enhanced by the spectator, through the rich interplay of curvature and isocurvature perturbations. We show in a model-independent way that the single-field phase of ultra-slow-roll is replaced by two turns in field space encompassing a phase of tachyonic instability for the isocurvature perturbations and a transfer of power from isocurvature to curvature modes. Furthermore, we highlight a degeneracy between the fine-tuning of the feature in the inflaton potential and the parameters of the spectator, leading to an overall resilience of model predictions to parameter variations. This makes it easier for the underlying PBH model to accommodate both high-precision cosmic microwave background constraints and production of PBHs in the asteroid-mass range.",
-   "date": "2025-12-03",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palma BH"
-    },
-    {
-     "kind": "author",
-     "label": "David Kaiser"
-    }
-   ],
-   "tags": [
-    "cosmology",
-    "inflation"
-   ]
-  },
-  {
-   "id": "2512.03645",
-   "recid": "3089017",
-   "arxiv": "2512.03645",
-   "title": "Gauge Symmetries, Contact Reduction, and Singular Field Theories",
-   "authors": [
-    "Callum Bell",
-    "David Sloan"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "hep-th",
-    "math-ph",
-    "math.MP"
-   ],
-   "abstract": "The symmetry reduction of dynamical systems that are invariant under changes of global scale is well-understood for classical theories of particles, and fields. The excision of the superfluous degree of freedom generating such rescalings leads to a dynamically-equivalent theory, which is frictional in nature. In this article, we extend the formalism to physical models, of both particles and fields, described by singular Lagrangians. In order to work with a finite-dimensional (velocity) phase space, our construction requires that we treat classical field theories within the De Donder-Weyl formalism, in which a multisymplectic structure is introduced on the first jets of the bundle of fields. The results obtained are subsequently applied to a number of physically-motivated examples, as well as a discussion presented on the implications of our work for classical General Relativity.",
-   "date": "2025-12-03",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
    ]
   },
   {
