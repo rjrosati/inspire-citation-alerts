@@ -1,6 +1,167 @@
 {
- "triaged_through": "2026-12-03T10:30:02+00:00",
+ "triaged_through": "2026-12-04T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.06190",
+   "arxiv": "2612.06190",
+   "recid": null,
+   "title": "Accelerating Bayesian inference of GWTC-4.0 with GPU-native samplers",
+   "authors": [
+    "Thomas C. K. Ng",
+    "Robin Chan",
+    "Thibeau Wouters",
+    "Metha Prathaban",
+    "Samson H. W. Leong",
+    "Ben Y. O. Xu",
+    "Charmaine Wong",
+    "Harsh Narola"
+   ],
+   "author_count": 16,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "Next-generation gravitational-wave observatories will detect orders of magnitude more signals than current detectors. At this scale, parameter estimation with existing pipelines would become a bottleneck, as it takes hours to days per event. One way to speed up these analyses is GPU-native sampling, which takes advantage of massively parallel hardware. Several such samplers have been developed, but mostly tested on simulated signals or selected events rather than on a full catalogue of real events. We test four of these samplers in Jim on 150 binary-black-hole events from GWTC-4.0, using the full likelihood with the precessing, higher-multipole waveform model IMRPhenomXPHM. We compare their results and speed with reference analyses by the widely used CPU pipeline Bilby-dynesty. Among the four samplers, a parallelised version of the Bilby-dynesty nested sampler agrees with the reference on every event and is an order of magnitude faster, running on one H100 GPU instead of 24 CPU cores. At this speed, all 150 events can be analysed within a week on a single H100 GPU. We also identify what limits the speedup for GPU-native samplers and how future samplers could overcome it. These results show that GPU-native sampling has moved from proof of concept to a validated tool that can analyse a real catalogue considerably faster than the CPU pipeline. This makes it a promising route to parameter estimation for next-generation observatories.",
+   "date": "2026-12-03",
+   "added": "2026-12-04T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Benchmarks GPU-native samplers on 150 GWTC-4.0 events; a sampler-methods study that could transfer to LISA analysis.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.05979",
+   "arxiv": "2612.05979",
+   "recid": null,
+   "title": "Coupling identifiability in cosmological collider physics: Tree protection and loop lifting",
+   "authors": [
+    "Dong Zhang"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "hep-th"
+   ],
+   "abstract": "Primordial correlations can reveal heavy-particle masses during inflation, but reconstructing their interactions also requires separating coupling changes from mass shifts. We identify a structural limitation of this reconstruction in a model with two heavy scalar fields. When the light-heavy mixing vector is an eigenvector of the heavy coupling matrix, mass refitting hides a particular coupling displacement through second order in the frequency separation. With both masses and two local contact backgrounds free, the weakest bispectrum response is cubic, compared with quadratic at generic couplings. Eliminating the heavy fields shows that the same compensation persists in every fixed pure-light tree correlator of the model. A closed heavy triangle directly probes the heavy combination unsourced by the light field. At a specified aligned baseline, it restores a quadratic minimum after the common fit. This power persists when the other terms of the weak coupling expansion are included at sufficiently small coupling. Three numerical tests support the hierarchy and its misalignment transition; the loop result remains stable to the first correction to the leading nonanalytic signal in the squeezed limit. The result explains why extending tree-level measurements can leave an interaction ambiguity that a quantum loop resolves at a lower order.",
+   "date": "2026-12-03",
+   "added": "2026-12-04T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Studies coupling identifiability in cosmological collider signals with two heavy scalars during inflation; adjacent heavy-field non-Gaussianity topic.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.05537",
+   "arxiv": "2612.05537",
+   "recid": null,
+   "title": "Inflationary dynamics in constrained Gaussian random potentials",
+   "authors": [
+    "Andrei V. Frolov",
+    "Guillermo F. Quispe Peña",
+    "José T. Gálvez Ghersi"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "While the inflationary paradigm is well supported by observations, little is known about the nature of the inflaton fields and their potential. Random potentials are often explored in the context of the string theory landscape, although sufficiently long inflationary stages are uncommon in unconstrained realizations. Motivated by the observational evidence for inflation, we construct constrained Gaussian random potentials containing long, winding valleys designed to support extended inflationary evolution. These valleys can accommodate long trajectories within bounded regions of field space without requiring comparably large net field displacements. We investigate the resulting inflationary dynamics and primordial perturbations across an ensemble of constrained random potentials, exploring how the underlying landscape influences the evolution of the fields and their fluctuations. A separate construction with a polynomial plateau illustrates how a shallow longitudinal profile can sustain prolonged inflation along a trajectory of sub-Planckian length. Our results provide a statistical framework for investigating the dynamics and primordial signatures of multifield inflation in constrained random landscapes.",
+   "date": "2026-12-03",
+   "added": "2026-12-04T10:30:02+00:00",
+   "tags": [
+    "inflation",
+    "landscape"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Builds constrained Gaussian random potentials with winding valleys and studies multifield inflationary dynamics and perturbations statistically; squarely core topic 2.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.05433",
+   "arxiv": "2612.05433",
+   "recid": null,
+   "title": "Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays",
+   "authors": [
+    "Kazuya Furusawa",
+    "Sachiko Kuroyanagi",
+    "Kiyotomo Ichiki"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "abstract": "Gravitational wave background (GWB) from supermassive black hole binaries (SMBHBs) is one of the most promising signals for detection with upcoming pulsar timing array (PTA) observations. In future PTA datasets from the Square Kilometre Array (SKA), multiple continuous gravitational waves (CGWs) from individually loud SMBHBs may coexist with the stochastic GWB. Since the presence of CGWs can bias parameter estimation of the stochastic GWB, the joint characterization of CGWs and the stochastic GWB is a key challenge for future PTA observations. However, this requires high-dimensional parameter estimation due to the large number of parameters in CGWs. In this paper, we propose a reduced-likelihood formulation for the simultaneous search based on the Fe-statistic, which models CGWs with only Earth term and the GWB, and enables efficient Bayesian inference. As a proof of concept, we first apply our method to simple mock datasets in which the CGW contains only the Earth term, and demonstrate that the likelihood can successfully distinguish a CGW from the GWB. We then analyze simulated datasets that include the pulsar term of the CGW and find that its contribution is largely absorbed into the noise component, resulting in a persistent parameter bias, particularly in the estimation of the GWB, even when a large number of pulsars are included. As a possible remedy, we propose adding a common uncorrelated red-noise component and find that doing so can mitigate the bias. Our results highlight that, although pulsar terms must be treated carefully in the simultaneous search, the Fe-statistic remains a computationally efficient and effective tool for future PTA analyses.",
+   "date": "2026-12-03",
+   "added": "2026-12-04T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Proposes Fe-statistic reduced likelihood to jointly separate continuous waves from stochastic background in future PTAs; transferable analysis method.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.04478",
+   "arxiv": "2612.04478",
+   "recid": null,
+   "title": "Gravitational Waves from an Early Matter Era: Into the Nonlinear Regime",
+   "authors": [
+    "Guillem Domènech",
+    "Nicholas Leister"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "An early matter-dominated era can produce abundant gravitational waves, especially once perturbations turn nonlinear. Existing estimates, from scalar-induced waves, the Zel'dovich approximation, and N-body simulations, are treated separately. We show they are the same source in different regimes: the spectrum is continuous and scales universally with amplitude at the nonlinear scale. Depending on the primordial spectrum, the first free-fall plunge or infall onto new halos dominates the nonlinear signal, explaining the slopes from simulations. Our work sets a benchmark for robust predictions.",
+   "date": "2026-12-02",
+   "added": "2026-12-04T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Unifies scalar-induced GWs from an early matter era into the nonlinear regime, adjacent to induced-GW topics, though without a LISA forecast.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.04153",
    "arxiv": "2612.04153",
@@ -162,67 +323,6 @@
      "kind": "agent",
      "label": "Computes spectral features and non-Gaussianity from massive inflaton modes in a rounded Starobinsky potential, an adjacent power-spectrum-features topic, though single-field.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.03307",
-   "arxiv": "2612.03307",
-   "recid": null,
-   "title": "Normalized WDM Inference for Gravitational-Wave Data with Noise Power Jumps Across Gaps",
-   "authors": [
-    "Jian-Ming Yan",
-    "Zong-Kuan Guo"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "gr-qc"
-   ],
-   "abstract": "In the near future, space-based detectors will be able to track gravitational-wave signals for months or even years. During a long observation, a brief interruption can leave a gap between two stretches of data with different noise levels. The wavelet gap-filling method of Pearson and Cornish can accommodate gradual changes in noise power, but a large jump across a short gap can violate its assumption that the spectrum varies little within a wavelet pixel. Our earlier adaptive gap expanding method addresses this problem by widening the gap. However, the additional data discarded in this way sometimes can lose a lot of information. Here we show that a wavelet analysis can retain every measured sample on both sides of the gap when the same noise process persists through the interruption and only its overall amplitude changes. For a simulated binary with a gap just before merger, our analysis yields posteriors for the source parameters and noise powers that agree closely with those from an exact time-domain analysis.",
-   "date": "2026-12-02",
-   "added": "2026-12-03T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Develops wavelet-domain inference handling noise power jumps across data gaps for space-based detectors, directly on LISA gap and noise methods.",
-     "score": 3
-    }
-   ]
-  },
-  {
-   "id": "2612.02879",
-   "arxiv": "2612.02879",
-   "recid": null,
-   "title": "Scale separation as a stability condition under a positive vacuum energy",
-   "authors": [
-    "Min-Seok Seo"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "In string model where a modulus slowly rolls down a positive potential, scale separation between the tower mass scale and the IR cutoff (Hubble parameter) provides a stability condition of the background. This arises from the fact that both the tower mass scale and the IR cutoff vary with the modulus, thus time. If the tower mass scale decreases faster than the IR cutoff as the modulus increases in time, scale separation will eventually break down, indicating that the background is unstable. In this case, the lifetime of the unstable background is enhanced compared to the prediction of the trans-Planckian censorship conjecture by a factor of $1/\\sqrt{ε_H}$, where $ε_H$ is a slow-roll parameter. We also note that the AdS distance conjecture applies to the stable background with respect to scale separation, and the instability condition is more or less consistent with that used to support the dS swampland conjecture, which combines the distance conjecture with the covariant entropy bound.",
-   "date": "2026-12-01",
-   "added": "2026-12-03T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "strings",
-    "swampland"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Shows scale separation as stability condition for a modulus rolling on a positive potential, linking TCC and dS swampland conjecture.",
-     "score": 3
     }
    ]
   },
