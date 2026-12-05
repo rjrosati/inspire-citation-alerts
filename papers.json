@@ -1,7 +1,135 @@
 {
- "updated": "2026-12-04T06:08:49+00:00",
+ "updated": "2026-12-05T14:32:27+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.05537",
+   "recid": "3237492",
+   "arxiv": "2612.05537",
+   "title": "Inflationary dynamics in constrained Gaussian random potentials",
+   "authors": [
+    "Andrei V. Frolov",
+    "Guillermo F. Quispe Peña",
+    "José T. Gálvez Ghersi"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "While the inflationary paradigm is well supported by observations, little is known about the nature of the inflaton fields and their potential. Random potentials are often explored in the context of the string theory landscape, although sufficiently long inflationary stages are uncommon in unconstrained realizations. Motivated by the observational evidence for inflation, we construct constrained Gaussian random potentials containing long, winding valleys designed to support extended inflationary evolution. These valleys can accommodate long trajectories within bounded regions of field space without requiring comparably large net field displacements. We investigate the resulting inflationary dynamics and primordial perturbations across an ensemble of constrained random potentials, exploring how the underlying landscape influences the evolution of the fields and their fluctuations. A separate construction with a polynomial plateau illustrates how a shallow longitudinal profile can sustain prolonged inflation along a trajectory of sub-Planckian length. Our results provide a statistical framework for investigating the dynamics and primordial signatures of multifield inflation in constrained random landscapes.",
+   "date": "2026-12-03",
+   "added": "2026-12-05T14:32:27+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Freivogel et al"
+    },
+    {
+     "kind": "cites",
+     "label": "MMPW"
+    }
+   ],
+   "tags": [
+    "inflation",
+    "landscape"
+   ]
+  },
+  {
+   "id": "2612.06295",
+   "recid": "3237584",
+   "arxiv": "2612.06295",
+   "title": "A Landscape from a Polytope: One Million Candidate de Sitter Vacua",
+   "authors": [
+    "Federico Compagnin",
+    "Nate MacFadden",
+    "Liam McAllister",
+    "Jakob Moritz",
+    "Richard Nally",
+    "Andreas Schachner"
+   ],
+   "author_count": 6,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions. First, we confront the issue of Dirac quantization of three-form flux, following an observation of Frey and Polchinski: in many cases, type IIB compactifications with odd-integer flux quanta are inconsistent, unless exotic orientifold planes cancel the anomaly. This mod 2 obstruction presents a significant restriction on the flux landscape. We overcome the obstruction in a novel way, by devising compensator bundles on seven-branes, whose twists cancel the anomaly induced by odd flux quanta. We then construct Calabi-Yau orientifolds and choose quantized fluxes whose anomalies we cancel with specific $\\mathrm{PSO}(8)$ compensator bundles on a divisor hosting four D7-branes and an O7-plane. Next, we present a new and more general ansatz for perturbatively flat vacua, which yields landscapes of nearly degenerate flux vacua whose observables exhibit microscopic relative spacing. Combining these tools, we construct configurations that each include a Klebanov-Strassler throat containing an anti-D3-brane. The supersymmetry-breaking energy of the anti-D3-brane, computed at leading order in $α'$, causes an uplift to a metastable de Sitter vacuum. The 't Hooft coupling $g_s M$, which measures control of the $α'$ expansion, is as large as $g_s M\\approx 3.45$ in our examples. This work provides a new foundation for part of the type IIB landscape.",
+   "date": "2026-12-03",
+   "added": "2026-12-05T14:32:27+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Liam McAllister"
+    }
+   ],
+   "tags": [
+    "inflation",
+    "strings"
+   ]
+  },
+  {
+   "id": "2612.04496",
+   "recid": "3237352",
+   "arxiv": "2612.04496",
+   "title": "Primordial Black Holes and Fading Dark Sector in the DESI Era",
+   "authors": [
+    "Luis A. Anchordoqui",
+    "Dieter Lüst"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "The dark dimension scenario connects the observed smallness of dark energy to the existence of a mesoscopic extra spatial dimension of micron size. Within this framework, the cosmological drift of a quintessence field dynamically expands the extra dimension, inducing an exponential coupling between dark matter and dark energy (a model dubbed the fading dark sector) that naturally accounts for the apparent phantom-like dark energy behavior favored by recent DESI observations. While Kaluza--Klein (KK) towers have been invoked as the primary dark matter candidates, herein we demonstrate that five-dimensional primordial black holes (PBHs) with Schwarzschild radii smaller than a micron offer a compelling alternative, because their four-dimensional Einstein-frame mass inherits a direct exponential coupling to the rolling radion. By considering a low reheating temperature of roughly $6~{\\rm MeV}$, thermal freeze-in of bulk graviton states is sufficiently suppressed so that PBHs dominate the dark matter abundance. We show that this PBH-quintessence coupled dark sector successfully reproduces DESI's fading dark matter cosmology without relying on rapid KK tower cascades, and remains fully consistent with all current astrophysical, cosmological, and short-range fifth-force bounds for a compactification radius of $R \\sim 0.1~μ{\\rm m}$.",
+   "date": "2026-12-02",
+   "added": "2026-12-05T14:32:27+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.04526",
+   "recid": "3237369",
+   "arxiv": "2612.04526",
+   "title": "Orbifolds and Non-perturbative Symmetry Points",
+   "authors": [
+    "Alberto Castellano",
+    "Shi Chen",
+    "Cumrun Vafa"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "We identify discrete gauge symmetries inherited by orbifold theories. Applying this to duality symmetries leads to a prediction for an inherited subgroup of the duality group of the quotient theory. This results in novel non-perturbative predictions for symmetry points of the moduli space and, in cases where a potential is generated, an identification of a subset of the critical points of the quantum-corrected potential. We test this idea against known examples and predict new critical points in string and M-theory constructions, including four-dimensional $\\mathcal{N}=1$ supersymmetric theories and non-supersymmetric compactifications on Riemann-flat manifolds in diverse dimensions.",
+   "date": "2026-12-02",
+   "added": "2026-12-05T14:32:27+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    },
+    {
+     "kind": "author",
+     "label": "Cumrun Vafa"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.03307",
    "recid": "3236920",
