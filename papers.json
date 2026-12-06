@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:32:27+00:00",
+ "updated": "2026-12-06T14:33:17+00:00",
  "warnings": [],
  "items": [
   {
@@ -9764,32 +9764,6 @@
    "tags": [
     "strings",
     "swampland"
-   ]
-  },
-  {
-   "id": "inspire:3188838",
-   "recid": "3188838",
-   "arxiv": null,
-   "title": "Stars, bubbles and black holes",
-   "authors": [
-    "Ana Alexandre"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [],
-   "abstract": "",
-   "date": "2025-12-05",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "SGWBinner release"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
    ]
   },
   {
