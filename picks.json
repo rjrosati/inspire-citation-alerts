@@ -1,5 +1,5 @@
 {
- "triaged_through": "2026-12-05T10:30:01+00:00",
+ "triaged_through": "2026-12-06T10:30:01+00:00",
  "items": [
   {
    "id": "2612.06190",
@@ -63,38 +63,6 @@
      "kind": "agent",
      "label": "Studies coupling identifiability in cosmological collider signals with two heavy scalars during inflation; adjacent heavy-field non-Gaussianity topic.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.05537",
-   "arxiv": "2612.05537",
-   "recid": null,
-   "title": "Inflationary dynamics in constrained Gaussian random potentials",
-   "authors": [
-    "Andrei V. Frolov",
-    "Guillermo F. Quispe Peña",
-    "José T. Gálvez Ghersi"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "hep-th"
-   ],
-   "abstract": "While the inflationary paradigm is well supported by observations, little is known about the nature of the inflaton fields and their potential. Random potentials are often explored in the context of the string theory landscape, although sufficiently long inflationary stages are uncommon in unconstrained realizations. Motivated by the observational evidence for inflation, we construct constrained Gaussian random potentials containing long, winding valleys designed to support extended inflationary evolution. These valleys can accommodate long trajectories within bounded regions of field space without requiring comparably large net field displacements. We investigate the resulting inflationary dynamics and primordial perturbations across an ensemble of constrained random potentials, exploring how the underlying landscape influences the evolution of the fields and their fluctuations. A separate construction with a polynomial plateau illustrates how a shallow longitudinal profile can sustain prolonged inflation along a trajectory of sub-Planckian length. Our results provide a statistical framework for investigating the dynamics and primordial signatures of multifield inflation in constrained random landscapes.",
-   "date": "2026-12-03",
-   "added": "2026-12-04T10:30:02+00:00",
-   "tags": [
-    "inflation",
-    "landscape"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Builds constrained Gaussian random potentials with winding valleys and studies multifield inflationary dynamics and perturbations statistically; squarely core topic 2.",
-     "score": 3
     }
    ]
   },
