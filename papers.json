@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-06T14:33:17+00:00",
+ "updated": "2026-12-07T17:18:22+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.06703",
+   "recid": "3237915",
+   "arxiv": "2612.06703",
+   "title": "Who Ordered Multiple Axions?",
+   "authors": [
+    "Dan Kondo",
+    "Hitoshi Murayama",
+    "Risshin Okabe",
+    "Shota Saito",
+    "Yu Watanabe",
+    "Masahito Yamazaki"
+   ],
+   "author_count": 6,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "When the Standard Model coupled to gravity is compactified on a circle, the radion potential can develop lower-dimensional vacua whose existence depends on the neutrino sector. Under the assumption that perturbatively stable non-supersymmetric anti-de Sitter (AdS) minima of the effective theory are inconsistent with quantum gravity, even if they are metastable, it has been argued that neutrinos should be Dirac. We show that, at the neutrino scale, this conclusion can be reversed by three to seven light bosonic degrees of freedom, such as the axions expected from string theory, unless $U(1)_{B-L}$ is an unbroken gauge symmetry. Two or more such light degrees of freedom are known to remove the AdS vacua at the neutrino scale for Majorana neutrinos. For Dirac neutrinos, on the other hand, AdS vacua exist for all neutrino masses with three to seven of them, even with periodic boundary conditions, and at least eight are needed to remove them once general $U(1)_{B-L}$ twisted boundary conditions are allowed. We also discuss an unbroken gauged $U(1)_{B-L}$, the heavier thresholds, cosmological hints of such axions, and neutrinoless double beta decay.",
+   "date": "2026-12-04",
+   "added": "2026-12-07T17:18:22+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    },
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.06443",
+   "recid": "3237945",
+   "arxiv": "2612.06443",
+   "title": "Wormholes as detectors in the $\\mathcal{N}=2$ axiverse",
+   "authors": [
+    "Fabio Apruzzi",
+    "Luca Martucci"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "We investigate the implications of the Imaginary Distance Bound (IDB) in four-dimensional $\\mathcal{N}=2$ axiverse models, exploring how axion wormholes with analytically extended Dirichlet boundary conditions can act as detectors of quantum gravity corrections. We first clarify how rational axion shifts survive at the quantum level as non-invertible symmetries, which underlie the fixed-charge spectral decomposition of the wormhole path integral. This sets the stage for formulating an Imaginary Wormhole Spectral Principle (IWSP), according to which this spectral decomposition encodes coarse-grained information about the fundamental instantons required by the IDB. Together, the IDB and the IWSP predict infinite towers of instanton corrections to the prepotential and require the corresponding instanton actions to remain non-negative throughout the enlarged quantum moduli space. We test these predictions in type IIA compactifications on Calabi--Yau threefolds and find that they hold in every model we consider. In particular, the instanton actions stay non-negative, and the bound is saturated only at infinite field distance.",
+   "date": "2026-12-03",
+   "added": "2026-12-07T17:18:22+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.05537",
    "recid": "3237492",
