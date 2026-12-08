@@ -1,6 +1,200 @@
 {
- "triaged_through": "2026-12-06T10:30:01+00:00",
+ "triaged_through": "2026-12-08T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.11696",
+   "arxiv": "2612.11696",
+   "recid": null,
+   "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
+   "authors": [
+    "Aurora Abbondanza",
+    "Arnab Dhani",
+    "Diganta Bandopadhyay",
+    "Lorenzo Pompili",
+    "Alessandra Buonanno",
+    "Jonathan Gair"
+   ],
+   "author_count": 6,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "The Laser Interferometer Space Antenna (LISA) will observe gravitational waves from massive black hole binaries (MBHBs) with signal-to-noise ratios (SNRs) up to $\\sim 10^4$. At such SNRs, modeling errors can bias the inferred parameters and compromise LISA's science goals. We study systematic biases in Bayesian parameter estimation of high-mass ($M \\sim 10^7 M_\\odot$), aligned-spin MBHBs, using noiseless injections and a time-domain LISA response. We consider two sources of error: waveform-model inaccuracy, using the difference between two quasicircular models (SEOBNRv5PHM and IMRPhenomTPHM) as a proxy, and missing physics, recovering eccentric SEOBNRv5EHM signals with the same model at zero eccentricity. We extend the analysis to a wider parameter space with a semianalytic likelihood optimization, giving the residual SNR ($ρ_{\\rm res}$), and a Fisher-matrix analysis, each validated against Bayesian results. Both sources of error can significantly bias intrinsic and extrinsic parameters and make the posterior favor the sky position reflected about the detector plane, misleading electromagnetic follow-up. Waveform-model differences leave a $ρ_{\\rm res}$ of up to 15% of the injected SNR (mass ratio $q=4$, large positive primary and negative secondary spin), and a wrong sky mode is selected in up to ~40% of the spin configurations. Neglecting an eccentricity of $e = 0.1$ at a reference frequency of $10^{-4}$ Hz already significantly biases the intrinsic parameters and makes the posterior marginally favor the reflected sky mode. At $e = 0.5$, the fractional residual SNR reaches $\\gtrsim 16$%, and for eccentricities between 0.01 and 0.5 the reflected sky mode is preferred in ~55% to over 80% of the configurations, depending on the spins. High-mass MBHBs require more accurate waveform models, the inclusion of eccentricity, and inference strategies that explore all sky modes.",
+   "date": "2026-12-07",
+   "added": "2026-12-08T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Studies waveform inaccuracy and missing eccentricity biasing LISA Bayesian inference of massive black hole binaries, including sky-mode issues; LISA inference-focused but waveform-systematics oriented.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.10554",
+   "arxiv": "2612.10554",
+   "recid": null,
+   "title": "The Trispectrum at the Cosmological Collider: Analytic Shapes and Planck Bounds",
+   "authors": [
+    "Taushif Ahmed",
+    "Sumit Banik",
+    "Syed Mehedi Hasan"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "The primordial trispectrum probes particle self-interactions during inflation. Using Feynman integration techniques, we compute the contact and exchange trispectra of quasi-single-field inflation, exact in the momenta, at the conformally coupled mass in the weak-mixing limit. We express both as multiple polylogarithms, with uniform transcendental weights set by the number of interactions that break conformal symmetry. Fitting the exact finite-mixing contact template to Planck data, we constrain the quartic self-coupling to $|λ|<0.13$ at $95\\%$ CL for $m=ρ=H$, about sixteen times tighter than the current bound. We estimate that cubic exchange relaxes this limit to $0.14$. Finally, we derive, for the first time, the ratio of the oscillation amplitude of the collapsed trispectrum to the square of the squeezed bispectrum, in closed form for any mixing.",
+   "date": "2026-12-07",
+   "added": "2026-12-08T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes exact quasi-single-field cosmological collider trispectra and fits Planck data; adjacent topic of multifield non-Gaussianity.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.07597",
+   "arxiv": "2612.07597",
+   "recid": null,
+   "title": "Limits and capabilities of time-domain Gaussianity testing in real gravitational-wave detector data",
+   "authors": [
+    "Ashish Thomas Mathew",
+    "Melissa Lopez",
+    "Sarah Caudill"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "gr-qc",
+    "stat.ME"
+   ],
+   "abstract": "In the coming years, gravitational-wave (GW) data analysis will continue to transform our understanding of astrophysics and cosmology as the LIGO-Virgo-KAGRA collaboration upgrades its current ground-based detectors. Nonetheless, the GW field will undergo a paradigm shift as we move from noise-dominated datasets to signal-dominated ones, as current detectors improve their sensitivity and new ones are added. To stress-test future data analysis algorithms, there is growing interest in constructing controlled datasets, known as mock data challenges (MDCs), as testbeds for the novel technologies being explored. Fully capturing the complexity of real detector data is challenging, as we need to include realistic examples of non-Gaussian transient burst noise, also known as glitches, by separating them from non-structured detector data. For its posterior inclusion in MDCs, real detector data must be characterized, which is computationally intensive. In this work, we systematically investigate the effectiveness and limitations of rapid, inexpensive statistical hypothesis testing in the time-amplitude domain using statistical tests of Gaussianity. In particular, we employ the Shapiro-Wilk, Anderson-Darling, Lilliefors, Jarque-Bera and D'Agostino-Pearson normal tests. We observe that the usefulness of Gaussianity testing as a data quality measure depends heavily on glitch morphology and its statistical characteristics. Future approaches to data quality could combine Gaussianity testing with other data characteristics.",
+   "date": "2026-12-04",
+   "added": "2026-12-08T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Tests Gaussianity statistics on real detector data for glitch characterisation in mock data challenges; ground-based, but noise-modelling methods could transfer to LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.06906",
+   "arxiv": "2612.06906",
+   "recid": null,
+   "title": "Can open EFT of inflation generate Supermassive primordial black holes?",
+   "authors": [
+    "Sayantan Choudhury",
+    "Soumen Das",
+    "Bharti Kaushik",
+    "Sudhakar Panda"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-ph",
+    "hep-th"
+   ],
+   "abstract": "A brief period of slow roll inflation can induce a large non-Gaussianity in the inflationary perturbations so that they can form primordial black holes (PBHs). Here we consider an open quantum system description of the inflaton perturbations within the Schwinger--Keldysh open effective field theory. In addition to the inflaton dynamics, the effect of an unobserved environment introduces an additional damping and a random noise to the mode function. The closed system is recovered, with identical sound speed, by erasing the environment. We investigate the effects of two templates, one normalised to a value of $10^{-5}$ (closed curve) and another normalised to $10^{-2}$ (open curve), each with their respective spectral peak at $k\\simeq1.7\\times10^{2}\\,\\mathrm{Mpc}^{-1}$. This is equivalent to SMBH seed masses of $10^{8}\\,M_\\odot$. We then compare these to the CMB, Lyman-$α$, COBE/FIRAS, FOSSIL, SKA and LISA data. The $μ$-distortion constraint currently represents the main probe and the mass range for the Little Red Dot most appropriately corresponds to this. Under Gaussian statistics, the power spectrum yields $\\log_{10}f_{\\rm PBH}\\simeq-62$, well beyond the detectable range. The Hawking lifetime of such black holes is of order $2\\times10^{91}$ years.",
+   "date": "2026-12-04",
+   "added": "2026-12-08T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Open EFT of inflation with reduced sound speed generating PBH-enhancing peaks, compared against constraints including LISA; adjacent PBH mechanism topic.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.06534",
+   "arxiv": "2612.06534",
+   "recid": null,
+   "title": "Quantum Memory and Classicality during Inflation",
+   "authors": [
+    "Kazuki Ikeda",
+    "Yaron Oz"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "quant-ph"
+   ],
+   "abstract": "We compare the evolution of inflationary states, entanglement preservation by their reduced dynamics, and the accuracy of stochastic descriptions using Gaussian quantum channels. In constant-turn de Sitter space, convergence to the coupled Bunch--Davies covariance coexists with persistent dependence of the channel on the preparation time, detectable by a fixed thermal input. The same mode mixing produces an exact asymptotic modulation law for the envelope of a localized curvature feature. Its relative amplitude is independent of the bare entropy mass, and we quantify its physical range of applicability. During a finite turn, the entropy mode retains entanglement with an isolated reference through an entanglement-breaking interval of the curvature channel. Subsequent recovery of curvature--reference entanglement establishes failure of completely positive divisibility. The continuously evolved curvature state loses purity throughout this recovery. The final joint output retains substantially more entanglement with the reference than either mode alone. In quantum stochastic inflation, a scalar approximation attains a prescribed accuracy before entanglement breaking in some regimes. In other regimes, explicit Gaussian probes show that the prescribed tolerance is not satisfied uniformly over the observation interval beginning at entanglement breaking.",
+   "date": "2026-12-03",
+   "added": "2026-12-08T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Studies entanglement and classicality in constant-turn de Sitter with entropy mode and finite turns; multifield turning dynamics but quantum-information focus.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.07044",
+   "arxiv": "2612.07044",
+   "recid": null,
+   "title": "An Efficient Hierarchical Search Pipeline for Galactic Double White Dwarf Signals in Simulated TianQin Data",
+   "authors": [
+    "Chang Xu",
+    "Yi-Ming Hu"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "abstract": "The large population of Galactic double white dwarf (DWD) binaries expected in TianQin's millihertz band will produce a dense foreground, complicating the identification and characterization of individual sources. To address this challenge, we develop and implement a two-stage hierarchical search pipeline. We evaluate its performance using one year of simulated TianQin data, assuming continuous observations, stationary Gaussian instrumental noise, first-generation time-delay interferometry, and approximately $2.6\\times10^{7}$ detached Galactic DWD signals. The pipeline combines a joint-channel matched-filter statistic with an accelerated coarse-grid search, local parameter refinement, and iterative signal subtraction. Heterodyne down-sampling, fast detector-response generation, and metric-based template placement enable computationally efficient searches across the nominal 0--10 mHz frequency band. The complete search takes approximately 160 minutes of wall-clock time, corresponding to 98.4 core-hours. Under a foreground-inclusive detectability criterion, one-to-one catalog matching yields a reliability of 91.6% and a completeness of 74.2% among detectable injections. These results demonstrate that the proposed pipeline achieves high reliability and substantial source recovery across a broad frequency range at moderate computational cost under idealized conditions.",
+   "date": "2026-12-03",
+   "added": "2026-12-08T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Hierarchical search and iterative subtraction pipeline for Galactic white dwarf binaries in simulated TianQin data with TDI; closely analogous to LISA global fit.",
+     "score": 3
+    }
+   ]
+  },
   {
    "id": "2612.06190",
    "arxiv": "2612.06190",
