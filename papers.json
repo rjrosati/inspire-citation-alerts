@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-07T17:18:22+00:00",
+ "updated": "2026-12-08T16:55:43+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.08404",
+   "recid": "3239042",
+   "arxiv": "2612.08404",
+   "title": "A new family and islands of 9d non-supersymmetric heterotic strings",
+   "authors": [
+    "Yuta Hamada"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "We study non-supersymmetric heterotic string theories in 9d whose internal $\\mathcal N=(0,1)$ SCFT is a product $V\\otimes\\mathcal W$ of a self-dual chiral spin CFT $V$ with $c=31/2$ and an $\\mathcal N=(1,1)$ SCFT $\\mathcal W$ with $(c_L,c_R)=(3/2,3/2)$. Using the classification of $V$ and the list of known $\\mathcal W$ theories, we identify previously unnoticed connected components of tree-level moduli space of the non-supersymmetric heterotic landscape. To be specific, we find one new family and $24$ isolated non-supersymmetric heterotic theories in 9d. All of them contain tachyons at the tree level.",
+   "date": "2026-12-04",
+   "added": "2026-12-08T16:55:43+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.06703",
    "recid": "3237915",
