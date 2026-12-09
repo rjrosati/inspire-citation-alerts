@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:55:43+00:00",
+ "updated": "2026-12-09T19:09:14+00:00",
  "warnings": [],
  "items": [
   {
@@ -9791,65 +9791,6 @@
     {
      "kind": "author",
      "label": "Cumrun Vafa"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.07929",
-   "recid": "3091060",
-   "arxiv": "2512.07929",
-   "title": "From Frame Covariance to the Swampland Distance Conjecture",
-   "authors": [
-    "Sotirios Karamitsos",
-    "Benjamin Muntz"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc"
-   ],
-   "abstract": "Field space geometry plays a central role within the Swampland Programme, most notably in the various Distance Conjectures. However, for gravitational EFTs, this geometry is not uniquely defined: one can cast the action in many synonymous descriptions related by Weyl transformations, in which the field space metric transforms non-trivially across conformal frames. This raises a crucial question of how we are meant to think of the field space metric in view of employing the Swampland Conjectures. In this work we resolve this ambiguity by developing a fully frame-covariant framework for studying gravitational EFTs. We show that all conformal frames arise as distinct foliations of a singular higher-dimensional auxiliary geometry. Applying ADM formalism to the augmented field space, it is clear how Weyl- and unit transformations can be understood from a geometric point of view. Using this framework, we revisit the Species Scale Distance Conjecture and Sharpened Distance Conjecture, and show how the bounds derive from universal properties of gravitational EFTs under Weyl transformations. This strongly suggests that aspects of these conjectures apply to a much broader class of scalar-tensor theories and are consequences of frame covariance, rather than constraints imposed by quantum gravity.",
-   "date": "2025-12-08",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.07922",
-   "recid": "3091140",
-   "arxiv": "2512.07922",
-   "title": "Beyond Extremality: Weak Gravity Conjecture Constraints on Gravitational Lensing in Gravity's Rainbow",
-   "authors": [
-    "Saeed Noori Gashti",
-    "Behnam Pourhassan",
-    "Izzet Sakallı"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "hep-th"
-   ],
-   "abstract": "We investigate the constraints imposed by the Weak Gravity Conjecture (WGC) on gravitational lensing in gravity's rainbow, focusing in particular on scenarios beyond extremality and on the interplay between the WGC and the Weak Cosmic Censorship Conjecture (WCCC) in the context of Reissner-Nordström-Anti-de Sitter black holes modified by rainbow gravity. Using topological methods, we first analyze the configuration of photon spheres and confirm that unstable circular photon spheres with topological charge $(ω= -1)$ exist outside the event horizon throughout the parameter space, thereby verifying the simultaneous validity of both the WGC and the WCCC. The rainbow functions $f(\\varepsilon)$ and $g(\\varepsilon)$, which encode Planck-scale corrections through the energy ratio $(\\varepsilon =E/E_P)$, modify both the spacetime metric and the extremality bound. We derive the corresponding modified extremal charge-to-mass ratio, $(q^2/m^2)>(Q^2/M^2)_{\\text{ext}}$, and show that gravity's rainbow offers a natural mechanism for reconciling these two fundamental conjectures. By applying the Gauss-Bonnet theorem in conjunction with Jacobi-Maupertuis optical geometry, we compute the weak deflection angles for both photons and massive particles to second order. The rainbow function $g(\\varepsilon)$ appears with powers $(g^{-2})$ and $(g^{-4})$, enhancing the deflection angle when $g(\\varepsilon)<1$, while $f(\\varepsilon)$ influences only the charge-dependent contributions. At extremality, the deflection angle becomes independent of $f(\\varepsilon)$, yielding a universal prediction that can be tested without specifying the form of the rainbow functions. We further find that super-extremal configurations exhibit stronger lensing effects than extremal black holes, suggesting a potential observational discriminator between WGC-satisfying naked singularities and WCCC-preserving black holes.",
-   "date": "2025-12-08",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
     }
    ],
    "tags": [
