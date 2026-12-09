@@ -1,6 +1,102 @@
 {
- "triaged_through": "2026-12-08T10:30:02+00:00",
+ "triaged_through": "2026-12-09T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.13688",
+   "arxiv": "2612.13688",
+   "recid": null,
+   "title": "Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA",
+   "authors": [
+    "Sylvain Marsat"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case, but poses stringent requirements on the accuracy of our approximate waveform models used in data analysis, in order to ensure that systematic errors do not bias these high-precision measurements. In this work, we explore the effect of waveform systematics on MBHBs in LISA, considering only the simple case of spin-aligned, quasi-circular systems, including a limited set of higher harmonics in the waveforms. We inject numerical relativity (NR) surrogate waveforms taken as a reference and recover with various state-of-the art Fourier-domain waveform templates.. We use both Bayesian parameter esimation and approximate estimations of the biases. Significant biases are found to be common with the waveform templates tested, with a strong dependency on total mass, heavier systems being more merger-dominated on top of having a higher signal-to-noise ratio. For a smaller set of high-mass systems with short merger-dominated signals, we also inject NR simulations and recover with an NR surrogate in the time domain; we obtain biases that are significantly reduced, but still non-negligible at the high-mass end of our test. We find that a mismatch-based approximate measure of the importance of biases to be typically pessimistic, but sometimes saturated. We highlight the interplay between systematics and multimodalities in the sky posteriors: systematic errors can reverse the hierarchy between modes in the sky, leading to biased posteriors favoring the wrong sky mode.",
+   "date": "2026-12-08",
+   "added": "2026-12-09T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Assesses waveform systematic biases for massive black hole binaries in LISA with Bayesian parameter estimation injections; LISA data-analysis relevant though waveform-focused.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.13345",
+   "arxiv": "2612.13345",
+   "recid": null,
+   "title": "Scalar-Induced Gravitational Waves in Full Numerical Relativity: Diagnostics and Gauge Dependence",
+   "authors": [
+    "Zhuan Ning",
+    "Xiang-Xi Zeng",
+    "Rong-Gen Cai",
+    "Shao-Jiang Wang"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "We develop a numerical-relativity framework for computing scalar-induced gravitational waves (SIGWs) in full general relativity (GR), without truncating the dynamics at a finite perturbative order. We evolve the Einstein equations coupled to a radiation fluid from superhorizon curvature perturbations through horizon reentry and fully nonlinear gravitational-wave generation. Focusing on Gaussian curvature perturbations with a lognormal power spectrum, we compare two methods of extracting the gravitational-wave signal in full numerical relativity: metric-perturbation extraction and direct transverse-traceless projection of the conformal trace-free extrinsic curvature. We also consider different gauge choices, including geodesic slicing and variants of $1 + \\log$ slicing with zero or nonzero shift. With suitably chosen $1 + \\log$ slicing and vanishing shift, the two extraction methods agree closely and recover the standard second-order prediction in the weak-amplitude limit. By contrast, geodesic slicing can produce large artificial enhancements. These comparisons support the robustness of the nonlinear spectral changes found in full GR. At fixed integrated amplitude, broadening the primordial spectrum reduces the contrast of higher acoustic resonances and weakens the dominant-peak suppression, while the suppression of integrated spectral power is much less sensitive to the width.",
+   "date": "2026-12-08",
+   "added": "2026-12-09T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Numerical-relativity computation of scalar-induced GWs from lognormal peaked spectra, studying gauge dependence; adjacent SIGW topic, no inflationary mechanism or LISA forecast.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.13329",
+   "arxiv": "2612.13329",
+   "recid": null,
+   "title": "Scalar-Induced Gravitational Waves in Full General Relativity",
+   "authors": [
+    "Zhuan Ning",
+    "Xiang-Xi Zeng",
+    "Rong-Gen Cai",
+    "Shao-Jiang Wang"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "Scalar-induced gravitational waves (SIGWs) arise from nonlinear interactions of primordial curvature perturbations, calling for a fully nonperturbative treatment at large amplitudes. For the first time, we use numerical-relativity simulations to calculate their spectra in full general relativity. For Gaussian curvature perturbations with a narrow lognormal power spectrum peaked at $k_\\star$ and with integrated amplitude $A_ζ$, the extracted spectra recover the standard second-order prediction at small amplitudes. At intermediate amplitudes ($A_ζ\\sim 10^{-3}$), the results reveal a multipeaked structure with higher acoustic resonances near $k_n/k_\\star \\simeq n/\\sqrt{3}$. This structure is potentially accessible to space-based interferometers and may provide a distinctive fingerprint of enhanced, narrowly peaked curvature perturbations. At larger amplitudes ($A_ζ\\sim 10^{-2}$), the integrated spectral power decreases by about $20\\%$ relative to second order, while the dominant peak is unexpectedly suppressed by about $50\\%$, which can bias the inferred primordial black-hole (PBH) abundance by several orders of magnitude. These findings underscore the necessity of full general relativity for modeling SIGWs from large curvature perturbations and inferring the abundance of associated PBHs.",
+   "date": "2026-12-08",
+   "added": "2026-12-09T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "First full-GR numerical computation of scalar-induced GWs from enhanced curvature perturbations, showing multipeaked spectra for space interferometers and PBH abundance bias.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.11696",
    "arxiv": "2612.11696",
