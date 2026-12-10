@@ -1,7 +1,116 @@
 {
- "updated": "2026-12-09T19:09:14+00:00",
+ "updated": "2026-12-10T21:03:16+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.15292",
+   "recid": "3240310",
+   "arxiv": "2612.15292",
+   "title": "Parameter Estimation of Compact Binary Coalescence Triggers with Sub-solar Mass Components in the Second Part of LIGO-Virgo-KAGRA's Fourth Observing Run",
+   "authors": [
+    "Andres Santiago Villares Guanga",
+    "Nelson Christensen",
+    "Neil Cornish",
+    "Florian Kühnel",
+    "Mairi Sakellariadou"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "The LIGO-Virgo-KAGRA collaboration has reported the results of its search for compact binary coalescence with sub-solar mass components in data from the second part of the fourth observing run O4b. No detection candidates were identified, but the three most significant triggers were reported. We present the results of Bayesian parameter inference on these triggers, together with a data quality study and a signal injection study. For one trigger (at 2024-12-29 13:52:36.83 UTC), the parameter estimation is consistent with a binary with a sub-solar mass secondary component of $m_2 \\sim 0.43 \\, M_\\odot$ and a primary component of $m_1 \\sim 1.13 \\, M_\\odot$. This trigger lies in good quality data, and its network signal-to-noise ratio is above the value of $\\sim 7.8$ that our injection study shows is needed to recover sub-solar mass parameters. For a second trigger, the parameter estimation did not recover results consistent with the search pipeline values, and the data show non-stationary noise features close to the merger time. The third trigger was observed with LIGO Livingston and Virgo but not with LIGO Hanford; Virgo has the largest signal-to-noise ratio. The antenna response of the detector network for the third trigger is examined at the sky position inferred from the parameter estimation. The combined analysis recovers the search pipeline parameter values, but the Virgo data alone give a different mass ratio and contain noise transients. The antenna response of the network does not explain the absence of a signal in LIGO Hanford, so we consider this third trigger more likely to be of instrumental origin. Our analysis has not raised the detection confidence for the first trigger, but we do produce parameter estimation results that are consistent with the results from the search pipeline.",
+   "date": "2026-12-09",
+   "added": "2026-12-10T21:03:16+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Neil Cornish"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.14786",
+   "recid": "3240262",
+   "arxiv": "2612.14786",
+   "title": "Study of $χ_{c1}(3872) \\to J/ψγ$ and search for $χ_{c1}(3872) \\to ψ(2S) γ$ at Belle and Belle II",
+   "authors": [
+    "M. Abumusabh",
+    "I. Adachi",
+    "A. Aggarwal",
+    "H. Ahmed",
+    "Y. Ahn",
+    "H. Aihara",
+    "M. Akdag",
+    "N. Akopov"
+   ],
+   "author_count": 404,
+   "collaborations": [
+    "Belle-II",
+    "Belle"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "abstract": "We report a study of the radiative decay $χ_{c1}(3872)\\to J/ψγ$ and a search for the $χ_{c1}(3872)\\to ψ(2S)γ$ transition in $B\\to χ_{c1}(3872)K$ decays, using data samples of $711$ fb$^{-1}$ and $491$ fb$^{-1}$ collected with the Belle and Belle II detectors, respectively, at the center-of-mass energy of the $Υ(4S)$ resonance. We observe the decay $χ_{c1}(3872)\\to J/ψγ$ in $B^+\\toχ_{c1}(3872)K^+$ decays with a significance of $8.7σ$, and find evidence for it in $B^0\\toχ_{c1}(3872)K^0$ decays with a significance of $4.3σ$. The corresponding product branching fractions are $\\mathcal{B}(B^+\\to χ_{c1}(3872)K^+)\\times\\mathcal{B}(χ_{c1}(3872)\\to J/ψγ)=(2.52\\pm0.34\\pm0.13)\\times10^{-6}$ and $\\mathcal{B}(B^0\\to χ_{c1}(3872)K^0)\\times\\mathcal{B}(χ_{c1}(3872)\\to J/ψγ)=(2.08\\pm0.60\\pm0.12)\\times10^{-6}$, where the first uncertainty is statistical and the second is systematic. No significant $χ_{c1}(3872)\\toψ(2S)γ$ signal is observed. We measure the ratio of branching fractions $R_K=\\mathcal{B}(B^0\\toχ_{c1}(3872)K^0)/\\mathcal{B}(B^+\\toχ_{c1}(3872)K^+)=0.83\\pm0.26(\\mathrm{stat})\\pm0.06(\\mathrm{syst})$, and set a $90\\%$ credible upper limit on the ratio $R_{ψγ}=\\mathcal{B}(χ_{c1}(3872)\\to ψ(2S)γ)/\\mathcal{B}(χ_{c1}(3872)\\to J/ψγ)<1.7$. The measured value of $R_K$ and the upper limit on $R_{ψγ}$ are consistent with an admixture of a compact charmonium and a $D^0 \\bar{D}^{*0}$ molecular component in the $χ_{c1}(3872)$. In addition, we find evidence for the decay $B^+\\toχ_{c2} K^+$ with $χ_{c2}\\to J/ψγ$, with a significance of $4.9σ$, and measure $\\mathcal{B}(B^+\\toχ_{c2} K^+)=(1.56\\pm0.29(\\mathrm{stat})\\pm0.18(\\mathrm{syst}))\\times10^{-5}$.",
+   "date": "2026-12-09",
+   "added": "2026-12-10T21:03:16+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Aaron D. Johnson"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "PTAs",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.15006",
+   "recid": "3240292",
+   "arxiv": "2612.15006",
+   "title": "Measurements of the branching fractions of $Ξ_c^0 \\to Ξ(1530)^- π^+$ and $Ξ_c^0 \\to Ξ(1530)^0 π^0$ at Belle and Belle II",
+   "authors": [
+    "M. Abumusabh",
+    "I. Adachi",
+    "A. Aggarwal",
+    "J.K. Ahn",
+    "Y. Ahn",
+    "H. Aihara",
+    "M. Akdag",
+    "N. Akopov"
+   ],
+   "author_count": 379,
+   "collaborations": [
+    "Belle-II"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "abstract": "We report the first observations of the Cabibbo-allowed decays $Ξ_c^0 \\to Ξ(1530)^- π^+$ and $Ξ_c^0 \\to Ξ(1530)^0 π^0$. The analysis uses data samples corresponding to integrated luminosities of 983 $\\mathrm{fb}^{-1}$ and 573 $\\mathrm{fb}^{-1}$ collected with the Belle and Belle II detectors, respectively, at the KEKB and SuperKEKB asymmetric-energy $e^+e^-$ colliders. We measure the branching-fraction ratios $\\mathcal{B}(Ξ_c^0 \\to Ξ(1530)^- π^+)/\\mathcal{B}(Ξ_c^0 \\to Ξ^- π^+) = (10.8 \\pm 0.8 \\pm 0.5)\\%$ and $\\mathcal{B}(Ξ_c^0 \\to Ξ(1530)^0 π^0)/\\mathcal{B}(Ξ_c^0 \\to Ξ^- π^+) = (5.8 \\pm 0.8 \\pm 0.4)\\%$. Using the world-average value of $\\mathcal{B}(Ξ_c^0 \\to Ξ^- π^+)$, we obtain the branching fractions $\\mathcal{B}(Ξ_c^0 \\to Ξ(1530)^- π^+) = (1.55 \\pm 0.12 \\pm 0.08 \\pm 0.30) \\times 10^{-3}$ and $\\mathcal{B}(Ξ_c^0 \\to Ξ(1530)^0 π^0) = (8.2 \\pm 1.2 \\pm 0.6 \\pm 1.6) \\times 10^{-4}$. The first and second uncertainties are statistical and systematic, respectively, while the third arises from the uncertainty in $\\mathcal{B}(Ξ_c^0 \\to Ξ^- π^+)$. The branching fraction for the charged mode is approximately twice that for the neutral mode, in agreement with the expectation based on approximate isospin symmetry.",
+   "date": "2026-12-09",
+   "added": "2026-12-10T21:03:16+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Aaron D. Johnson"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "PTAs",
+    "data analysis"
+   ]
+  },
   {
    "id": "2612.08404",
    "recid": "3239042",
@@ -9730,67 +9839,6 @@
     {
      "kind": "cites",
      "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.08521",
-   "recid": "3091121",
-   "arxiv": "2512.08521",
-   "title": "Time-Averaged Template for Stochastic Gravitational-Wave Background Detection in Space-Based Interferometers",
-   "authors": [
-    "Jing-yi Wu",
-    "Yong Tang"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "astro-ph.IM"
-   ],
-   "abstract": "Stochastic gravitational-wave background (SGWB) poses significant challenges for data analysis and parameter inference in future space-based gravitational-wave missions, such as LISA and Taiji, as it appears as an additional stochastic component along with instrumental noise. Previous studies have developed various approaches to distinguish the SGWB from instrumental noise, often under simplified assumptions such as static or equal-arm configurations. However, in realistic scenarios, time-varying arm-lengths introduce additional complexities that require careful modeling. In this work, we investigate the impact of template construction on SGWB parameter estimation under realistic orbital configurations. Using the simulated SGWB signals and dominant instrumental noise sources, we compare three template strategies: time-averaged template constructed from segmented data, equal-arm template, and a template treating the arm-lengths as a free parameter. Our results show that the time-averaged template yield improves parameter estimation accuracy under time-varying arm-lengths, whereas introducing the effective arm-length as a free parameter increases estimation uncertainty. These findings highlight the importance of realistic template construction for high-precision SGWB analysis in future space-based missions.",
-   "date": "2025-12-09",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "SGWBinner release"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "2512.09052",
-   "recid": "3091817",
-   "arxiv": "2512.09052",
-   "title": "Neutrinos, B-L Symmetry and the Dark Dimension",
-   "authors": [
-    "Miguel Montero",
-    "Cumrun Vafa",
-    "Irene Valenzuela"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "hep-ph"
-   ],
-   "abstract": "We consider realizations of a gauged B-L symmetry in the context of the Dark Dimension scenario, where the SM lives on a codimension one brane in 5d spacetime. The B-L can naturally be a bulk gauge symmetery leading to a global symmetry on the SM brane, and have its gauge anomaly canceled by charged bulk modes. This naturally leads to the existence of 3 right-handed neutrinos propagating in the dark dimension. Allowing for spontaneous breaking of B-L in the bulk results in a massive gauge field with a very weak coupling $g_{B-L}\\sim 10^{-10}$; for instance, B-L breaking at the weak scale gives $m_{B-L}\\sim 100$ GeV, which is allowed by current bounds, as is a wide range of other values of the B-L breaking scale. The bulk sterile neutrinos are expected to have a mass of the order of the B-L breaking scale. Once the full Kaluza-Klein tower of bulk neutrinos is taken into account, the active neutrino masses turn out to be insensitive to the sterile neutrino mass, and reproduce the original Dark Dimension estimate $m_ν\\sim y^2\\langle H\\rangle^2/M_5$, which leads to the observed neutrino mass scale for Yukawa couplings $y\\sim 10^{-3}$.",
-   "date": "2025-12-09",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Cumrun Vafa"
     }
    ],
    "tags": [
