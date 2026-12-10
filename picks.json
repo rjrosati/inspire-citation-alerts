@@ -1,6 +1,37 @@
 {
- "triaged_through": "2026-12-09T10:30:02+00:00",
+ "triaged_through": "2026-12-10T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.13826",
+   "arxiv": "2612.13826",
+   "recid": null,
+   "title": "Bootstrapping the leading scalar bispectrum from flat-space amplitudes in Horndeski power-law inflation",
+   "authors": [
+    "Yulia A. Ageeva",
+    "Maxim A. Stepanov"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "To what extent can primordial non-Gaussianity be reconstructed from flat-space scattering amplitudes? We address this question within the boostless cosmological bootstrap for power-law inflation in cubic Horndeski gravity. Although the leading total-energy singularity and soft consistency relations do not generally determine the bispectrum uniquely, we show that the background dynamics isolate a single cubic interaction enhanced in the small-sound-speed regime. Its derivative structure fixes the momentum dependence, while a single flat-space amplitude determines the overall normalization. The EFT analysis singles out a unique enhanced momentum structure, whose coefficient is subsequently fixed by the flat-space amplitude limit. This allows us to reconstruct the leading scalar bispectrum without evaluating the full set of cosmological time integrals. Our predictions agree with existing direct calculations, illustrating how effective field theory and the cosmological bootstrap can jointly constrain primordial non-Gaussianity beyond the total-energy limit.",
+   "date": "2026-12-08",
+   "added": "2026-12-10T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Bootstraps scalar bispectrum with small sound speed in Horndeski power-law inflation; primordial non-Gaussianity, single-field though.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.13688",
    "arxiv": "2612.13688",
