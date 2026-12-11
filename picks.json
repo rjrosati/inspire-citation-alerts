@@ -1,6 +1,98 @@
 {
- "triaged_through": "2026-12-10T10:30:02+00:00",
+ "triaged_through": "2026-12-11T10:30:01+00:00",
  "items": [
+  {
+   "id": "2612.17280",
+   "arxiv": "2612.17280",
+   "recid": null,
+   "title": "Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty",
+   "authors": [
+    "Diego Rios",
+    "William H. Kinney"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "abstract": "We present Fisher matrix forecasts for DECIGO parameter reconstruction of stochastic gravitational wave backgrounds from first-order phase transitions, scalar-induced gravitational waves, and cosmic strings. For each source, we compare instrument-only forecasts with forecasts that include a binary-neutron-star foreground and its correlated contribution to the cross-correlation variance, and we separately assess the effects that arise from marginalizing over the foreground's local merger rate density $R_0$. This decomposition allows us to isolate the loss of sensitivity caused by the foreground's presence from the additional degradation in parameter precision that arises when its normalization is unknown and must be jointly fitted. Across all benchmarks normalized to a signal-to-noise ratio of $ρ=10$ in the absence of any foreground, including the binary-neutron-star foreground reduces the signal-to-noise ratio substantially. The penalty from marginalizing over $R_0$ is however strongly source-dependent. These results show that comparable detection significance need not imply comparable parameter precision, as the impact of the foreground uncertainty on source reconstruction depends strongly on spectral morphology and characteristic frequency, and must therefore be assessed on a source-by-source basis.",
+   "date": "2026-12-10",
+   "added": "2026-12-11T10:30:01+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Fisher forecasts for reconstructing cosmological SGWBs under astrophysical foreground uncertainty with DECIGO; transferable to LISA foreground separation, but not LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.16172",
+   "arxiv": "2612.16172",
+   "recid": null,
+   "title": "Extending Pretrained Gravitational-Wave Inference to Higher-Dimensional Parameter Spaces",
+   "authors": [
+    "Qianyun Yun",
+    "Wenbiao Han",
+    "Haiguang Xu"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "Neural posterior estimation (NPE) enables rapid gravitational-wave inference, but extending pretrained models to additional physical parameters typically requires retraining. We introduce a physics-gated low-rank adaptation method that extends a pretrained DINGO model from $D$ to $(D+1)$ dimensions while keeping the original network frozen. With less than $0.05\\%$ of the original model's parameters trainable, the method constructs a joint posterior over the original and additional parameters. We test the method on two beyond-general-relativity waveform extensions: a theory-independent $-1\\mathrm{PN}$ phase deformation and modified dispersion. We validate the method using simulated injections and public O4 gravitational-wave events. This approach efficiently extends NPE models to new physical parameters and marks a practical step toward a foundation-model paradigm for gravitational-wave inference.",
+   "date": "2026-12-10",
+   "added": "2026-12-11T10:30:01+00:00",
+   "tags": [
+    "GW",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Extends pretrained neural posterior estimation (DINGO) to extra parameters via low-rank adaptation; ground-based focus, but simulation-based inference method could transfer.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.15862",
+   "arxiv": "2612.15862",
+   "recid": null,
+   "title": "Supersymmetric Edges and Their de Sitter Reflections",
+   "authors": [
+    "Omer Guleryuz"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "When supersymmetry is restored at nonzero gravitino mass, the limiting AdS curvature fixes the de Sitter energy scale of the reflected theory under the goldstino-metric involution of four-dimensional $\\mathcal N=1$ supergravity. We ask which spectral and dynamical properties survive the reflection; the answer depends on how the supersymmetric edge is approached. At finite field distance, an exact minimax criterion determines whether a path in the leading two-field KKLT--KPV model can reach the edge while both goldstino metrics remain positive, and adiabatic and fixed-volume reductions can each miss such a path. Among more than a million type~IIB de Sitter candidates from a single polytope, 307,771 classified local minima admit AdS images, and every image violates the Breitenlohner--Freedman bound in all closed-string moduli. This is no artifact of near-Minkowski tuning: in units set by the negative visible-sector potential, the lightest squared modulus mass exceeds the ceiling for a stable pair by more than a factor of seven. At infinite distance and constant gravitino mass, the restoration rate sets the slope of a reflected inflationary plateau, giving $α_{\\rm eff}=1/4$ for a warped anti-brane uplift on the volume modulus. Four reflected BPS walls of the seven-chiral $S^7$ truncation yield accelerating cosmologies with growing scalar modes missed by the first-order flows. Along each wall, the classical apparent-horizon entropy equals twice the holographic $F$-function of the AdS parent, so the decrease of $F$ towards the infrared becomes the growth of horizon entropy. On the $\\mathcal N=2$ wall, the entropy grows by a factor of $3\\sqrt3/4$, the large-$N$ ratio $F_{\\rm UV}/F_{\\rm IR}$ obtained by supersymmetric localization.",
+   "date": "2026-12-09",
+   "added": "2026-12-11T10:30:01+00:00",
+   "tags": [
+    "cosmology",
+    "strings"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Studies de Sitter reflections of KKLT-type supergravity two-field models, with inflationary plateau slope and accelerating cosmologies; string cosmology with some multifield content.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.13826",
    "arxiv": "2612.13826",
