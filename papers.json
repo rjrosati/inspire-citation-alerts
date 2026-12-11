@@ -1,7 +1,101 @@
 {
- "updated": "2026-12-10T21:03:16+00:00",
+ "updated": "2026-12-11T22:09:35+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.16426",
+   "recid": "3241020",
+   "arxiv": "2612.16426",
+   "title": "Zeros of Higher-Derivative Pion Amplitudes: Hidden in Plane Site",
+   "authors": [
+    "Călin Mihai Ghizdaveţ",
+    "Diederik Roest",
+    "Tonnis ter Veldhuis",
+    "Tianzhi Wang"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "Tree-level partial amplitudes of the nonlinear sigma model vanish on special kinematic loci at arbitrary multiplicity, a phenomenon dubbed Hidden Zeros. While obscured in the conventional approach to amplitudes, as it requires collaboration between Feynman diagrams, a covariant formulation in terms of Maurer-Cartan forms makes these zeros manifest diagram by diagram. In this work, we extend this approach to higher-derivative pion interactions. We show how all higher-order operators built entirely from Maurer-Cartan forms can be represented by chord diagrams, and prove that the connected subset represents operators that are compatible with Hidden Zeros at arbitrary multiplicity. When including covariant derivatives, operators are represented by generalized chord diagrams, and we outline the conditions under which these are Hidden-Zero-compatible at arbitrary multiplicity. Using this chord-based approach, we identify the explicit Hidden-Zero-compatible directions among independent single-trace operators, and find 1 out of 2 at $\\mathcal O(p^4)$, 4 out of 7 at $\\mathcal O(p^6)$, 17 out of 42 at $\\mathcal O(p^8)$ and 155 out of 408 at $\\mathcal O(p^{10})$. This underlines how Hidden Zeros define a special property that is only compatible with a subset of soft interactions.",
+   "date": "2026-12-10",
+   "added": "2026-12-11T22:09:35+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Diederik Roest"
+    }
+   ],
+   "tags": [
+    "cosmology",
+    "inflation"
+   ]
+  },
+  {
+   "id": "2612.16870",
+   "recid": "3241096",
+   "arxiv": "2612.16870",
+   "title": "Joint multi-messenger inference of double white dwarfs with LISA",
+   "authors": [
+    "Nina Kunert",
+    "Alexander W. Criswell",
+    "Astrid Lamberts",
+    "Alice Perego"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "Double white dwarfs are persistent multi-messenger sources, emitting millihertz gravitational waves (GWs) detectable by the Laser Interferometer Space Antenna (LISA), while their light curves can show eclipses and out-of-eclipse modulations. Both signals share a common orbital clock, yet they have been analyzed separately. We investigate how the two messengers complement each other in constraining binary properties. We present a joint Bayesian framework that models both signals using a single set of physical parameters and a shared, evolving orbital phase. We apply it to simulated observations of four known binaries with different photometric signatures and GW signal-to-noise ratios. Joint inference improves constraints on chirp mass and distance for all four binaries, with a gain that depends on photometric baseline and signatures. With one year of photometry, the joint analysis measures the chirp mass of the totally eclipsing system to $0.2\\,\\%$, a factor of $2.4$ more precise than an independent combination of the two messengers, owing to their shared orbital clock. For the non-eclipsing binary, neither messenger constrains the chirp mass, inclination, and distance. Only joint inference does, up to three times tighter than either alone. For an eclipsing source below LISA's detection threshold, joint inference reduces chirp-mass uncertainty from $10$ to $6\\,\\%$, suggesting that electromagnetic counterparts could enable parameter estimation for sub-threshold binaries. For a binary with two hot components, the GW distance breaks the temperature-distance degeneracy of single-band photometry without mass-radius relations, constraining the distance to $1.6\\,\\%$ and the temperatures to $5$--$6\\,\\%$. Our framework shows how photometric strategy shapes joint precision and guides LISA follow-up, highlighting the value of combining GW and electromagnetic data to characterize compact binaries.",
+   "date": "2026-12-10",
+   "added": "2026-12-11T22:09:35+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Alexander Criswell"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "PTAs",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.15655",
+   "recid": "3240835",
+   "arxiv": "2612.15655",
+   "title": "The Cost of Small Numbers: Naturalness, Arithmetic, and Tame Geometry",
+   "authors": [
+    "Thomas W. Grimm"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "hep-ph",
+    "math-ph",
+    "math.MP",
+    "math.NT"
+   ],
+   "abstract": "Naturalness is usually formulated by continuously varying microscopic parameters. In many effective theories, however, microscopic data are quantized, and low-energy couplings are values of structured, often transcendental, functions. We propose the notion of arithmetic naturalness, which relates the smallness of a coupling to the arithmetic size, or height, of the discrete data needed to produce it. Tame geometry, particularly sharp o-minimality, controls the complexity of the coupling functions. We identify special loci where the couplings and their scalar derivatives obey additional algebraic relations. For inputs of height at most $Q$, we obtain a sparsity bound of $C(\\log Q)^A$ on the number of distinct background field values where a coupling vanishes away from special loci. In effective theories arising in quantum gravity, a coupling can become very small near an infinite-distance boundary at the cost of a lower cutoff. We conjecture that at each fixed minimum cutoff the same sparsity persists for ultra-small nonzero couplings outside shrinking neighborhoods of special loci. We illustrate these ideas in string compactifications by varying both the quantized fluxes and the discrete data that define the compactification geometry. Finally, we comment on the possible implications of combining the sparsity conjecture with the observed smallness of the cosmological constant.",
+   "date": "2026-12-09",
+   "added": "2026-12-11T22:09:35+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.15292",
    "recid": "3240310",
