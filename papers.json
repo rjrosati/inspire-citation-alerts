@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:09:35+00:00",
+ "updated": "2026-12-12T20:53:46+00:00",
  "warnings": [],
  "items": [
   {
@@ -9878,66 +9878,6 @@
    "tags": [
     "cosmology",
     "inflation"
-   ]
-  },
-  {
-   "id": "2512.10381",
-   "recid": "3092184",
-   "arxiv": "2512.10381",
-   "title": "5D Rotating Black Holes as dark matter in Dark Dimension Scenario: Hawking Radiation versus the Memory Burden Effect",
-   "authors": [
-    "George K. Leontaris",
-    "George Prampromis"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "This work explores the possibility that five-dimensional primordial rotating black holes could account for all, or a significant portion, of the dark matter in our universe. Our analysis is performed within the context of the ``dark dimension'' scenario, a theoretical consequence of the Swampland Program that predicts a single micron-scale extra dimension to explain the observed value of dark energy. We demonstrate that within this scenario, the mass loss of a primordial rotating black hole sensitive to the fifth dimension is significantly slower than that of its four-dimensional counterpart. Consequently, primordial black holes with an initial mass of $M\\gtrsim 10^{10}$g can survive to the present day and potentially constitute the dominant form of dark matter. Finally, we investigate the memory burden effect and find that it dramatically prolongs the lifetime of five-dimensional rotating primordial black holes, making them compelling candidates for all the dark matter in the universe.",
-   "date": "2025-12-11",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.10890",
-   "recid": "3092194",
-   "arxiv": "2512.10890",
-   "title": "Weak Gravity Conjecture in the sky: gravitational waves from preheating in Einstein-Maxwell-Scalar EFT",
-   "authors": [
-    "Jiaxin Cheng",
-    "Anna Tokareva"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "The effective field theory (EFT) concept provides a necessary tool for obtaining general predictions of low-energy theory valid below its unitarity-breaking scale (cutoff scale). Early Universe inflation and subsequent reheating could be a unique setup for testing potentially observable effects coming from the derivative expansion of the corresponding EFT around the flat space vacuum. In this work, we consider an EFT describing perturbative reheating dominated by the decay of inflaton to photons caused by the dimension-5 operator $ϕF_{μν} F^{μν}$. We compute the graviton production during reheating and high frequency gravitational wave signal due to the bremsstrahlung effect in the presence of $R_{μνλρ}F^{μν} F^{λρ}$ operator. It may lead to the dominant contribution at high momenta if the EFT cutoff is lower than the Planck mass. Assuming the general consequences of the unitarity and causality constraints, which imply that all EFT operators should be present, and be suppressed by the scales following from the dimension analysis, we obtain the observational constraints (CMB bound for the dark radiation) on the mass of the inflaton and UV cutoff of gravity. We find that for the typical parameters of large field inflation models, the gravitational cutoff scale cannot be lower than $10^{15}$ GeV.",
-   "date": "2025-12-11",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
    ]
   },
   {
