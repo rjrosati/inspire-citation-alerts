@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-13T20:06:07+00:00",
+ "updated": "2026-12-14T22:58:58+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.18028",
+   "recid": "3241509",
+   "arxiv": "2612.18028",
+   "title": "Sign-switching Dark Energy via Matter-Gravity Coupling",
+   "authors": [
+    "Hrishikesh Chakrabarty",
+    "Yen Chin Ong"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "We investigate continuous sign-switching dark energy in a theory with non-trivial matter-gravity coupling in the Markov-Mukhanov framework. We introduce two kinds of models: one with a sign change in the running cosmological term in the modified gravity theory, and one in the effective dark-energy density reconstructed in general relativity (GR). The construction in the Markov-Mukhanov framework is based on two assumptions: matter and gravity are non-minimally coupled, and a characteristic sign-switching scale exists at energy densities higher than the present-day matter density. Within this framework, we introduce three phenomenological models incorporating intermediate-scale corrections around the sign-switching scale. We investigate their cosmological properties, including the effective equation of state, the occurrence of possible singularities, the background expansion history, and the associated cosmographic parameters. We subsequently confront the models with cosmological observations through Bayesian parameter estimation, deriving constraints on the sign-switching scale and examining how well the sharpness of the transition can be constrained. Finally, we assess the observational viability of the proposed models by comparing their performance with that of a baseline $Λ$CDM model. We also show that even the occurrence of a sign switch in dark energy can depend on how the field equations of the same gravitational theory are decomposed, raising the question of what sign-switching dark energy means observationally.",
+   "date": "2026-12-11",
+   "added": "2026-12-14T22:58:58+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.18703",
+   "recid": "3241873",
+   "arxiv": "2612.18703",
+   "title": "Primordial Black Holes in Dark Dimensions: From Quantum Evaporation to Gravitational-Wave Signatures",
+   "authors": [
+    "Waqas Ahmed",
+    "George K. Leontaris"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "abstract": "Primordial black holes (PBHs) provide a rare setting in which short-distance gravity, early-universe cosmology, and gravitational-wave astronomy can be examined within a common framework. In dark-dimension scenarios, the compactification scale, Kaluza--Klein (KK) spectrum, and effective gravitational cutoff are linked to the same higher-dimensional construction. We review PBHs in $D=4+n$ dimensions, emphasizing five- and six-dimensional realizations. We first summarize compactification relations, KK thresholds, and the thermodynamics of static and rotating higher-dimensional black holes, including astrophysical bounds on the compactification radius. We then examine how the memory-burden effect, a hypothesized and not yet established quantum correction to Hawking evaporation, could prolong PBH lifetimes, confronting this possibility with diffuse gamma-ray and early-universe energy-injection limits. We discuss PBH formation and abundance, distinguishing survival to the present epoch from an allowed all-dark-matter window, and identify the mass range over which a four-dimensional formation history and a higher-dimensional black-hole description can be used together. We review the standard radiation-era mapping between the primordial curvature spectrum and scalar-induced gravitational waves (SIGWs), clarifying where the four-dimensional treatment remains a useful benchmark and where a higher-dimensional analysis is required. We compare illustrative PBH and gravitational-wave benchmarks with spectral-distortion limits, abundance arguments, pulsar-timing data, and future detector reach. Finally, we identify the main ingredients needed for a quantitative test of dark-dimension PBHs: a consistent formation history, an emission model incorporating brane and bulk channels, and a treatment of massive KK tensor modes.",
+   "date": "2026-12-11",
+   "added": "2026-12-14T22:58:58+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.16426",
    "recid": "3241020",
