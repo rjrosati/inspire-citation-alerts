@@ -1,6 +1,165 @@
 {
- "triaged_through": "2026-12-13T10:30:01+00:00",
+ "triaged_through": "2026-12-14T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.18854",
+   "arxiv": "2612.18854",
+   "recid": null,
+   "title": "Beyond gravitational memory: observable impact of oscillatory null radiation",
+   "authors": [
+    "Jann Zosso",
+    "David Maibach"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "The asymptotic Bondi-Metzner-Sachs balance laws identify a nonlinear contribution to gravitational radiation sourced by the instantaneous null energy flux. This contribution contains more than the familiar nonlinear displacement-memory rise. Using massive black hole binaries observable with LISA as an example, we show that the oscillatory null radiation attains signal-to-noise ratios comparable to or greater than those of displacement memory across a broad region of the parameter space. We therefore argue that waveform models targeting gravitational memory must account for the complete nonlinear null radiation. At the same time, a claim of memory detection requires distinguishing the memory rise from its oscillatory null counterpart. Using a Fisher projection, we provide further evidence that, despite their common physical origin, the two contributions generally constitute distinguishable observational signatures. Our results thus open complementary prospects for probing the nonlinear nature of gravitational radiation beyond gravitational memory.",
+   "date": "2026-12-11",
+   "added": "2026-12-14T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes LISA signal-to-noise and Fisher distinguishability for oscillatory null radiation versus memory in massive black hole binaries; concrete LISA forecast.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.18791",
+   "arxiv": "2612.18791",
+   "recid": null,
+   "title": "Probing dissipative effects in cosmological phase transitions with space-based gravitational-wave detectors",
+   "authors": [
+    "Hansong Zhang",
+    "Qingyuan Liang",
+    "Sihao Xiao",
+    "Yang Xiao",
+    "Huai-Ke Guo"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM",
+    "hep-ph"
+   ],
+   "abstract": "Gravitational waves from first-order phase transitions (PTs) in the early Universe are natural targets for space-based detectors. Dissipative effects can suppress the high-frequency part of the standard sound-wave spectrum. We introduce a dissipation scale $f_{\\rm silk}$ to characterize the strength of this effect. We investigate how dissipation affects the detectability of PT signals with Taiji and under what conditions the dissipative spectrum can be distinguished from the standard sound-wave spectrum. We use simulated Taiji data incorporating realistic instrumental noise, a Galactic double-white-dwarf (DWD) foreground, and an extragalactic compact-binary background. In our Bayesian analysis, strong parameter degeneracies lead to complex posterior distributions and substantial variations in the estimated Bayesian evidence across independent sampling runs. We therefore use frequentist profile-likelihood tests calibrated with mock data. Detecting a PT signal is particularly challenging when the peak frequency of the standard PT spectrum lies near the DWD turnover, where dissipation can further enhance the degeneracy between the two spectra and increase the signal-to-noise ratio (SNR) required for detection. For a PT peak frequency of 1.13 mHz, the required SNR in ideal data rises from about 27 in the weak-dissipation limit to about 147 when $f_{\\rm silk} = 1.73$ mHz. For sufficiently strong PT signals, the two PT spectra are generally easier to distinguish at intermediate values of $f_{\\rm silk}$. However, at certain values, the dissipative spectrum closely resembles a standard PT spectrum with a lower amplitude and shifted peak, producing sharp drops in detection probability. These results demonstrate Taiji's potential to detect dissipative features in PT spectra. Accounting for them is important for detecting PT signals and may help reveal the underlying new physics.",
+   "date": "2026-12-11",
+   "added": "2026-12-14T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Forecasts detectability of dissipative phase-transition GW spectra with Taiji, including DWD foreground and Bayesian/profile-likelihood analysis; transferable to LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.17535",
+   "arxiv": "2612.17535",
+   "recid": null,
+   "title": "Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals",
+   "authors": [
+    "Michele Vallisneri"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "The Laser Interferometer Space Antenna will resolve thousands of Galactic binaries. Many will overlap in frequency, and their number in any band is not known in advance. Reversible-jump samplers infer that number jointly with the correlated source parameters, but their birth proposals are inefficient; some codes must be seeded by a separate search. I present Edelweiss, a sampler that draws new sources from a simple normalizing flow trained once on single-source simulations and conditioned on the current residual. The flow proposes frequency and sky position, while the four parameters that enter the signal linearly are drawn from their conditional posterior; Metropolis-Hastings acceptance with the full likelihood corrects for flow and quadrature errors, so the chain samples the exact posterior. In a laptop-scale proof of principle with up to six binaries near 1 mHz, Edelweiss reproduces Bayes factors computed by direct integration and an independent Hamiltonian Monte Carlo reference. It finds all sources without a preliminary search and explores competing configurations of strongly overlapping sources; in a two-source benchmark it yields a thousand effective samples in a minute on a GPU and in half an hour on a laptop CPU. Extended to the full LISA band and to unknown noise, Edelweiss could provide a stand-alone analysis of Galactic binaries; alternatively, its proposal could assist the trans-dimensional samplers of existing pipelines.",
+   "date": "2026-12-10",
+   "added": "2026-12-14T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Reversible-jump sampler with normalizing-flow birth proposals for LISA Galactic binaries, directly addressing global-fit trans-dimensional analysis.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.17525",
+   "arxiv": "2612.17525",
+   "recid": null,
+   "title": "Scalar-Induced Gravitational Waves Across a Kination-Radiation Transition",
+   "authors": [
+    "Subham Chakraborty",
+    "Soubhik Kumar",
+    "Hanwen Tai",
+    "Lian-Tao Wang"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "Scalar-induced gravitational waves (SIGW) are a promising probe of the early Universe, carrying information about primordial scalar perturbations on sub-parsec length scales and the equation of state (EOS) of the pre-Big Bang Nucleosynthesis era. For a constant, post-inflationary EOS the SIGW spectrum can be obtained analytically, but a non-trivially evolving EOS requires a full numerical solution of the relevant Boltzmann equations. We address this for the first time for a transition from kination to radiation domination era, resolving the transition dynamically rather than matching constant EOS solutions. We consider two concrete realizations: (i) kination driven by axion rotation, and (ii) a scalar field on an exponential potential approaching a scaling attractor. In both cases, we compute the SIGW spectrum in the Newtonian gauge and verify its qualitative form by analytical estimates. While we present SIGW spectra for a scale-invariant primordial scalar power spectrum, our methods can be straightforwardly adapted to an arbitrary scalar power spectrum.",
+   "date": "2026-12-10",
+   "added": "2026-12-14T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes scalar-induced GW spectra across a dynamical kination-to-radiation transition with axion rotation or scaling attractors; adjacent SIGW topic, no explicit LISA forecast.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.17517",
+   "arxiv": "2612.17517",
+   "recid": null,
+   "title": "Learning Instrumental Noise Profiles in Signal-confusion Scenarios for Space-based Gravitational-wave Detectors",
+   "authors": [
+    "Dingkai Zhang",
+    "He Wang"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "Space-based gravitational-wave observations in the millihertz band will be signal dominated rather than noise dominated. Tens of millions of Galactic binaries overlap into a confusion foreground that contaminates instrumental-noise spectra and leaves no genuinely signal-free interval. We study instrumental-noise estimation with a simulated one-year Taiji data set containing approximately $4.5 \\times 10^7$ Galactic binaries. A population-level conditional normalizing flow generates statistically fresh training populations, and a frequency-bin-shared convolutional network predicts their total foreground in TDI-2.0 A/E data. Overlap--discard inference supplies a full-band subtraction residual. We formulate its inference with a Whittle likelihood for the full complex A/E spectral covariance, including the unequal-arm cross-spectrum, together with a shared six-knot multiplicative spline for smooth residual-model mismatch. The retained validation gives $\\log_{10} A_{\\rm acc} = -14.535^{+0.011}_{-0.011}$ and $\\log_{10} A_{\\rm oms} = -11.105^{+0.011}_{-0.012}$, consistent with the injected values within about one standard deviation. The stored posterior corrections displayed here span 0.85--1.31, corresponding to smooth PSD adjustments of $-15\\%$ to $+31\\%$ that are propagated into the noise uncertainty.",
+   "date": "2026-12-10",
+   "added": "2026-12-14T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Learns instrumental noise PSD under Galactic binary confusion in TDI-2.0 data for Taiji using normalizing flows and Whittle likelihood; directly on noise modelling transferable to LISA.",
+     "score": 3
+    }
+   ]
+  },
   {
    "id": "2612.17280",
    "arxiv": "2612.17280",
