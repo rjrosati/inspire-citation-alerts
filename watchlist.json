@@ -74,6 +74,7 @@
     {"label": "Aaron D. Johnson", "bai": "Aaron.D.Johnson.1", "tags": ["LISA","GW","data analysis","PTAs"]},
     {"label": "Alexander Criswell", "bai": "Alexander.Criswell.1", "tags": ["LISA","GW","data analysis","PTAs"]},
     {"label": "Jonas El Gammal", "bai": "Jonal.El.Gammal.1", "tags": ["LISA","GW","data analysis"]},
-    {"label": "Germano Nardini", "bai": "G.Nardini.1", "tags": ["LISA","GW","data analysis","cosmology"]}
+    {"label": "Germano Nardini", "bai": "G.Nardini.1", "tags": ["LISA","GW","data analysis","cosmology"]},
+    {"label": "Michele Vallisneri", "bai": "Michele.Vallisneri.1", "tags": ["GW","data analysis"]}
   ]
 }
