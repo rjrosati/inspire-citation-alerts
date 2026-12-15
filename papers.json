@@ -1,7 +1,64 @@
 {
- "updated": "2026-12-14T22:58:58+00:00",
+ "updated": "2026-12-15T17:14:55+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.17535",
+   "recid": "3241424",
+   "arxiv": "2612.17535",
+   "title": "Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals",
+   "authors": [
+    "Michele Vallisneri"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "The Laser Interferometer Space Antenna will resolve thousands of Galactic binaries. Many will overlap in frequency, and their number in any band is not known in advance. Reversible-jump samplers infer that number jointly with the correlated source parameters, but their birth proposals are inefficient; some codes must be seeded by a separate search. I present Edelweiss, a sampler that draws new sources from a simple normalizing flow trained once on single-source simulations and conditioned on the current residual. The flow proposes frequency and sky position, while the four parameters that enter the signal linearly are drawn from their conditional posterior; Metropolis-Hastings acceptance with the full likelihood corrects for flow and quadrature errors, so the chain samples the exact posterior. In a laptop-scale proof of principle with up to six binaries near 1 mHz, Edelweiss reproduces Bayes factors computed by direct integration and an independent Hamiltonian Monte Carlo reference. It finds all sources without a preliminary search and explores competing configurations of strongly overlapping sources; in a two-source benchmark it yields a thousand effective samples in a minute on a GPU and in half an hour on a laptop CPU. Extended to the full LISA band and to unknown noise, Edelweiss could provide a stand-alone analysis of Galactic binaries; alternatively, its proposal could assist the trans-dimensional samplers of existing pipelines.",
+   "date": "2026-12-10",
+   "added": "2026-12-15T17:14:55+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Michele Vallisneri"
+    }
+   ],
+   "tags": [
+    "GW",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.19158",
+   "recid": "3242291",
+   "arxiv": "2612.19158",
+   "title": "Angular destabilization in dilaton and axion inflation from two $SU(N)$ gluodynamics",
+   "authors": [
+    "Pirzada",
+    "Haotian Huangfu",
+    "Tianjun Li"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "abstract": "We study the generation of a localized transverse instability during dilaton and axion inflation from the effective gluodynamics of two confining $SU(N)$ gauge sectors. Existing multifield treatments prescribe arbitrary transverse mass profiles that remain disconnected from microscopic gauge dynamics. We anchor this phenomenological input by extracting the exact instability directly from the effective non-perturbative vacuum structure of the confining sectors. Heavy fermion decoupling produces representation dependent susceptibility powers and neutral meson alignment converts the resulting confining scales into a periodic vacuum energy. Strict convexity in $\\cosθ$ forces a continuous pair of displaced angular minima at the symmetric crossing. A closed slope identity then relates the growth rate directly to beta function differences and finite gluonic susceptibility. The resulting angular trough carries a finite radial curvature jump alongside a divergent induced kinetic coefficient. This specific geometric contrast forces the coupled field dynamics to retain angular inertia and consequently produces delayed entropy growth followed by curvature conversion. Observable trajectories for the scalar tilt and tensor ratio along with a conditional spatial map separating single point curvature statistics from collapse profiles follow directly from this representation content. This unified construction recasts the search for primordial black holes and gravitational waves from a phenomenological parameter scan into a direct test of effective non-perturbative gauge sector properties.",
+   "date": "2026-12-08",
+   "added": "2026-12-15T17:14:55+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palma BH"
+    }
+   ],
+   "tags": [
+    "inflation"
+   ]
+  },
   {
    "id": "2612.18028",
    "recid": "3241509",
