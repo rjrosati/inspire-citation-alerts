@@ -1,7 +1,203 @@
 {
- "updated": "2026-12-16T01:24:06+00:00",
+ "updated": "2026-12-16T16:09:18+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.25101",
+   "recid": "3243298",
+   "arxiv": "2612.25101",
+   "title": "Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions",
+   "authors": [
+    "Dionysios P. Theodosopoulos",
+    "Manuel Ettengruber",
+    "Katherine Freese",
+    "Florian Kühnel"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "We propose searches for ultraheavy dark matter (DM) particles near the Planck mass $\\sim 10^{19}$ GeV in underground direct detection experiments through gravitational interactions alone. Whereas four-dimensional gravity is too weak to produce observable nuclear recoils, gravity enhanced at microscopic distances can make them detectable. We study DM-nucleus interactions in the Arkani-Hamed$\\unicode{x2013}$Dimopoulos$\\unicode{x2013}$Dvali (ADD) model, in which gravity propagates through $n$ large extra spatial dimensions in addition to the ordinary four dimensions. For $n = 2$, we reinterpret XENON1T's published multiscatter search and estimate that XENON1T is sensitive to a six-dimensional gravitational scale up to $M_6\\sim15$ TeV for DM masses up to $m_χ\\sim10^{17}$ GeV. Paleodetectors could reach DM masses of $\\sim10^{23}$ GeV; for example, at $m_χ\\sim10^{22}$ GeV, gypsum paleodetectors could probe $M_6\\sim100$ TeV. Our results establish a new route to probing ultraheavy DM and enhanced gravity at microscopic distances through gravitational interactions alone.",
+   "date": "2026-12-15",
+   "added": "2026-12-16T16:09:18+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Katie Freese"
+    }
+   ],
+   "tags": [
+    "cosmology",
+    "inflation"
+   ]
+  },
+  {
+   "id": "2612.23128",
+   "recid": "3243024",
+   "arxiv": "2612.23128",
+   "title": "Lectures on Advanced General Relativity",
+   "authors": [
+    "Grant N. Remmen"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "These lectures comprise a course given at the Galileo Galilei Institute for LACES 2026 (Lezioni Avanzate di Campi e Stringhe / Advanced Lectures on Fields and Strings) and provide a review of a series of advanced topics in general relativity. Covering as many gravitational subjects as possible that are important for graduate students in theoretical physics to know, with a wide-ranging scope while retaining technical detail, the outlook of these lectures combines aspects of mathematical relativity, scattering amplitudes and particle physics, and holography. Topics covered include the geometry of geodesic congruences and consequences, such as singularity theorems and the black hole area theorem; derivation of black hole thermodynamics and Hawking radiation; the calculation of holographic entropy and definition of charges in general relativity, such as ADM, BMS, and quasilocal energy; perturbative gravity and scattering amplitudes, including spinor-helicity formalism and special field bases as well as Weinberg's soft theorem and bootstrapping general relativity; gravity as an effective field theory, including higher-derivative operators, field redefinitions, and interactions with photons; differential forms and applications such as torsion and fermions in curved spacetime; and various other special topics including black holes in lower dimensions, compactification, and black hole perturbation theory.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T16:09:18+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.23131",
+   "recid": "3243005",
+   "arxiv": "2612.23131",
+   "title": "A gravitational-wave background from the QCD axion: transition lines from self-gravitating superradiant clouds",
+   "authors": [
+    "Joshua N. Benabou"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "abstract": "Gravitational self-interactions can deplete the fastest-growing level of a superradiant axion cloud around a rotating black hole (BH), suppressing the annihilation signal expected in ground-based gravitational-wave (GW) searches. In this work, we show that the axion's self-gravity (SG) also generates a GW signal from transition lines, in the deci-hertz band, $\\sim10^3$ times below the frequency of the suppressed annihilation signal. We calculate the transition-line radiation from a superradiant cloud of the QCD axion. This emission comes mostly from a sequence of $n44\\to322$ lines as higher levels become populated. We establish that the population of BHs throughout cosmic history produces a stochastic GW background at $0.01$-$30\\,$Hz with $h^2Ω_{\\rm GW}\\lesssim 2\\times10^{-10}$. We demonstrate that this signal is detectable by the proposed space-based GW observatories DECIGO and BBO for QCD axion masses from $\\simeq2\\times10^{-13}\\,$eV up to $\\sim6\\times10^{-12}\\,$eV, and up to $\\sim 10^{-11}\\,$eV if relativistic corrections remain modest. In this case the ground-based Einstein Telescope and Cosmic Explorer could also detect the background for masses $3\\times10^{-12}\\lesssim m_a\\lesssim10^{-11}\\,$eV. The transition signal thus recovers the mass range in which SG suppresses the expected Advanced LIGO annihilation signal, and could probe unconstrained masses almost twice as large as those constrained by BH spins.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T16:09:18+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "SGWBinner release"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.23246",
+   "recid": "3243053",
+   "arxiv": "2612.23246",
+   "title": "Biases in the Separation of the Stochastic Gravitational-Wave Components at LISA: Source Resolvability Makes the Templates Interdependent",
+   "authors": [
+    "Marco Finetti",
+    "Nikolaos Karnesis",
+    "Germano Nardini"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "abstract": "We identify a source of bias in the separation of the stochastic gravitational-wave components at LISA. Current approaches separate the stochastic gravitational-wave components using flexible, parametric templates that accurately model the overall signal caused by the unresolved binaries of \\emph{each} astrophysical population. However, each template is derived for one source class at a time (e.g., Galactic binaries or extreme mass-ratio inspirals), with the instrumental noise as the only other contribution to the stochastic floor, without accounting for the changes induced by the other stochastic components. We show that the coexistence of multiple stochastic components alters the templates. While one could in principle construct improved templates that account for the coexistence of several astrophysical populations, this becomes computationally prohibitive if an unknown cosmological component is present. We quantify the resulting bias for several cosmological-signal benchmarks. For signals peaked near the knee of the Galactic stochastic signal, the bias in the reconstructed cosmological parameters can exceed ten times their statistical uncertainties, jeopardizing the conclusions of current forecasts. For flat signals, the cosmological amplitude is recovered, but the bias is transferred to the parameters of the Galactic template. Our findings suggest that achieving an unbiased separation of the stochastic components may require incorporating information inferred from the resolved sources identified by the global fit.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T16:09:18+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "SGWBinner release"
+    },
+    {
+     "kind": "author",
+     "label": "Nikos Karnesis"
+    },
+    {
+     "kind": "author",
+     "label": "Germano Nardini"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.23430",
+   "recid": "3243083",
+   "arxiv": "2612.23430",
+   "title": "Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast",
+   "authors": [
+    "Aya Ghaleb",
+    "Jonas El Gammal",
+    "Gabriele Franciolini",
+    "Theodoros Papanikolaou",
+    "Mauro Pieroni",
+    "Ivonne Zavala"
+   ],
+   "author_count": 6,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "abstract": "Second-order gravitational waves (GWs) induced by primordial curvature perturbations carry information about both the primordial spectrum and the thermal history of the Universe during their production. The Laser Interferometer Space Antenna (LISA) offers a unique opportunity to probe this information at small primordial scales. While most forecasts assume radiation domination (RD), the expansion history before Big Bang Nucleosynthesis remains largely unconstrained. We extend the SIGWAY code to production during epochs of constant equation of state and develop SIGWKernels to compute the effect of a finite-duration transition from early matter to radiation domination on the GWs. We perform state-of-the-art Bayesian inference forecasts on mock LISA data to investigate joint reconstruction of primordial fluctuations and thermal history, including instrumental noise and astrophysical foregrounds. We find that a constant equation of state is degenerate with the primordial peak position, unless the signal tails are resolved. For transitions of finite duration, in which early matter domination ends gradually, the transition scale can be tightly constrained under the adopted source assumptions, while the transition speed remains correlated with primordial-spectrum parameters and becomes poorly constrained as the response approaches the instantaneous-transition limit. We finally consider a spectator-curvaton scenario with a slower transition, illustrating the dependence of thermal-history reconstruction on the signal model and the spectral features accessible to LISA.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T16:09:18+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "SGWBinner release"
+    },
+    {
+     "kind": "author",
+     "label": "Mauro Pieroni"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.23205",
+   "recid": "3243045",
+   "arxiv": "2612.23205",
+   "title": "Dissipative effective field theories in Ohmic environments",
+   "authors": [
+    "Perseas Christodoulidis",
+    "Vaios Ziogas"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "We study Schwinger--Keldysh effective field theories in thermal Ohmic environments. Using the Brownian particle as a toy model we show how to restore the broken advanced shift symmetry with a dynamical compensator. We also consider Brownian-type local actions for photons and gravitons, which can only exist as gauge-fixed ones, and show that restoring manifest gauge symmetry requires the inclusion of dynamical degrees of freedom of the medium. We then investigate Schwinger--Keldysh constructions of abelian gauge theories in a thermal medium, in the normal and superconducting phases. We demonstrate that integrating out the photon yields the hydrodynamic theories of relaxed diffusion and pinned superfluid, respectively. For dynamical gravity, we show that dissipation of energy is always accompanied by dissipation of momentum, and construct the effective theory of a scalar field coupled to gravity in a dissipative medium.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T16:09:18+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Perseas Christodoulidis"
+    }
+   ],
+   "tags": [
+    "inflation"
+   ]
+  },
   {
    "id": "2612.17535",
    "recid": "3241424",
@@ -71,7 +267,8 @@
    "author_count": 2,
    "collaborations": [],
    "categories": [
-    "gr-qc"
+    "gr-qc",
+    "astro-ph.CO"
    ],
    "abstract": "We investigate continuous sign-switching dark energy in a theory with non-trivial matter-gravity coupling in the Markov-Mukhanov framework. We introduce two kinds of models: one with a sign change in the running cosmological term in the modified gravity theory, and one in the effective dark-energy density reconstructed in general relativity (GR). The construction in the Markov-Mukhanov framework is based on two assumptions: matter and gravity are non-minimally coupled, and a characteristic sign-switching scale exists at energy densities higher than the present-day matter density. Within this framework, we introduce three phenomenological models incorporating intermediate-scale corrections around the sign-switching scale. We investigate their cosmological properties, including the effective equation of state, the occurrence of possible singularities, the background expansion history, and the associated cosmographic parameters. We subsequently confront the models with cosmological observations through Bayesian parameter estimation, deriving constraints on the sign-switching scale and examining how well the sharpness of the transition can be constrained. Finally, we assess the observational viability of the proposed models by comparing their performance with that of a baseline $Λ$CDM model. We also show that even the occurrence of a sign switch in dark energy can depend on how the field equations of the same gravitational theory are decomposed, raising the question of what sign-switching dark energy means observationally.",
    "date": "2026-12-11",
