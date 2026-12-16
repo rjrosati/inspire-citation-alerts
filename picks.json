@@ -1,6 +1,433 @@
 {
- "triaged_through": "2026-12-14T10:30:02+00:00",
+ "triaged_through": "2026-12-16T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.24908",
+   "arxiv": "2612.24908",
+   "recid": null,
+   "title": "Reconstructing and interpreting waveform deviations in gravitational-wave astronomy",
+   "authors": [
+    "Rafael M. Santos",
+    "Francisco Duque",
+    "Alexandre Toubiana",
+    "Jonathan R. Gair",
+    "Davide Gerosa"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "abstract": "Robustly characterizing the properties of compact binaries, testing general relativity, and probing astrophysical environments are key science objectives of gravitational-wave astronomy. Pursuing them requires comparing different waveform models to determine which best describes the data. Each model requires its own analysis, which ties the data characterization to the model used to interpret it. This is a significant limitation when the available models are incomplete or inaccurate, and repeating the analysis for each model is becoming computationally prohibitive as the number of observations grows. In this work, we implement a two-step framework that decouples the characterization of the data from its interpretation. We augment a base waveform with flexible corrections, trading systematic uncertainties for statistical errors, and then remap the reconstructed deviations onto physics-informed models. Using mock LISA observations of massive black-hole binaries, we show that our approach mitigates biases in the inferred source parameters and reconstructs deviations at different post-Newtonian orders, of the type produced by accretion disks, dipolar radiation, and non-Kerr quadrupole moments, including cases where multiple effects coexist at different post-Newtonian orders. In all cases considered, the method is able to identify the correct model and flag inadequate ones through a goodness-of-fit statistic. Our framework can be applied to other source classes and also offers a promising approach to mitigating the propagation of systematic errors between overlapping signals, as expected in LISA and next-generation ground-based detectors.",
+   "date": "2026-12-15",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Two-step framework reconstructing flexible waveform deviations, demonstrated on mock LISA massive black-hole binary data; a transferable LISA analysis method.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.24846",
+   "arxiv": "2612.24846",
+   "recid": null,
+   "title": "What a point lens cannot mimic: dark-matter environments of black holes in wave-optics lensing",
+   "authors": [
+    "Alice Garoffolo",
+    "Gianmassimo Tasinato"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "We study how wave-optics lensing of gravitational waves can reveal a dark-matter environment around a black hole. For a Hernquist halo and a truncated spike, we derive the change of the scattered wave in closed form, in terms of generalized hypergeometric functions, at any frequency in the Fraunhofer limit. In the two-image regime, we also obtain a compact analytic formula for the full first-order signal. The environment mainly delays the bright image, while the fainter image, scattered near the black hole, probes the radial distribution of matter: as the wave resolves the environment, its amplitude interpolates between that of a point lens of the total mass and that of the black hole alone. Resolving the environment does not guarantee its detection: in geometric optics, a point lens of different mass and impact parameter reproduces the relative magnification and delay of the images. Wave optics is the key: the frequency dependence of the fainter image across the transition breaks this degeneracy, unless a halo encloses both images, which at first order mimics a point lens of the black-hole mass at all frequencies. Forecasts with the full diffraction integral confirm this picture: for loud LISA and Einstein Telescope events with fixed intrinsic binary parameters and an impact parameter of 0.3 Einstein radii, a spike as large as the Einstein radius is distinguished from the best-fitting point lens at a mass fraction of order 0.1, and a halo at 0.15--0.25.",
+   "date": "2026-12-15",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Wave-optics lensing of gravitational waves by black hole dark-matter environments, with LISA and ET forecasts; a significant LISA forecast but not a core topic.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.24112",
+   "arxiv": "2612.24112",
+   "recid": null,
+   "title": "The Warm Cosmological Collider: An Open Effective Field Theory Approach",
+   "authors": [
+    "Wenqi Yu",
+    "Ching Fong",
+    "Bowei Zhang",
+    "Thomas Colas"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "Primordial non-Gaussianities can reveal how fluctuations were generated during inflation and which particles participated in their evolution. A thermal bath, as in warm inflation, supplies additional fluctuations and can enhance massive-particle signals suppressed in the vacuum. Imposing local thermal equilibrium on the environment, we derive fluctuation-dissipation relations beyond Gaussian order in the Open Effective Field Theory of Inflation and compute the scalar power spectrum and bispectra. Our main phenomenological result is the cosmological collider signal of a massive particle interacting continuously with the bath. Thermal fluctuations can substantially enhance the signal relative to vacuum predictions, while dissipation changes its oscillation frequency and suppresses correlations between widely separated scales. The signal thus carries information about both the massive particle and the properties of its environment. These results provide new targets for Cosmic Microwave Background searches for dissipative non-Gaussianities and tests of thermal environments during inflation.",
+   "date": "2026-12-15",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives cosmological collider signals of a massive particle coupled to a thermal bath using open EFT of inflation; adjacent topic on non-Gaussianity and heavy fields.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.23544",
+   "arxiv": "2612.23544",
+   "recid": null,
+   "title": "Cosmological Collider Search for Heavy Fermions with Chemical Potential",
+   "authors": [
+    "Haoyuan Liu",
+    "Lian-Tao Wang",
+    "Zhong-Zhi Xianyu",
+    "Jiaju Zang",
+    "Yi-Ming Zhong"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "Fermion production with chemical potential enhancement is one of the few known mechanisms that can naturally generate large cosmological collider signals in single-field slow-roll inflation. We consider a minimal model realization where Dirac fermions acquire a chemical potential through their axial-current couplings to the rolling inflaton. We compute for the first time the full shape of the bispectrum mediated by the fermion triangle loop for a wide range of parameters, and use the results to perform the first search for the signal with the latest Planck data.",
+   "date": "2026-12-15",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Cosmological collider search for heavy fermions with chemical potential, computing bispectrum shape and fitting Planck; adjacent non-Gaussianity topic, though single-field.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.23430",
+   "arxiv": "2612.23430",
+   "recid": null,
+   "title": "Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast",
+   "authors": [
+    "Aya Ghaleb",
+    "Jonas El Gammal",
+    "Gabriele Franciolini",
+    "Theodoros Papanikolaou",
+    "Mauro Pieroni",
+    "Ivonne Zavala"
+   ],
+   "author_count": 6,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "abstract": "Second-order gravitational waves (GWs) induced by primordial curvature perturbations carry information about both the primordial spectrum and the thermal history of the Universe during their production. The Laser Interferometer Space Antenna (LISA) offers a unique opportunity to probe this information at small primordial scales. While most forecasts assume radiation domination (RD), the expansion history before Big Bang Nucleosynthesis remains largely unconstrained. We extend the SIGWAY code to production during epochs of constant equation of state and develop SIGWKernels to compute the effect of a finite-duration transition from early matter to radiation domination on the GWs. We perform state-of-the-art Bayesian inference forecasts on mock LISA data to investigate joint reconstruction of primordial fluctuations and thermal history, including instrumental noise and astrophysical foregrounds. We find that a constant equation of state is degenerate with the primordial peak position, unless the signal tails are resolved. For transitions of finite duration, in which early matter domination ends gradually, the transition scale can be tightly constrained under the adopted source assumptions, while the transition speed remains correlated with primordial-spectrum parameters and becomes poorly constrained as the response approaches the instantaneous-transition limit. We finally consider a spectator-curvaton scenario with a slower transition, illustrating the dependence of thermal-history reconstruction on the signal model and the spectral features accessible to LISA.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Bayesian forecasts on mock LISA data reconstructing primordial spectrum and pre-BBN thermal history from scalar-induced GWs, including noise and foregrounds.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.23387",
+   "arxiv": "2612.23387",
+   "recid": null,
+   "title": "Observational predictions and constraints for USR in Singular α-Attractor models",
+   "authors": [
+    "Michael Bacchi",
+    "Luiz Filipe Guimarães",
+    "Felipe Tovar Falciano"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "abstract": "In light of the most recent ACT data release, we study a singular α-attractor model of inflation, compatible with the larger values of the spectral index now favoured by the data, in which a Gaussian bump in the potential induces a phase of ultra slow-roll (USR). The departure from the slow-roll attractor amplifies the scalar power spectrum at small scales, opening the possibility of producing primordial black holes (PBHs) and scalar-induced gravitational waves (SIGWs). USR models are usually explored through benchmark choices of their parameters. Here, instead, we perform a systematic exploration of the parameter space and constrain it with observational data, following the approach previously applied to a multi-field model. We compute the background evolution, the power spectrum and the bispectrum. Then, we impose large-scale constraints at CMB scales, accounting for the uncertainty in the duration of reheating, and constrain the parameter space further with the abundance of PBHs. The models producing a significant enhancement occupy a narrow region of the parameter space, and the constraint on ns dominates the exclusion of models. The dependence on reheating is weaker than in the multi-field case, and the PBH overproduction has less constraining power than in the multi-field case. For the surviving models, we compute the signal-to-noise ratio of the SIGWs and find that a substantial fraction of them can be detected by future interferometers such as LISA, ET and BBO. This shows that the model can satisfy all large- and small-scale constraints while leading to testable predictions.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Ultra-slow-roll alpha-attractor with PBH and SIGW constraints plus LISA detectability; single-field, compared with multifield case, so adjacent topic.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.23246",
+   "arxiv": "2612.23246",
+   "recid": null,
+   "title": "Biases in the Separation of the Stochastic Gravitational-Wave Components at LISA: Source Resolvability Makes the Templates Interdependent",
+   "authors": [
+    "Marco Finetti",
+    "Nikolaos Karnesis",
+    "Germano Nardini"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "abstract": "We identify a source of bias in the separation of the stochastic gravitational-wave components at LISA. Current approaches separate the stochastic gravitational-wave components using flexible, parametric templates that accurately model the overall signal caused by the unresolved binaries of \\emph{each} astrophysical population. However, each template is derived for one source class at a time (e.g., Galactic binaries or extreme mass-ratio inspirals), with the instrumental noise as the only other contribution to the stochastic floor, without accounting for the changes induced by the other stochastic components. We show that the coexistence of multiple stochastic components alters the templates. While one could in principle construct improved templates that account for the coexistence of several astrophysical populations, this becomes computationally prohibitive if an unknown cosmological component is present. We quantify the resulting bias for several cosmological-signal benchmarks. For signals peaked near the knee of the Galactic stochastic signal, the bias in the reconstructed cosmological parameters can exceed ten times their statistical uncertainties, jeopardizing the conclusions of current forecasts. For flat signals, the cosmological amplitude is recovered, but the bias is transferred to the parameters of the Galactic template. Our findings suggest that achieving an unbiased separation of the stochastic components may require incorporating information inferred from the resolved sources identified by the global fit.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Shows template interdependence biases separation of cosmological and astrophysical stochastic components at LISA, motivating global-fit information; core SGWB separation topic.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.21264",
+   "arxiv": "2612.21264",
+   "recid": null,
+   "title": "The massive scalar triangle in de Sitter",
+   "authors": [
+    "Qi Chen",
+    "Zhehan Qin",
+    "Yuan Yin"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "Loop corrections to cosmological correlators probe the quantum dynamics of interacting fields in de Sitter space and play an important role in cosmological collider physics. However, the analytic structure of loop diagrams beyond the bubble topology remains poorly understood for generic internal masses. In this work, we present a three-dimensional radial spectral representation for the triangle diagram contributing to the inflaton bispectrum. Using this integral representation, we study the dimensionless shape as a function of $x=k_1/k_T$ at fixed physical $z=k_3/k_T$, with $k_T\\equiv k_1+k_2+k_3$. We find that this shape function is analytic away from the two branch cuts linking the soft limits $x\\to 0$ and $x\\to 1-z$ to the total energy singularity $x\\to\\infty$. For a heavy scalar in the loop, we further determine the leading nonanalytic terms of the shape at all three branch points, and derive a double-subtracted dispersion integral that expresses the full shape in terms of its discontinuity along the branch cuts. At physical momenta, the representation also enables efficient numerical evaluation of the full triangle for any positive internal scalar mass, providing bispectrum templates for future searches for primordial non-Gaussianity.",
+   "date": "2026-12-14",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes massive scalar triangle loop in de Sitter for cosmological collider bispectrum templates; adjacent primordial non-Gaussianity topic.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.20598",
+   "arxiv": "2612.20598",
+   "recid": null,
+   "title": "Analytical sensitivity curves of unequal-arm time-delay interferometry",
+   "authors": [
+    "Chunyu Zhang"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "Space-based gravitational-wave (GW) detectors use time-delay interferometry (TDI) to suppress laser frequency noise. The strain sensitivity of a TDI combination gives the equivalent GW strain of the remaining secondary noise. For three unequal arms we derive analytical expressions for the sky- and polarization-averaged tensor responses, secondary-noise power spectral densities (PSDs) and strain sensitivities of six families of first- and second-generation TDI combinations and their fixed $\\mathcal A,\\mathcal E,\\mathcal T$ channels. We use the stationary phase approximation and verify the responses by Monte Carlo integration. For second-generation TDI we derive low- and high-frequency corrections due to small arm-length variations. To test the conventional equal-arm approximation for LISA, Taiji and TianQin, we vary arms $12,23,31$ by $+0.1\\%,-0.5\\%,+0.8\\%$, respectively. For each detector we compare 18 combinations and the 16 channels that remain nonzero for equal arms. Over $0.1$--$1\\,\\mathrm{Hz}$ the normalized root-mean-square error in the strain PSD exceeds $10\\%$ in 59 of 102 comparisons. For the Michelson $\\mathcal T_2$ channel the error exceeds $47\\%$ for all three detectors. Over $10^{-4}$--$0.1\\,\\mathrm{Hz}$ the error is $96.92\\%$--$100\\%$ for the $\\mathcal T_2$ channels and symmetric Sagnac combinations and $0.19\\%$--$1.01\\%$ otherwise. At $1\\,\\mathrm{mHz}$ the LISA Michelson $\\mathcal T_2$ strain sensitivity falls to $1/801$ of its equal-arm value, yet the optimal Michelson strain sensitivity changes by only $0.12\\%$. Neglecting noise cross-spectra overestimates the root-mean-square signal-to-noise ratio of a monochromatic GW at this frequency by $20.11\\%$--$22.50\\%$ across the three detectors. These results help predict the detectability of GW sources and their contribution to channels used to monitor instrumental noise.",
+   "date": "2026-12-13",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives analytical TDI sensitivity curves for unequal-arm LISA, Taiji and TianQin and quantifies equal-arm approximation errors; core LISA TDI and noise work.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.20464",
+   "arxiv": "2612.20464",
+   "recid": null,
+   "title": "A phase-coherence statistic with a distribution-free null for pulsar timing arrays and its application to the NANOGrav 15-year data",
+   "authors": [
+    "Allah Ditta",
+    "Xia Tiecheng",
+    "M. Yousaf",
+    "Asifa Ashraf",
+    "Farruh Atamurotov",
+    "Asalkhon Alimova",
+    "Farkhod Botirov"
+   ],
+   "author_count": 7,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "Claims of a nanohertz gravitational-wave background rest on the Hellings and Downs pattern of inter-pulsar correlations, whose false-alarm probability is only as reliable as the pulsar noise model used to compute it. We construct a detection statistic whose null distribution is fixed by a symmetry of the data rather than by a noise model, and apply it to the NANOGrav 15-year data. The statistic uses only the phases of the Fourier coefficients of the timing residuals and is the pulsar timing analogue of a multivariate spatial-sign test. If the pulsars are independent and each pulsar's coefficients are invariant under independent rotations, its null distribution is that of independent uniform phases, whatever the noise spectra and amplitude distributions. With Hellings and Downs weights it is the locally most powerful phase test in the complex Gaussian coherence model, its local efficacy relative to the cross-correlation statistic is $π^2/16\\simeq0.62$ for Gaussian noise and exceeds one for heavy-tailed noise, and we give its exact null cumulants to fourth order. Real timing data satisfy the symmetry only after whitening; a rank-aware whitening restores it under a correct noise model and degrades only at second order otherwise. On the NANOGrav 15-year data, the phase statistic finds Hellings and Downs weighted coherence with reference probability $3\\times10^{-4}$ to $6\\times10^{-4}$ ($3.2σ$ to $3.4σ$), supported by a parametric bootstrap that re-estimates all noise parameters. For null data drawn from $100$ samples of the NANOGrav noise posterior and analyzed with a fixed noise model, the false-alarm rate of the optimal statistic at $α=10^{-3}$ is inflated by a median factor of $15$ (up to $210$), and that of the phase statistic by $2.5$ (at most $7$). Phases alone do not separate the Hellings and Downs pattern from a monopole in these data.",
+   "date": "2026-12-13",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Introduces a noise-model-independent phase-coherence statistic for PTA background detection, applied to NANOGrav 15-year data; a transferable stochastic-background analysis method.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.20096",
+   "arxiv": "2612.20096",
+   "recid": null,
+   "title": "Double-Peaked Gravitational Waves from Relativistic Inflaton Oscillons",
+   "authors": [
+    "Sai Wang",
+    "Zhi-Chao Zhao"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "abstract": "Infrared-localized noncanonical kinetics of top-down string origin, such as warped-throat D-brane motion, is suppressed on the slow-roll plateau, leaving cosmic microwave background (CMB) observables degenerate with canonical inflation. Yet how strongly relativistic Dirac-Born-Infeld (DBI) throat dynamics reshapes postinflationary soliton formation and gravitational-wave (GW) emission remains unresolved. Formulating the Einstein-DBI action in unconstrained Hamiltonian phase space, we resolve this regime from first principles, showing that periodic throat crossings trigger sharp sound-speed drops and fragment the condensate into compact relativistic oscillons. For a smooth monodromy potential where canonical preheating yields a single dominant GW peak, three-dimensional Fourier pseudospectral simulations reveal a robust double-peaked background whose high-to-low peak-height ratio grows approximately linearly with the throat coupling. At the strongest coupling studied, DBI dynamics enhances the GW spectral energy density at the secondary peak by a factor of nearly 30 relative to the canonical value at the same wavenumber. We further localize high-frequency GW production during oscillon formation. Overdense structures occupying only $\\sim 3\\%$ of the volume account for $\\sim 80\\%$ of the net work done on GW modes near the secondary peak. We identify two radiation bands on the GW light cone and reconstruct the double-peaked spectrum from the time-dependent anisotropic stress where a two-scale Gaussian model fails. From millihertz signals in seeded low-scale reheating to terrestrial-band oscillon-induced backgrounds, these signatures open a CMB-independent gravitational-wave avenue to probe warped-throat physics in the early Universe.",
+   "date": "2026-12-12",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "inflation",
+    "strings"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Simulates DBI warped-throat oscillon formation after inflation and double-peaked GW spectrum, with millihertz relevance; string-inspired reheating, though no LISA analysis.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.19772",
+   "arxiv": "2612.19772",
+   "recid": null,
+   "title": "Finite-Time Coherence and Dissipative-Physics Identifiability in Extreme-Mass-Ratio Inspirals",
+   "authors": [
+    "Jingxu Wu",
+    "Junyi Zhang",
+    "Liangyu Luo"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "Finite observations of extreme-mass-ratio inspirals preserve coherence between nearly degenerate gravitational-wave harmonics. We derive exact coherence bounds and separate physical harmonic interference from shared-parameter projection via a controlled orthogonal-voice construction. A second-order manifold expansion isolates signal nonlinearity from template curvature, verified asymptotically to 0.11% to 2.0%. Full numerical FastEMRIWaveforms Teukolsky validations confirm separable, directionally opposite corrections to LISA dissipative identifiability.",
+   "date": "2026-12-12",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives coherence bounds and identifiability of dissipative physics in EMRIs for LISA with waveform validation; analysis-methodology content.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.19515",
+   "arxiv": "2612.19515",
+   "recid": null,
+   "title": "Scalar in de Sitter and quadratic $\\mathcal{R} ^2 $ gravity: Dyson-Schwinger Approach",
+   "authors": [
+    "Marco Frasca",
+    "Anish Ghoshal"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "Heavy fields during inflation imprint oscillatory, Boltzmann-suppressed signals on primordial non-Gaussianity, with frequency and amplitude fixed by their mass. For an interacting field this mass is the propagator pole, not the curvature of the effective potential. We compute the one-loop resonance of a tilted quartic scalar on four-dimensional de Sitter spacetime from a strict $\\hbar$ expansion of the Dyson-Schwinger hierarchy. The nonzero expectation value $\\langleφ\\rangle$ induces a cubic coupling $g_3=6λ\\langleφ\\rangle$, with $λ$ the quartic self-coupling, whose nonlocal self-energy splits the resonance pole from the curvature of the effective potential. Fixing the field normalization by a Euclidean response condition, we obtain a spectral representation in which three universal functions of the principal-series mass determine the pole-curvature splitting, the residue, and the width. We evaluate them with full curvature dependence and derive their flat-space limits and leading analytic curvature corrections. At large mass the width is suppressed as $e^{-πm/H}$, with $H$ the Hubble scale, whereas the splitting between the pole mass $m_{\\rm pole}$ and the static-response mass $M_C$, defined by the inverse response to a uniform source, tends to the finite flat-space value $m_{\\rm pole}^2-M_C^2=-\\hbar g_3^2(11/6-π/\\sqrt3)/(32π^2)$. Hence even a narrow resonance does not have its pole at $M_C$. The results hold for any canonical scalar with a local cubic self-coupling under the same state and mass assumptions. As an illustrative example we consider quadratic $\\mathcal{R}+\\mathcal{R}^2$ gravity; identifying this field with the scalaron requires a separate matching calculation. Finally, we compare the Dyson-Schwinger and functional renormalization group approaches perturbatively, establish an identity between them, and set up the two-loop extension.",
+   "date": "2026-12-12",
+   "added": "2026-12-16T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes heavy-scalar pole mass splitting in de Sitter motivated by oscillatory non-Gaussianity signals from heavy fields; cosmological collider-adjacent but mostly formal QFT.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.18854",
    "arxiv": "2612.18854",
@@ -67,36 +494,6 @@
    ]
   },
   {
-   "id": "2612.17535",
-   "arxiv": "2612.17535",
-   "recid": null,
-   "title": "Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals",
-   "authors": [
-    "Michele Vallisneri"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.IM"
-   ],
-   "abstract": "The Laser Interferometer Space Antenna will resolve thousands of Galactic binaries. Many will overlap in frequency, and their number in any band is not known in advance. Reversible-jump samplers infer that number jointly with the correlated source parameters, but their birth proposals are inefficient; some codes must be seeded by a separate search. I present Edelweiss, a sampler that draws new sources from a simple normalizing flow trained once on single-source simulations and conditioned on the current residual. The flow proposes frequency and sky position, while the four parameters that enter the signal linearly are drawn from their conditional posterior; Metropolis-Hastings acceptance with the full likelihood corrects for flow and quadrature errors, so the chain samples the exact posterior. In a laptop-scale proof of principle with up to six binaries near 1 mHz, Edelweiss reproduces Bayes factors computed by direct integration and an independent Hamiltonian Monte Carlo reference. It finds all sources without a preliminary search and explores competing configurations of strongly overlapping sources; in a two-source benchmark it yields a thousand effective samples in a minute on a GPU and in half an hour on a laptop CPU. Extended to the full LISA band and to unknown noise, Edelweiss could provide a stand-alone analysis of Galactic binaries; alternatively, its proposal could assist the trans-dimensional samplers of existing pipelines.",
-   "date": "2026-12-10",
-   "added": "2026-12-14T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Reversible-jump sampler with normalizing-flow birth proposals for LISA Galactic binaries, directly addressing global-fit trans-dimensional analysis.",
-     "score": 3
-    }
-   ]
-  },
-  {
    "id": "2612.17525",
    "arxiv": "2612.17525",
    "recid": null,
@@ -157,129 +554,6 @@
      "kind": "agent",
      "label": "Learns instrumental noise PSD under Galactic binary confusion in TDI-2.0 data for Taiji using normalizing flows and Whittle likelihood; directly on noise modelling transferable to LISA.",
      "score": 3
-    }
-   ]
-  },
-  {
-   "id": "2612.17280",
-   "arxiv": "2612.17280",
-   "recid": null,
-   "title": "Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty",
-   "authors": [
-    "Diego Rios",
-    "William H. Kinney"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "astro-ph.IM"
-   ],
-   "abstract": "We present Fisher matrix forecasts for DECIGO parameter reconstruction of stochastic gravitational wave backgrounds from first-order phase transitions, scalar-induced gravitational waves, and cosmic strings. For each source, we compare instrument-only forecasts with forecasts that include a binary-neutron-star foreground and its correlated contribution to the cross-correlation variance, and we separately assess the effects that arise from marginalizing over the foreground's local merger rate density $R_0$. This decomposition allows us to isolate the loss of sensitivity caused by the foreground's presence from the additional degradation in parameter precision that arises when its normalization is unknown and must be jointly fitted. Across all benchmarks normalized to a signal-to-noise ratio of $ρ=10$ in the absence of any foreground, including the binary-neutron-star foreground reduces the signal-to-noise ratio substantially. The penalty from marginalizing over $R_0$ is however strongly source-dependent. These results show that comparable detection significance need not imply comparable parameter precision, as the impact of the foreground uncertainty on source reconstruction depends strongly on spectral morphology and characteristic frequency, and must therefore be assessed on a source-by-source basis.",
-   "date": "2026-12-10",
-   "added": "2026-12-11T10:30:01+00:00",
-   "tags": [
-    "GW",
-    "cosmology",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Fisher forecasts for reconstructing cosmological SGWBs under astrophysical foreground uncertainty with DECIGO; transferable to LISA foreground separation, but not LISA.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.16172",
-   "arxiv": "2612.16172",
-   "recid": null,
-   "title": "Extending Pretrained Gravitational-Wave Inference to Higher-Dimensional Parameter Spaces",
-   "authors": [
-    "Qianyun Yun",
-    "Wenbiao Han",
-    "Haiguang Xu"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.IM"
-   ],
-   "abstract": "Neural posterior estimation (NPE) enables rapid gravitational-wave inference, but extending pretrained models to additional physical parameters typically requires retraining. We introduce a physics-gated low-rank adaptation method that extends a pretrained DINGO model from $D$ to $(D+1)$ dimensions while keeping the original network frozen. With less than $0.05\\%$ of the original model's parameters trainable, the method constructs a joint posterior over the original and additional parameters. We test the method on two beyond-general-relativity waveform extensions: a theory-independent $-1\\mathrm{PN}$ phase deformation and modified dispersion. We validate the method using simulated injections and public O4 gravitational-wave events. This approach efficiently extends NPE models to new physical parameters and marks a practical step toward a foundation-model paradigm for gravitational-wave inference.",
-   "date": "2026-12-10",
-   "added": "2026-12-11T10:30:01+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Extends pretrained neural posterior estimation (DINGO) to extra parameters via low-rank adaptation; ground-based focus, but simulation-based inference method could transfer.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.15862",
-   "arxiv": "2612.15862",
-   "recid": null,
-   "title": "Supersymmetric Edges and Their de Sitter Reflections",
-   "authors": [
-    "Omer Guleryuz"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc"
-   ],
-   "abstract": "When supersymmetry is restored at nonzero gravitino mass, the limiting AdS curvature fixes the de Sitter energy scale of the reflected theory under the goldstino-metric involution of four-dimensional $\\mathcal N=1$ supergravity. We ask which spectral and dynamical properties survive the reflection; the answer depends on how the supersymmetric edge is approached. At finite field distance, an exact minimax criterion determines whether a path in the leading two-field KKLT--KPV model can reach the edge while both goldstino metrics remain positive, and adiabatic and fixed-volume reductions can each miss such a path. Among more than a million type~IIB de Sitter candidates from a single polytope, 307,771 classified local minima admit AdS images, and every image violates the Breitenlohner--Freedman bound in all closed-string moduli. This is no artifact of near-Minkowski tuning: in units set by the negative visible-sector potential, the lightest squared modulus mass exceeds the ceiling for a stable pair by more than a factor of seven. At infinite distance and constant gravitino mass, the restoration rate sets the slope of a reflected inflationary plateau, giving $α_{\\rm eff}=1/4$ for a warped anti-brane uplift on the volume modulus. Four reflected BPS walls of the seven-chiral $S^7$ truncation yield accelerating cosmologies with growing scalar modes missed by the first-order flows. Along each wall, the classical apparent-horizon entropy equals twice the holographic $F$-function of the AdS parent, so the decrease of $F$ towards the infrared becomes the growth of horizon entropy. On the $\\mathcal N=2$ wall, the entropy grows by a factor of $3\\sqrt3/4$, the large-$N$ ratio $F_{\\rm UV}/F_{\\rm IR}$ obtained by supersymmetric localization.",
-   "date": "2026-12-09",
-   "added": "2026-12-11T10:30:01+00:00",
-   "tags": [
-    "cosmology",
-    "strings"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Studies de Sitter reflections of KKLT-type supergravity two-field models, with inflationary plateau slope and accelerating cosmologies; string cosmology with some multifield content.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.13826",
-   "arxiv": "2612.13826",
-   "recid": null,
-   "title": "Bootstrapping the leading scalar bispectrum from flat-space amplitudes in Horndeski power-law inflation",
-   "authors": [
-    "Yulia A. Ageeva",
-    "Maxim A. Stepanov"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "To what extent can primordial non-Gaussianity be reconstructed from flat-space scattering amplitudes? We address this question within the boostless cosmological bootstrap for power-law inflation in cubic Horndeski gravity. Although the leading total-energy singularity and soft consistency relations do not generally determine the bispectrum uniquely, we show that the background dynamics isolate a single cubic interaction enhanced in the small-sound-speed regime. Its derivative structure fixes the momentum dependence, while a single flat-space amplitude determines the overall normalization. The EFT analysis singles out a unique enhanced momentum structure, whose coefficient is subsequently fixed by the flat-space amplitude limit. This allows us to reconstruct the leading scalar bispectrum without evaluating the full set of cosmological time integrals. Our predictions agree with existing direct calculations, illustrating how effective field theory and the cosmological bootstrap can jointly constrain primordial non-Gaussianity beyond the total-energy limit.",
-   "date": "2026-12-08",
-   "added": "2026-12-10T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Bootstraps scalar bispectrum with small sound speed in Horndeski power-law inflation; primordial non-Gaussianity, single-field though.",
-     "score": 2
     }
    ]
   },
@@ -375,40 +649,6 @@
     {
      "kind": "agent",
      "label": "First full-GR numerical computation of scalar-induced GWs from enhanced curvature perturbations, showing multipeaked spectra for space interferometers and PBH abundance bias.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.11696",
-   "arxiv": "2612.11696",
-   "recid": null,
-   "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
-   "authors": [
-    "Aurora Abbondanza",
-    "Arnab Dhani",
-    "Diganta Bandopadhyay",
-    "Lorenzo Pompili",
-    "Alessandra Buonanno",
-    "Jonathan Gair"
-   ],
-   "author_count": 6,
-   "collaborations": [],
-   "categories": [
-    "gr-qc"
-   ],
-   "abstract": "The Laser Interferometer Space Antenna (LISA) will observe gravitational waves from massive black hole binaries (MBHBs) with signal-to-noise ratios (SNRs) up to $\\sim 10^4$. At such SNRs, modeling errors can bias the inferred parameters and compromise LISA's science goals. We study systematic biases in Bayesian parameter estimation of high-mass ($M \\sim 10^7 M_\\odot$), aligned-spin MBHBs, using noiseless injections and a time-domain LISA response. We consider two sources of error: waveform-model inaccuracy, using the difference between two quasicircular models (SEOBNRv5PHM and IMRPhenomTPHM) as a proxy, and missing physics, recovering eccentric SEOBNRv5EHM signals with the same model at zero eccentricity. We extend the analysis to a wider parameter space with a semianalytic likelihood optimization, giving the residual SNR ($ρ_{\\rm res}$), and a Fisher-matrix analysis, each validated against Bayesian results. Both sources of error can significantly bias intrinsic and extrinsic parameters and make the posterior favor the sky position reflected about the detector plane, misleading electromagnetic follow-up. Waveform-model differences leave a $ρ_{\\rm res}$ of up to 15% of the injected SNR (mass ratio $q=4$, large positive primary and negative secondary spin), and a wrong sky mode is selected in up to ~40% of the spin configurations. Neglecting an eccentricity of $e = 0.1$ at a reference frequency of $10^{-4}$ Hz already significantly biases the intrinsic parameters and makes the posterior marginally favor the reflected sky mode. At $e = 0.5$, the fractional residual SNR reaches $\\gtrsim 16$%, and for eccentricities between 0.01 and 0.5 the reflected sky mode is preferred in ~55% to over 80% of the configurations, depending on the spins. High-mass MBHBs require more accurate waveform models, the inclusion of eccentricity, and inference strategies that explore all sky modes.",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Studies waveform inaccuracy and missing eccentricity biasing LISA Bayesian inference of massive black hole binaries, including sky-mode issues; LISA inference-focused but waveform-systematics oriented.",
      "score": 2
     }
    ]
@@ -512,38 +752,6 @@
    ]
   },
   {
-   "id": "2612.06534",
-   "arxiv": "2612.06534",
-   "recid": null,
-   "title": "Quantum Memory and Classicality during Inflation",
-   "authors": [
-    "Kazuki Ikeda",
-    "Yaron Oz"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "astro-ph.CO",
-    "gr-qc",
-    "quant-ph"
-   ],
-   "abstract": "We compare the evolution of inflationary states, entanglement preservation by their reduced dynamics, and the accuracy of stochastic descriptions using Gaussian quantum channels. In constant-turn de Sitter space, convergence to the coupled Bunch--Davies covariance coexists with persistent dependence of the channel on the preparation time, detectable by a fixed thermal input. The same mode mixing produces an exact asymptotic modulation law for the envelope of a localized curvature feature. Its relative amplitude is independent of the bare entropy mass, and we quantify its physical range of applicability. During a finite turn, the entropy mode retains entanglement with an isolated reference through an entanglement-breaking interval of the curvature channel. Subsequent recovery of curvature--reference entanglement establishes failure of completely positive divisibility. The continuously evolved curvature state loses purity throughout this recovery. The final joint output retains substantially more entanglement with the reference than either mode alone. In quantum stochastic inflation, a scalar approximation attains a prescribed accuracy before entanglement breaking in some regimes. In other regimes, explicit Gaussian probes show that the prescribed tolerance is not satisfied uniformly over the observation interval beginning at entanglement breaking.",
-   "date": "2026-12-03",
-   "added": "2026-12-08T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Studies entanglement and classicality in constant-turn de Sitter with entropy mode and finite turns; multifield turning dynamics but quantum-information focus.",
-     "score": 2
-    }
-   ]
-  },
-  {
    "id": "2612.07044",
    "arxiv": "2612.07044",
    "recid": null,
@@ -570,71 +778,6 @@
      "kind": "agent",
      "label": "Hierarchical search and iterative subtraction pipeline for Galactic white dwarf binaries in simulated TianQin data with TDI; closely analogous to LISA global fit.",
      "score": 3
-    }
-   ]
-  },
-  {
-   "id": "2612.06190",
-   "arxiv": "2612.06190",
-   "recid": null,
-   "title": "Accelerating Bayesian inference of GWTC-4.0 with GPU-native samplers",
-   "authors": [
-    "Thomas C. K. Ng",
-    "Robin Chan",
-    "Thibeau Wouters",
-    "Metha Prathaban",
-    "Samson H. W. Leong",
-    "Ben Y. O. Xu",
-    "Charmaine Wong",
-    "Harsh Narola"
-   ],
-   "author_count": 16,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.IM"
-   ],
-   "abstract": "Next-generation gravitational-wave observatories will detect orders of magnitude more signals than current detectors. At this scale, parameter estimation with existing pipelines would become a bottleneck, as it takes hours to days per event. One way to speed up these analyses is GPU-native sampling, which takes advantage of massively parallel hardware. Several such samplers have been developed, but mostly tested on simulated signals or selected events rather than on a full catalogue of real events. We test four of these samplers in Jim on 150 binary-black-hole events from GWTC-4.0, using the full likelihood with the precessing, higher-multipole waveform model IMRPhenomXPHM. We compare their results and speed with reference analyses by the widely used CPU pipeline Bilby-dynesty. Among the four samplers, a parallelised version of the Bilby-dynesty nested sampler agrees with the reference on every event and is an order of magnitude faster, running on one H100 GPU instead of 24 CPU cores. At this speed, all 150 events can be analysed within a week on a single H100 GPU. We also identify what limits the speedup for GPU-native samplers and how future samplers could overcome it. These results show that GPU-native sampling has moved from proof of concept to a validated tool that can analyse a real catalogue considerably faster than the CPU pipeline. This makes it a promising route to parameter estimation for next-generation observatories.",
-   "date": "2026-12-03",
-   "added": "2026-12-04T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Benchmarks GPU-native samplers on 150 GWTC-4.0 events; a sampler-methods study that could transfer to LISA analysis.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.05979",
-   "arxiv": "2612.05979",
-   "recid": null,
-   "title": "Coupling identifiability in cosmological collider physics: Tree protection and loop lifting",
-   "authors": [
-    "Dong Zhang"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "hep-ph",
-    "hep-th"
-   ],
-   "abstract": "Primordial correlations can reveal heavy-particle masses during inflation, but reconstructing their interactions also requires separating coupling changes from mass shifts. We identify a structural limitation of this reconstruction in a model with two heavy scalar fields. When the light-heavy mixing vector is an eigenvector of the heavy coupling matrix, mass refitting hides a particular coupling displacement through second order in the frequency separation. With both masses and two local contact backgrounds free, the weakest bispectrum response is cubic, compared with quadratic at generic couplings. Eliminating the heavy fields shows that the same compensation persists in every fixed pure-light tree correlator of the model. A closed heavy triangle directly probes the heavy combination unsourced by the light field. At a specified aligned baseline, it restores a quadratic minimum after the common fit. This power persists when the other terms of the weak coupling expansion are included at sufficiently small coupling. Three numerical tests support the hierarchy and its misalignment transition; the loop result remains stable to the first correction to the leading nonanalytic signal in the squeezed limit. The result explains why extending tree-level measurements can leave an interaction ambiguity that a quantum loop resolves at a lower order.",
-   "date": "2026-12-03",
-   "added": "2026-12-04T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Studies coupling identifiability in cosmological collider signals with two heavy scalars during inflation; adjacent heavy-field non-Gaussianity topic.",
-     "score": 2
     }
    ]
   },
