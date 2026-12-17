@@ -1,7 +1,146 @@
 {
- "updated": "2026-12-16T16:09:18+00:00",
+ "updated": "2026-12-17T11:47:45+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.26641",
+   "recid": "3243765",
+   "arxiv": "2612.26641",
+   "title": "LISA time-frequency response for frequency-domain waveforms: an application to stellar-mass black hole binaries",
+   "authors": [
+    "Gaël Servignat",
+    "Saptarshi Ghosh",
+    "Quentin Baghi"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "abstract": "We present a formalism that allows to compute an approximate Short Time Fourier Transform (STFT) of a frequency-domain signal represented in amplitude-phase form. The formalism takes advantage of a Taylor expansion of the amplitude and phase to recover a Fresnel kernel-like formal- ism, which is then extended to modulated and delayed signals. The frequency-domain nature of the signal allows to decouple the time-domain impact of modulations and delays on the signal from the signal itself. It is then applied to the response function of the Laser Interferometer Space Antenna (LISA) which allows to compute the instrument's response directly in the STFT space. We finally employ an approximate Time Delay Interferometry (TDI) algorithm to get the full output. This allows to test the formalism in the context of Bayesian parameter estimation (PE) of stellar black hole binaries as seen by LISA, and we validate the formalism performing PE on the so-called Mojito Light dataset, where sources range from SNR of approximately 8 to 19. Taking advantage of JAX and GPU acceleration we are able to reach satisfactory convergence within 1 to 2hrs for all sources.",
+   "date": "2026-12-16",
+   "added": "2026-12-17T11:47:45+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "WDM II"
+    },
+    {
+     "kind": "author",
+     "label": "Quentin Baghi"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.26755",
+   "recid": "3243766",
+   "arxiv": "2612.26755",
+   "title": "LISA time-frequency response for extreme-mass ratio inspirals",
+   "authors": [
+    "Saptarshi Ghosh",
+    "Gaël Servignat",
+    "Quentin Baghi",
+    "Alvin J.K. Chua"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "abstract": "Extreme-mass-ratio inspirals (EMRIs), the capture orbits of stellar-mass compact objects by massive black holes in galactic nuclei, are some of the most intriguing sources for space-based gravitational-wave detectors like LISA. Their astrophysical characteristics could be measured with unmatched precision, providing a powerful probe of galactic environments and enabling strong tests of general relativity. However, due to the complexity of the signal and the large parameter space, their detection and characterisation present a major challenge for astrophysicists. In particular, the computational expense of producing realistic EMRI waveforms with multiple harmonic modes is a major roadblock for Bayesian parameter estimation. To accelerate the likelihood by leveraging the sparsity of EMRI signals in the time-frequency plane, we develop a combined time-frequency representation of both the EMRI waveform and the LISA time-delay interferometry (TDI) response, and implement it in the open-source Python package \\texttt{tfwaves}. It approximates the fiducial short-time Fourier transform (STFT) of a time-domain model by using only the amplitude and phase trajectories of the waveform, evaluating the STFT of each harmonic analytically, and applying the response only to the time-frequency pixels occupied by the retained harmonics. We apply this formalism to the eight EMRI sources of the Mojito Light simulated dataset, and demonstrate its accuracy by showing that Bayesian inference recovers the intrinsic parameters and sky positions of all eight sources, with the residual model error appearing mainly in the luminosity distance. The overall computational cost of our approximation grows linearly with the number of retained harmonics and analysis windows, plus a small fixed overhead from obtaining the EMRI waveform trajectories. One template typically costs a fraction of a second on a single CPU core.",
+   "date": "2026-12-16",
+   "added": "2026-12-17T11:47:45+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "WDM II"
+    },
+    {
+     "kind": "author",
+     "label": "Quentin Baghi"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.25668",
+   "recid": "3243641",
+   "arxiv": "2612.25668",
+   "title": "LISA as a continuous early-warning instrument for massive black-hole binary mergers",
+   "authors": [
+    "Argyro Sasli",
+    "Nikolaos Karnesis",
+    "Michael L. Katz",
+    "Minas Karamanis",
+    "K.E. Saavik Ford",
+    "Barry McKernan",
+    "Michael W. Coughlin",
+    "Vuk Mandic"
+   ],
+   "author_count": 9,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "abstract": "The Laser Interferometer Space Antenna will observe massive black-hole binaries for days to weeks before merger, opening a window for early electromagnetic follow-up. We present HERON, a framework that combines machine learning and Bayesian inference for rapid pre-merger detection and sky localization in the presence of overlapping Galactic signals. A blind matched-filter search coupled with a normalizing flow provides initial posterior estimates in seconds, without prior foreground subtraction. After removing resolved Galactic binaries, \\heron refines these estimates using a Markov chain Monte Carlo sampler that exploits the symmetries of the LISA response to explore multiple sky solutions. On a \\emph{Sangria}-like benchmark, posterior refinement takes approximately 10~minutes on a single GPU, with the $90\\%$ credible sky area decreasing from $48.9\\,\\mathrm{deg}^2$ at 24~hours before merger to $9.9\\,\\mathrm{deg}^2$ at 6~hours. The inferred sky area six hours before merger is comparable to the field of view of the Vera C. Rubin Observatory, highlighting the potential of HERON to guide early optical and X-ray counterpart searches with Rubin, the Argus Array, and NewAthena.",
+   "date": "2026-12-16",
+   "added": "2026-12-17T11:47:45+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Nikos Karnesis"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.25350",
+   "recid": "3243591",
+   "arxiv": "2612.25350",
+   "title": "(No) Swampland Distance Conjecture in Asymptotic Safety",
+   "authors": [
+    "Ivano Basile",
+    "Benjamin Knorr",
+    "Alessia Platania",
+    "Marc Schiffer"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "The swampland distance conjecture posits that infinite-distance limits in the space of vacua or parameters are accompanied by towers of light species, driving the gravitational cutoff (the species scale) parametrically below the Planck scale. In this paper we show that the connection between infinite-distance limits and species limits does not hold in asymptotically safe quantum gravity. After discussing several settings in which the distinction is manifest, we focus on Einstein-Maxwell theory coupled to a massive charged fermion. We estimate the gravitational cutoff with the functional renormalization group, using the Wilson coefficient of the Goroff-Sagnotti term as a proxy. We find that the cutoff remains finite in Planck units as the gauge coupling is sent to zero. Infinite- distance limits are thus not species limits in this setup, reflecting the absence of UV/IR mixing in field-theoretic completions of gravity.",
+   "date": "2026-12-15",
+   "added": "2026-12-17T11:47:45+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.25101",
    "recid": "3243298",
@@ -9602,136 +9741,6 @@
     {
      "kind": "author",
      "label": "Richard Easther"
-    }
-   ],
-   "tags": [
-    "cosmology",
-    "inflation"
-   ]
-  },
-  {
-   "id": "2512.14651",
-   "recid": "3093299",
-   "arxiv": "2512.14651",
-   "title": "Multifield quintessential inflation and Swampland constraints in the IDM",
-   "authors": [
-    "S. Saoud",
-    "M.A. Rbah",
-    "R. Sammani",
-    "E.H. Saidi",
-    "R. Ahl Laamara"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "hep-ph"
-   ],
-   "abstract": "We investigate quintessential inflation in the Inert Doublet Model coupled to a light quintessence field through an exponential interaction. In the Einstein frame, the model forms a noncanonical two-field system with a curved field-space geometry and a Starobinsky-like inflationary plateau. We solve the covariant background and perturbation equations and perform a parameter scan of the exponential slope and the number of inflationary e-folds. The scalar amplitude fixes the inflationary normalization independently at each scan point, rather than selecting a particular value of the quintessence coupling. We find that cumulative entropy-to-curvature transfer significantly modifies the scalar spectrum, while the tensor-to-scalar ratio remains compatible with current CMB limits. The scalar spectral index provides the strongest sensitivity to the exponential coupling. Covariant Swampland diagnostics nevertheless reveal a persistent tension with a strong order-unity de Sitter bound.",
-   "date": "2025-12-16",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Swampland"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.14389",
-   "recid": "3093331",
-   "arxiv": "2512.14389",
-   "title": "Holography and the Swampland: Constraints on Quantum Gravity from Holographic Principles",
-   "authors": [
-    "Sudhaker Upadhyay",
-    "Alexander A. Reshetnyak",
-    "Pavel Yu. Moshin",
-    "Ricardo A. Castro"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc"
-   ],
-   "abstract": "The Swampland Program aims to delineate the space of consistent low-energy effective field theories (EFTs) that admit a UV completion in quantum gravity from those that do not. In parallel, holography, and particularly the AdS/CFT correspondence, offers a non-perturbative definition of quantum gravity in asymptotically anti-de Sitter (AdS) spacetimes. In this paper, we explore the Swampland Conjectures through the lens of holography, focusing on how holographic consistency conditions, such as the convexity of the conformal field theory (CFT) spectrum, the averaged null energy condition (ANEC), and the modular bootstrap, map onto Swampland constraints in the bulk. We argue that the holographic principle provides a geometric realization of Swampland bounds, particularly on scalar field potentials and the absence of long-lived de Sitter vacua. Finally, we discuss how the emergent bulk locality in AdS/CFT provides evidence that the Swampland conjectures may themselves be manifestations of deeper holographic consistency conditions.",
-   "date": "2025-12-16",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Swampland"
-    },
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.14841",
-   "recid": "3093578",
-   "arxiv": "2512.14841",
-   "title": "$i$-incidental $N$-naturalness",
-   "authors": [
-    "Brian Batell",
-    "Akshay Ghalsasi",
-    "Wenjie Huang",
-    "Matthew Low"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "hep-ph"
-   ],
-   "abstract": "$N$-naturalness is a novel solution to the electroweak hierarchy problem which posits $N$ copies of the Standard Model with varying Higgs mass-squared parameters. Reheating proceeds through a \"reheaton\" particle that deposits most of its energy density into the Standard Model and small but potentially measurable fractions into the other copies. Typically the sector with the lightest negative Higgs mass-squared is identified as the Standard Model. We demonstrate that $N$-naturalness admits a broader class of realizations in which the Standard Model is identified with a heavier sector, rather than being restricted to the lightest. This is made possible by resonant mixing between the reheaton and the Higgs, which generically causes one sector to be preferentially reheated and to acquire the largest share of the energy density, singling it out as the Standard Model. We demonstrate that this scenario is consistent with current cosmological bounds on new relativistic degrees of freedom and overclosure constraints from heavy stable relics, while future cosmic microwave background and high redshift surveys will probe significant portions of the remaining parameter space. Furthermore, we highlight the possibility of a novel stochastic gravitational wave spectrum from the many cosmological first order QCD phase transitions occurring across the other sectors.",
-   "date": "2025-12-16",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "SGWBinner release"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "2512.14204",
-   "recid": "3093333",
-   "arxiv": "2512.14204",
-   "title": "Cosmic Lockdown: When Decoherence Saves the Universe from Tunneling",
-   "authors": [
-    "Robson Christie",
-    "Jaewoo Joo",
-    "Greg Kaplanek",
-    "Vincent Vennin",
-    "David Wands"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc",
-    "quant-ph"
-   ],
-   "abstract": "We investigate how quantum decoherence influences the tunneling dynamics of quantum fields in cosmological spacetimes. Specifically, we study a scalar field in an asymmetric double-well potential during inflation, coupled to environmental degrees of freedom provided by a continuum of spectator fields. This setup enables a systematic derivation of both Markovian and non-Markovian master equations, along with their stochastic unravelings, which we solve numerically. We find that, while decoherence is essential for suppressing quantum interference between vacua, its impact on the relative vacuum populations is limited. Fields heavier than the Hubble scale relax adiabatically toward the true vacuum with high probability, while lighter fields exhibit non-adiabatic enhancements of false-vacuum occupation. Once the system has decohered, quantum tunneling between vacua becomes strongly suppressed, effectively locking the system into the stochastically selected local minimum. This ``cosmic lockdown'' mechanism is a manifestation of the quantum Zeno effect: environmental monitoring stabilizes enhanced false-vacuum occupation for light fields by preventing them from tunneling.",
-   "date": "2025-12-16",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "David Wands"
     }
    ],
    "tags": [
