@@ -1,6 +1,229 @@
 {
- "triaged_through": "2026-12-16T10:30:02+00:00",
+ "triaged_through": "2026-12-17T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.26755",
+   "arxiv": "2612.26755",
+   "recid": null,
+   "title": "LISA time-frequency response for extreme-mass ratio inspirals",
+   "authors": [
+    "Saptarshi Ghosh",
+    "Gaël Servignat",
+    "Quentin Baghi",
+    "Alvin J. K. Chua"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "abstract": "Extreme-mass-ratio inspirals (EMRIs), the capture orbits of stellar-mass compact objects by massive black holes in galactic nuclei, are some of the most intriguing sources for space-based gravitational-wave detectors like LISA. Their astrophysical characteristics could be measured with unmatched precision, providing a powerful probe of galactic environments and enabling strong tests of general relativity. However, due to the complexity of the signal and the large parameter space, their detection and characterisation present a major challenge for astrophysicists. In particular, the computational expense of producing realistic EMRI waveforms with multiple harmonic modes is a major roadblock for Bayesian parameter estimation. To accelerate the likelihood by leveraging the sparsity of EMRI signals in the time-frequency plane, we develop a combined time-frequency representation of both the EMRI waveform and the LISA time-delay interferometry (TDI) response, and implement it in the open-source Python package \\texttt{tfwaves}. It approximates the fiducial short-time Fourier transform (STFT) of a time-domain model by using only the amplitude and phase trajectories of the waveform, evaluating the STFT of each harmonic analytically, and applying the response only to the time-frequency pixels occupied by the retained harmonics. We apply this formalism to the eight EMRI sources of the Mojito Light simulated dataset, and demonstrate its accuracy by showing that Bayesian inference recovers the intrinsic parameters and sky positions of all eight sources, with the residual model error appearing mainly in the luminosity distance. The overall computational cost of our approximation grows linearly with the number of retained harmonics and analysis windows, plus a small fixed overhead from obtaining the EMRI waveform trajectories. One template typically costs a fraction of a second on a single CPU core.",
+   "date": "2026-12-16",
+   "added": "2026-12-17T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Builds a time-frequency LISA TDI response for EMRIs (tfwaves) to speed Bayesian inference on Mojito Light data; transferable LISA response and analysis methods.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.26641",
+   "arxiv": "2612.26641",
+   "recid": null,
+   "title": "LISA time-frequency response for frequency-domain waveforms: an application to stellar-mass black hole binaries",
+   "authors": [
+    "Gaël Servignat",
+    "Saptarshi Ghosh",
+    "Quentin Baghi"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "abstract": "We present a formalism that allows to compute an approximate Short Time Fourier Transform (STFT) of a frequency-domain signal represented in amplitude-phase form. The formalism takes advantage of a Taylor expansion of the amplitude and phase to recover a Fresnel kernel-like formal- ism, which is then extended to modulated and delayed signals. The frequency-domain nature of the signal allows to decouple the time-domain impact of modulations and delays on the signal from the signal itself. It is then applied to the response function of the Laser Interferometer Space Antenna (LISA) which allows to compute the instrument's response directly in the STFT space. We finally employ an approximate Time Delay Interferometry (TDI) algorithm to get the full output. This allows to test the formalism in the context of Bayesian parameter estimation (PE) of stellar black hole binaries as seen by LISA, and we validate the formalism performing PE on the so-called Mojito Light dataset, where sources range from SNR of approximately 8 to 19. Taking advantage of JAX and GPU acceleration we are able to reach satisfactory convergence within 1 to 2hrs for all sources.",
+   "date": "2026-12-16",
+   "added": "2026-12-17T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Develops LISA time-frequency response and TDI for frequency-domain waveforms, validated by Bayesian parameter estimation on the Mojito Light mock dataset.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.25715",
+   "arxiv": "2612.25715",
+   "recid": null,
+   "title": "A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry",
+   "authors": [
+    "Christopher Anderson",
+    "Tzu-Ching Chang",
+    "Kris Pardo"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "abstract": "Many modern photometric space telescopes, such as Roman, Kepler, and Gaia, repeatedly measure(d) the angular positions of millions of stars over multi-year missions with sampling cadences ranging from a few minutes to about a month, achieving $\\sim$milli-arcsecond precision per sample per star. This raises the exciting possibility of astrometric gravitational wave (GW) detection at frequencies complementary to Pulsar Timing Arrays and laser interferometric detectors like LIGO, Virgo, KAGRA, and LISA. This paper develops a formalism for measuring gravitational waves with relative astrometry for fixed-field observations in the presence of the two leading systematic uncertainties: (1) uncertain absolute pointing direction and (2) relativistic aberration due to orbital velocity, which together are known as differential velocity aberration (DVA). We derive two spatial DVA-free modes that are sensitive to gravitational waves and insensitive to DVA. We demonstrate that, given a sufficiently accurate focal plane model, and assuming that any un-calibrated time-dependent fluctuations in the optics and focal plane couple minimally to the DVA-free modes, these modes cut through the $\\sim10$ order-of-magnitude difference between the DVA systematic and the GW signal to place un-biased constraints on the amplitude of gravitational waves. This enables near-optimal GW constraints without requiring otherwise unrealistically precise modeling or measurement of orbital velocity and telescope pointing. Strain sensitivity curves, applicable to any general fixed-field astrometric observations, are presented. We also present simulations of observations applied to Roman's GBTDS. Though this paper focuses on the stochastic gravitational wave background (GWB), this technique is equally applicable to searches for single gravitational wave sources.",
+   "date": "2026-12-16",
+   "added": "2026-12-17T10:30:02+00:00",
+   "tags": [
+    "GW"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Develops astrometric gravitational-wave detection formalism with DVA-free modes for stochastic background; a new tracking-based detection approach, though not pulsar timing or LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.25668",
+   "arxiv": "2612.25668",
+   "recid": null,
+   "title": "LISA as a continuous early-warning instrument for massive black-hole binary mergers",
+   "authors": [
+    "Argyro Sasli",
+    "Nikolaos Karnesis",
+    "Michael L. Katz",
+    "Minas Karamanis",
+    "K. E. Saavik Ford",
+    "Barry McKernan",
+    "Michael W. Coughlin",
+    "Vuk Mandic"
+   ],
+   "author_count": 9,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "abstract": "The Laser Interferometer Space Antenna will observe massive black-hole binaries for days to weeks before merger, opening a window for early electromagnetic follow-up. We present HERON, a framework that combines machine learning and Bayesian inference for rapid pre-merger detection and sky localization in the presence of overlapping Galactic signals. A blind matched-filter search coupled with a normalizing flow provides initial posterior estimates in seconds, without prior foreground subtraction. After removing resolved Galactic binaries, \\heron{} refines these estimates using a Markov chain Monte Carlo sampler that exploits the symmetries of the LISA response to explore multiple sky solutions. On a \\emph{Sangria}-like benchmark, posterior refinement takes approximately 10~minutes on a single GPU, with the $90\\%$ credible sky area decreasing from $48.9\\,\\mathrm{deg}^2$ at 24~hours before merger to $9.9\\,\\mathrm{deg}^2$ at 6~hours. The inferred sky area six hours before merger is comparable to the field of view of the Vera C.\\ Rubin Observatory, highlighting the potential of HERON to guide early optical and X-ray counterpart searches with Rubin, the Argus Array, and NewAthena.",
+   "date": "2026-12-16",
+   "added": "2026-12-17T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "HERON pipeline for LISA massive black-hole binary pre-merger detection with Galactic foreground overlap on Sangria-like data; LISA analysis, though not global fit or SGWB.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.25549",
+   "arxiv": "2612.25549",
+   "recid": null,
+   "title": "Clock-Phase Effective Field Theory for Rolling and Rotating Complex Scalars",
+   "authors": [
+    "Yang Bai",
+    "Joshua Berger",
+    "Zibo Shen"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "abstract": "Complex scalar fields play an important role in cosmological models of the early universe. A homogeneous complex scalar can roll in the radial direction and rotate in phase. We systematically construct a general clock--phase effective field theory (EFT) for fluctuations about such a background, using the radial amplitude as a local clock. In flat spacetime, the background breaks time translations and internal $U(1)$ symmetry independently while preserving spatial translations and rotations. Using the coset construction and inverse Higgs constraints, we derive the leading interactions of the clock and phase fields for any general $U(1)$-invariant potential. We match the Wilson coefficients to explicit microscopic models and identify the limits that reproduce the superfluid EFT and the EFT of single-field inflation. For a canonical complex scalar, the matched theory has one gapless branch and one gapped branch at leading order in a local adiabatic expansion. For a background that spontaneously breaks classical conformal symmetry, the general EFT retains a dilaton field after imposing the inverse Higgs constraints. This dilaton field is redundant for microscopic models with a single complex scalar, but can describe a third independent fluctuation when an additional real scalar supplies a separate order parameter. Finally, we couple the EFT to gravity and recover hyperinflation as an example of multifield inflation. We show that varying an independent cubic coupling changes the shape of the curvature bispectrum at fixed tree-level power spectrum.",
+   "date": "2026-12-15",
+   "added": "2026-12-17T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Builds EFT for rolling and rotating complex scalars, recovering hyperinflation and multifield bispectrum shape changes; multifield inflation as a significant part.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.25294",
+   "arxiv": "2612.25294",
+   "recid": null,
+   "title": "How Many Anti-Branes Fit in a Klebanov-Strassler Throat?",
+   "authors": [
+    "Severin Lüst"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "We numerically construct fully backreacted solutions for anti-D3 branes smeared over the tip of the Klebanov-Strassler throat. We find that these solutions exist only if the number of antibranes does not exceed $g_s M^2 / 93$, where $g_s$ is the string coupling and $M$ the RR three-form flux. This bound severely constrains KKLT-like de Sitter vacua in type IIB orientifold compactifications. We also find a discrete ladder of regular non-supersymmetric solutions with Klebanov-Strassler asymptotics. Each gives rise to a distinct family of antibrane solutions subject to an analogous bound.",
+   "date": "2026-12-15",
+   "added": "2026-12-17T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "strings"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Backreacted anti-D3 branes in Klebanov-Strassler throat give a bound constraining KKLT-like de Sitter vacua; string de Sitter construction with cosmological implications.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.25296",
+   "arxiv": "2612.25296",
+   "recid": null,
+   "title": "Ultracompact minihalo abundances and their implications for primordial black hole formation",
+   "authors": [
+    "Djuna Croon",
+    "Sergio Sevillano Muñoz",
+    "Torsten Bringmann"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "Ultracompact minihalos (UCMHs) and primordial black holes (PBHs) probe the same primordial density fluctuations, but form from overdensities of vastly different amplitudes. A cosmologically relevant PBH abundance therefore generically implies a large population of UCMHs, strongly constrained by observations on scales $k\\lesssim 10^6\\,{\\rm Mpc}^{-1}$, unless PBHs constitute all of dark matter. We critically review commonly used prescriptions to compute the final abundances of these objects -- single-scale, Press-Schechter, peaks theory, excursion sets -- and show that they disagree substantially, with a larger ambiguity in UCMH than in PBH formation because the former is both delayed and more scale-dependent. We point out a misconception in the literature in how the collapse criterion should be applied for extended primordial power spectra, and present an improved prescription for converting initial mass functions to final object abundances that can be matched to observational constraints. Taking into account these improvements, which we respectively refer to as collapse scale smoothing and first-collapse constraint evaluation, we demonstrate that much of the aforementioned ambiguity disappears. We quantify in detail how the remaining prescription dependence of the abundance propagates into very robust constraints on small-scale enhancements of the primordial power spectrum. An important conclusion of our analysis is that it is very difficult to accommodate scenarios with PBH mass distributions that contain a cosmologically significant abundance of PBHs with masses $m_{\\rm PBH}\\gtrsim0.1\\,M_\\odot$. We demonstrate that this conclusion holds for a wide range of spectral shapes of the primordial power spectrum as well as deviations from Gaussianity. Along with our analysis, we release the code ucmhcalc for a model-flexible primordial power spectrum to constraint mapping.",
+   "date": "2026-12-15",
+   "added": "2026-12-17T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes UCMH and PBH abundances from enhanced small-scale primordial power spectra and derives robust constraints on such enhancements; adjacent PBH topic.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.24908",
    "arxiv": "2612.24908",
@@ -135,41 +358,6 @@
    ]
   },
   {
-   "id": "2612.23430",
-   "arxiv": "2612.23430",
-   "recid": null,
-   "title": "Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast",
-   "authors": [
-    "Aya Ghaleb",
-    "Jonas El Gammal",
-    "Gabriele Franciolini",
-    "Theodoros Papanikolaou",
-    "Mauro Pieroni",
-    "Ivonne Zavala"
-   ],
-   "author_count": 6,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "abstract": "Second-order gravitational waves (GWs) induced by primordial curvature perturbations carry information about both the primordial spectrum and the thermal history of the Universe during their production. The Laser Interferometer Space Antenna (LISA) offers a unique opportunity to probe this information at small primordial scales. While most forecasts assume radiation domination (RD), the expansion history before Big Bang Nucleosynthesis remains largely unconstrained. We extend the SIGWAY code to production during epochs of constant equation of state and develop SIGWKernels to compute the effect of a finite-duration transition from early matter to radiation domination on the GWs. We perform state-of-the-art Bayesian inference forecasts on mock LISA data to investigate joint reconstruction of primordial fluctuations and thermal history, including instrumental noise and astrophysical foregrounds. We find that a constant equation of state is degenerate with the primordial peak position, unless the signal tails are resolved. For transitions of finite duration, in which early matter domination ends gradually, the transition scale can be tightly constrained under the adopted source assumptions, while the transition speed remains correlated with primordial-spectrum parameters and becomes poorly constrained as the response approaches the instantaneous-transition limit. We finally consider a spectator-curvaton scenario with a slower transition, illustrating the dependence of thermal-history reconstruction on the signal model and the spectral features accessible to LISA.",
-   "date": "2026-12-14",
-   "added": "2026-12-16T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "cosmology",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Bayesian forecasts on mock LISA data reconstructing primordial spectrum and pre-BBN thermal history from scalar-induced GWs, including noise and foregrounds.",
-     "score": 3
-    }
-   ]
-  },
-  {
    "id": "2612.23387",
    "arxiv": "2612.23387",
    "recid": null,
@@ -200,39 +388,6 @@
      "kind": "agent",
      "label": "Ultra-slow-roll alpha-attractor with PBH and SIGW constraints plus LISA detectability; single-field, compared with multifield case, so adjacent topic.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.23246",
-   "arxiv": "2612.23246",
-   "recid": null,
-   "title": "Biases in the Separation of the Stochastic Gravitational-Wave Components at LISA: Source Resolvability Makes the Templates Interdependent",
-   "authors": [
-    "Marco Finetti",
-    "Nikolaos Karnesis",
-    "Germano Nardini"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.IM",
-    "gr-qc"
-   ],
-   "abstract": "We identify a source of bias in the separation of the stochastic gravitational-wave components at LISA. Current approaches separate the stochastic gravitational-wave components using flexible, parametric templates that accurately model the overall signal caused by the unresolved binaries of \\emph{each} astrophysical population. However, each template is derived for one source class at a time (e.g., Galactic binaries or extreme mass-ratio inspirals), with the instrumental noise as the only other contribution to the stochastic floor, without accounting for the changes induced by the other stochastic components. We show that the coexistence of multiple stochastic components alters the templates. While one could in principle construct improved templates that account for the coexistence of several astrophysical populations, this becomes computationally prohibitive if an unknown cosmological component is present. We quantify the resulting bias for several cosmological-signal benchmarks. For signals peaked near the knee of the Galactic stochastic signal, the bias in the reconstructed cosmological parameters can exceed ten times their statistical uncertainties, jeopardizing the conclusions of current forecasts. For flat signals, the cosmological amplitude is recovered, but the bias is transferred to the parameters of the Galactic template. Our findings suggest that achieving an unbiased separation of the stochastic components may require incorporating information inferred from the resolved sources identified by the global fit.",
-   "date": "2026-12-14",
-   "added": "2026-12-16T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "cosmology",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Shows template interdependence biases separation of cosmological and astrophysical stochastic components at LISA, motivating global-fit information; core SGWB separation topic.",
-     "score": 3
     }
    ]
   },
