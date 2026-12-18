@@ -1,7 +1,72 @@
 {
- "updated": "2026-12-17T11:47:45+00:00",
+ "updated": "2026-12-18T11:28:44+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.27379",
+   "recid": "3244546",
+   "arxiv": "2612.27379",
+   "title": "Batched nested sampling with adaptive differential-evolution moves",
+   "authors": [
+    "James Alvey",
+    "Chiara Cecchini",
+    "Mauro Pieroni"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "gr-qc",
+    "physics.data-an"
+   ],
+   "abstract": "Nested sampling (NS) yields the Bayesian evidence and posterior distribution in a single run. Most of its cost lies in drawing new points above a rising likelihood threshold. Building on differential-evolution (DE) kernels already proposed in the literature, we present NS-ADE, a gradient-free nested sampler relying on adaptive DE (ADE) moves, naturally following the shape of the live points and adapting their step size and the number of updated coordinates during the run. The public JAX-based package NestDE implements this strategy. By evolving live points in parallel, with one likelihood call per step, NS-ADE achieves a high GPU evaluation rate. The adaptive part of the algorithm also improves the overall efficiency as far as the total number of evaluations is concerned. On benchmarks with known solutions and of different complexity, we verified that NS-ADE recovers the evidence and posterior in up to 100-dimensional setups with accuracy and performance competitive with other publicly available samplers. Finally, we demonstrate the effectiveness of NS-ADE for gravitational-wave data analysis by applying it to GW150914.",
+   "date": "2026-12-16",
+   "added": "2026-12-18T11:28:44+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Mauro Pieroni"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "inspire:3243974",
+   "recid": "3243974",
+   "arxiv": null,
+   "title": "Beta-corrected thawing dark energy: Constraints from DESI DR2, Supernovae, CMB, and Swampland diagnostics",
+   "authors": [
+    "S.E. Charhbili",
+    "R. Sammani",
+    "L.B. Drissi",
+    "E.H. Saidi"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [],
+   "abstract": "We investigate a beta-corrected thawing dark-energy framework and examine whether it can support mild dark-energy evolution while remaining close to Λ CDM. Its two sampled parameters, λ V and β , are motivated by the potential gradient and scalar-field acceleration, while their ratio λ V / ( 1 + β ) controls the implemented background history. We constrain this history using DESI DR2 BAO, Pantheon Plus, Union3, and Planck CMB information. We perform MCMC sampling and compare the framework with Λ CDM using the best-found likelihood values and AIC and BIC estimates. The low-redshift combinations allow the largest departures from the cosmological-constant limit, with the strongest local improvement, Δ χ 2 = − 15.977 , obtained for DESI DR2 combined with Pantheon Plus. Adding CMB information moves the equation of state closer to −1 within the same prescribed thawing regime and reduces the local improvements to Δ χ 2 = − 8.811 for Pantheon Plus and Δ χ 2 = − 1.631 for Union3. We also examine how these constraints affect Swampland-inspired gradient and field-excursion benchmarks. The numerically integrated field excursion is sub-Planckian for all stored posterior samples, so the fraction satisfying both unit benchmarks is determined by the sampled potential-gradient threshold. Across the four dataset combinations, this fraction ranges from approximately 86% for DESI DR2+Pantheon Plus to 16% for CMB+DESI DR2+Union3. Taken together, the results show that the observations accommodate mild thawing-like evolution, with lower best-found χ 2 values than Λ CDM across all four dataset combinations and improvements that vary by dataset. •A beta-corrected thawing model is tested with current cosmological data.•DESI DR2, supernovae, and Planck constrain the dark-energy parameters.•Low-redshift combinations yield lower best-found χ 2 than Λ CDM.•CMB data shift the equation of state closer to a cosmological constant.•Swampland benchmark fractions vary across dataset combinations.",
+   "date": "2026-12-11",
+   "added": "2026-12-18T11:28:44+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    },
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.26641",
    "recid": "3243765",
@@ -9648,104 +9713,6 @@
    "tags": [
     "strings",
     "swampland"
-   ]
-  },
-  {
-   "id": "2512.15855",
-   "recid": "3093893",
-   "arxiv": "2512.15855",
-   "title": "Charged black holes in the 1/N expansion",
-   "authors": [
-    "Georges Obied",
-    "Mario Reig"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "We study some implications of $SU(N)\\times U(1)$ theories coupled to gravity in the large-$N$ limit. We find that in theories with quarks transforming as $q\\sim (\\mathbf{N},1)$, black holes (BH) with charge larger than a critical value approach extremality $(M_{\\rm BH}=\\sqrt{2} M_{\\rm Pl} Q_{\\rm BH})$ as they evaporate. This occurs because BHs in this theory can only lose charge by emitting baryons, a process suppressed by a combinatoric factor $e^{-N\\log N}$. Once extremality is reached the BH evolution halts for exponentially long times, $τ_{\\rm BH}\\gtrsim e^{N\\log N}$, without being protected by any symmetry. At times $t\\ggτ_{\\rm BH}$ the BH forms a cloud of deconfined quarks around it, a \\textit{quark corona}. The quarks are connected to the horizon by strings extending throughout distances that can be much larger than the inverse of the confinement scale, $Λ_N^{-1}$. Strikingly, due to energy conservation, these long strings cannot break even for light quarks. These effects can be further enhanced in clockwork-like theories based on Yang-Mills sectors of the type, $SU(N_1)\\times SU(N_2)\\times ...\\times U(1)$. As an application to phenomenology, we give examples where BHs as light as one gram survive until today without evaporating, opening up regions of parameter space for primordial BH dark matter previously excluded by Hawking evaporation. This result relies only on large-$N$ combinatorics and is independent of the radiation mechanism from the BH, particle masses, and confinement scale. The theories we discuss pass non-trivial tests imposed by Swampland conjectures, including completeness of the spectrum as well as the weak gravity conjecture.",
-   "date": "2025-12-17",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.15833",
-   "recid": "3093895",
-   "arxiv": "2512.15833",
-   "title": "The Simons Observatory: forecasted constraints on primordial gravitational waves with the expanded array of Small Aperture Telescopes",
-   "authors": [
-    "I. Abril-Cabezas",
-    "S. Adachi",
-    "P. Ade",
-    "A.E. Adler",
-    "P. Agrawal",
-    "J. Aguirre",
-    "S. Aiola",
-    "T. Alford"
-   ],
-   "author_count": 482,
-   "collaborations": [
-    "Simons Observatory"
-   ],
-   "categories": [
-    "astro-ph.CO",
-    "hep-ex",
-    "hep-th"
-   ],
-   "abstract": "We present updated forecasts for the scientific performance of the degree-scale (0.5 deg FWHM at 93 GHz), deep-field survey to be conducted by the Simons Observatory (SO). By 2027, the SO Small Aperture Telescope (SAT) complement will be doubled from three to six telescopes, including a doubling of the detector count in the 93 GHz and 145 GHz channels to 48,160 detectors. Combined with a planned extension of the survey duration to 2035, this expansion will significantly enhance SO's search for a $B$-mode signal in the polarisation of the cosmic microwave background, a potential signature of gravitational waves produced in the very early Universe. Assuming a $1/f$ noise model with knee multipole $\\ell_{\\rm knee} = 50$ and a moderately complex model for Galactic foregrounds, we forecast a $1σ$ (or 68% confidence level) constraint on the tensor-to-scalar ratio $r$ of $σ_r = 1.2\\times10^{-3}$, assuming no primordial $B$-modes are present. This forecast assumes that 70% of the $B$-mode lensing signal can ultimately be removed using high resolution observations from the SO Large Aperture Telescope (LAT) and overlapping large-scale structure surveys. For more optimistic assumptions regarding foregrounds and noise, and assuming the same level of delensing, this forecast constraint improves to $σ_r = 7\\times10^{-4}$. These forecasts represent a major improvement in SO's constraining power, being a factor of around 2.5 times better than what could be achieved with the originally planned campaign, which assumed the existing three SATs would conduct a five-year survey.",
-   "date": "2025-12-17",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Katie Freese"
-    }
-   ],
-   "tags": [
-    "cosmology",
-    "inflation"
-   ]
-  },
-  {
-   "id": "2512.15292",
-   "recid": "3093694",
-   "arxiv": "2512.15292",
-   "title": "Ultralight Dark Matter Constraints from NanoHertz Gravitational Waves",
-   "authors": [
-    "Shreyas Tiruvaskar",
-    "Russell Boey",
-    "Richard Easther",
-    "Chris Gordon"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "abstract": "We investigate the impact of ultralight dark matter (ULDM) on the mergers of supermassive black holes (SMBH) and the resulting stochastic gravitational wave background. ULDM is based on exceptionally light particles and yields galactic halos with dense central solitons. This increases the drag experienced by binary SMBH, decreasing merger times and potentially suppressing gravitational radiation from the binary at low frequencies. We develop semi-analytic models for the decay of SMBH binaries in ULDM halos and use current pulsar timing array (PTA) measurements to constrain the ULDM particle mass and its fractional contribution to the dark matter content of the universe. We find a median ULDM particle mass of $7. \\times 10^{-22}$ eV and show that scaling relations suggest that the drag remains effective at relatively low ULDM fractions, which are consistent with all other constraints on the model. Consequently, future pulsar timing measurements will be a sensitive probe of any ULDM contribution to the overall dark matter content of the universe.",
-   "date": "2025-12-17",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Richard Easther"
-    }
-   ],
-   "tags": [
-    "cosmology",
-    "inflation"
    ]
   },
   {
