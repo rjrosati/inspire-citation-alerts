@@ -1,68 +1,134 @@
 {
- "triaged_through": "2026-12-17T10:30:02+00:00",
+ "triaged_through": "2026-12-18T10:30:02+00:00",
  "items": [
   {
-   "id": "2612.26755",
-   "arxiv": "2612.26755",
+   "id": "2612.29224",
+   "arxiv": "2612.29224",
    "recid": null,
-   "title": "LISA time-frequency response for extreme-mass ratio inspirals",
+   "title": "Exact Multifield Perturbations Beyond de Sitter",
    "authors": [
-    "Saptarshi Ghosh",
-    "Gaël Servignat",
-    "Quentin Baghi",
-    "Alvin J. K. Chua"
+    "Margherita Putti",
+    "Diederik Roest"
    ],
-   "author_count": 4,
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-th"
+   ],
+   "abstract": "We derive solutions for inflationary backgrounds with turns in field space that are exact in constant Hubble flow parameter, turn rate, and entropy mass. Identifying the curvature momentum and the entropy perturbation as relevant variables, we show that the mode equations obey a coupled Bessel system, with Bessel indices set by the Hubble flow parameter and entropy mass. We prove that systems with integer-shifted Bessel indices are canonically equivalent and {construct outgoing solutions for continuous shifts}. Imposing Bunch-Davies initial conditions, we construct the exact mode functions and calculate the late-time power spectra. It follows that turning suppresses the tensor-to-scalar ratio while leaving the curvature spectral index invariant. To our knowledge, this is the first exact solution for multifield inflation beyond slow roll that is compatible with CMB observations.",
+   "date": "2026-12-17",
+   "added": "2026-12-18T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives exact multifield perturbation solutions with constant turn rate and entropy mass, giving power spectra; directly core multifield turning-trajectory inflation.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.28780",
+   "arxiv": "2612.28780",
+   "recid": null,
+   "title": "What's the speed limit for classical gravitational wave inference?",
+   "authors": [
+    "James Alvey",
+    "Lawrence Berry",
+    "Chiara Cecchini",
+    "Robin Chan",
+    "Iman Faisal",
+    "Will Handley",
+    "Toby Lovick",
+    "Harsh Narola"
+   ],
+   "author_count": 16,
    "collaborations": [],
    "categories": [
     "gr-qc",
-    "astro-ph.HE"
+    "astro-ph.HE",
+    "astro-ph.IM"
    ],
-   "abstract": "Extreme-mass-ratio inspirals (EMRIs), the capture orbits of stellar-mass compact objects by massive black holes in galactic nuclei, are some of the most intriguing sources for space-based gravitational-wave detectors like LISA. Their astrophysical characteristics could be measured with unmatched precision, providing a powerful probe of galactic environments and enabling strong tests of general relativity. However, due to the complexity of the signal and the large parameter space, their detection and characterisation present a major challenge for astrophysicists. In particular, the computational expense of producing realistic EMRI waveforms with multiple harmonic modes is a major roadblock for Bayesian parameter estimation. To accelerate the likelihood by leveraging the sparsity of EMRI signals in the time-frequency plane, we develop a combined time-frequency representation of both the EMRI waveform and the LISA time-delay interferometry (TDI) response, and implement it in the open-source Python package \\texttt{tfwaves}. It approximates the fiducial short-time Fourier transform (STFT) of a time-domain model by using only the amplitude and phase trajectories of the waveform, evaluating the STFT of each harmonic analytically, and applying the response only to the time-frequency pixels occupied by the retained harmonics. We apply this formalism to the eight EMRI sources of the Mojito Light simulated dataset, and demonstrate its accuracy by showing that Bayesian inference recovers the intrinsic parameters and sky positions of all eight sources, with the residual model error appearing mainly in the luminosity distance. The overall computational cost of our approximation grows linearly with the number of retained harmonics and analysis windows, plus a small fixed overhead from obtaining the EMRI waveform trajectories. One template typically costs a fraction of a second on a single CPU core.",
-   "date": "2026-12-16",
-   "added": "2026-12-17T10:30:02+00:00",
+   "abstract": "Parameter estimation and model comparison underpin many of the results in gravitational wave (GW) astronomy. As sensitivity improves, new detectors promise to come online, and catalogues grow, these techniques are pushed to their limits. Classical stochastic sampling methods remain a standard tool for this task, but are commonly thought of as computationally expensive. On the other hand, amortised simulation-based inference methods have set a definitive benchmark of seconds per event. In this work, we show that combining algorithmic development, hardware optimisation, and an adaptive inference pipeline finally brings full fidelity, flexible GW inference with classical sampling back in line with this machine learning frontier.",
+   "date": "2026-12-17",
+   "added": "2026-12-18T10:30:02+00:00",
    "tags": [
     "GW",
-    "LISA",
     "data analysis"
    ],
    "why": [
     {
      "kind": "agent",
-     "label": "Builds a time-frequency LISA TDI response for EMRIs (tfwaves) to speed Bayesian inference on Mojito Light data; transferable LISA response and analysis methods.",
+     "label": "Speeds up classical stochastic-sampling GW parameter estimation with algorithmic and hardware optimisation; methods could transfer to LISA analysis, though focused on ground-based events.",
      "score": 2
     }
    ]
   },
   {
-   "id": "2612.26641",
-   "arxiv": "2612.26641",
+   "id": "2612.28732",
+   "arxiv": "2612.28732",
    "recid": null,
-   "title": "LISA time-frequency response for frequency-domain waveforms: an application to stellar-mass black hole binaries",
+   "title": "Probing full-shape cosmological collider signals with dark-ages 21 cm fluctuations",
    "authors": [
-    "Gaël Servignat",
-    "Saptarshi Ghosh",
-    "Quentin Baghi"
+    "Shuntaro Aoki",
+    "Tomo Takahashi"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph",
+    "hep-th"
+   ],
+   "abstract": "We study cosmological-collider signals in Dark-Ages 21 cm observations using the full momentum dependence of scalar exchange bispectra. We consider single-, double-, and triple-exchange topologies and compare their full shapes with the conventional squeezed-limit clock template. We find that the full exchange bispectra can have only modest overlap with the clock template over the complete triangle domain, despite their close resemblance in sufficiently squeezed configurations. Assuming a cosmic-variance-limited survey, we perform a Fisher matrix analysis to forecast constraints on the exchange amplitude and mass parameter. As a result, the efficiency of particle-mass spectroscopy varies strongly and nonmonotonically with both the exchanged mass and the exchange topology. We further examine the impact of marginalizing over local, equilateral, and orthogonal templates, and extend the analysis to nonperturbative quadratic mixing, which can substantially alter the mass information carried by the full bispectrum. We also examine the robustness of our forecasts against uncertainties in the secondary bispectrum and changes in the maximum interferometer baseline. These results demonstrate that signal detectability and particle-mass spectroscopy are distinct aspects of cosmological-collider searches and motivate to use the full bispectrum shapes in 21 cm forecasts.",
+   "date": "2026-12-17",
+   "added": "2026-12-18T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Forecasts cosmological-collider exchange bispectra in dark-ages 21 cm including quadratic mixing; adjacent topic of heavy-field non-Gaussianity.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.27379",
+   "arxiv": "2612.27379",
+   "recid": null,
+   "title": "Batched nested sampling with adaptive differential-evolution moves",
+   "authors": [
+    "James Alvey",
+    "Chiara Cecchini",
+    "Mauro Pieroni"
    ],
    "author_count": 3,
    "collaborations": [],
    "categories": [
+    "astro-ph.IM",
     "gr-qc",
-    "astro-ph.HE"
+    "physics.data-an"
    ],
-   "abstract": "We present a formalism that allows to compute an approximate Short Time Fourier Transform (STFT) of a frequency-domain signal represented in amplitude-phase form. The formalism takes advantage of a Taylor expansion of the amplitude and phase to recover a Fresnel kernel-like formal- ism, which is then extended to modulated and delayed signals. The frequency-domain nature of the signal allows to decouple the time-domain impact of modulations and delays on the signal from the signal itself. It is then applied to the response function of the Laser Interferometer Space Antenna (LISA) which allows to compute the instrument's response directly in the STFT space. We finally employ an approximate Time Delay Interferometry (TDI) algorithm to get the full output. This allows to test the formalism in the context of Bayesian parameter estimation (PE) of stellar black hole binaries as seen by LISA, and we validate the formalism performing PE on the so-called Mojito Light dataset, where sources range from SNR of approximately 8 to 19. Taking advantage of JAX and GPU acceleration we are able to reach satisfactory convergence within 1 to 2hrs for all sources.",
+   "abstract": "Nested sampling (NS) yields the Bayesian evidence and posterior distribution in a single run. Most of its cost lies in drawing new points above a rising likelihood threshold. Building on differential-evolution (DE) kernels already proposed in the literature, we present NS-ADE, a gradient-free nested sampler relying on adaptive DE (ADE) moves, naturally following the shape of the live points and adapting their step size and the number of updated coordinates during the run. The public JAX-based package NestDE implements this strategy. By evolving live points in parallel, with one likelihood call per step, NS-ADE achieves a high GPU evaluation rate. The adaptive part of the algorithm also improves the overall efficiency as far as the total number of evaluations is concerned. On benchmarks with known solutions and of different complexity, we verified that NS-ADE recovers the evidence and posterior in up to 100-dimensional setups with accuracy and performance competitive with other publicly available samplers. Finally, we demonstrate the effectiveness of NS-ADE for gravitational-wave data analysis by applying it to GW150914.",
    "date": "2026-12-16",
-   "added": "2026-12-17T10:30:02+00:00",
+   "added": "2026-12-18T10:30:02+00:00",
    "tags": [
     "GW",
-    "LISA",
     "data analysis"
    ],
    "why": [
     {
      "kind": "agent",
-     "label": "Develops LISA time-frequency response and TDI for frequency-domain waveforms, validated by Bayesian parameter estimation on the Mojito Light mock dataset.",
-     "score": 3
+     "label": "Presents a batched GPU nested sampler with adaptive differential-evolution moves, tested on GW150914; a new sampler method transferable to LISA analysis.",
+     "score": 2
     }
    ]
   },
@@ -92,44 +158,6 @@
     {
      "kind": "agent",
      "label": "Develops astrometric gravitational-wave detection formalism with DVA-free modes for stochastic background; a new tracking-based detection approach, though not pulsar timing or LISA.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.25668",
-   "arxiv": "2612.25668",
-   "recid": null,
-   "title": "LISA as a continuous early-warning instrument for massive black-hole binary mergers",
-   "authors": [
-    "Argyro Sasli",
-    "Nikolaos Karnesis",
-    "Michael L. Katz",
-    "Minas Karamanis",
-    "K. E. Saavik Ford",
-    "Barry McKernan",
-    "Michael W. Coughlin",
-    "Vuk Mandic"
-   ],
-   "author_count": 9,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.IM",
-    "astro-ph.HE",
-    "gr-qc"
-   ],
-   "abstract": "The Laser Interferometer Space Antenna will observe massive black-hole binaries for days to weeks before merger, opening a window for early electromagnetic follow-up. We present HERON, a framework that combines machine learning and Bayesian inference for rapid pre-merger detection and sky localization in the presence of overlapping Galactic signals. A blind matched-filter search coupled with a normalizing flow provides initial posterior estimates in seconds, without prior foreground subtraction. After removing resolved Galactic binaries, \\heron{} refines these estimates using a Markov chain Monte Carlo sampler that exploits the symmetries of the LISA response to explore multiple sky solutions. On a \\emph{Sangria}-like benchmark, posterior refinement takes approximately 10~minutes on a single GPU, with the $90\\%$ credible sky area decreasing from $48.9\\,\\mathrm{deg}^2$ at 24~hours before merger to $9.9\\,\\mathrm{deg}^2$ at 6~hours. The inferred sky area six hours before merger is comparable to the field of view of the Vera C.\\ Rubin Observatory, highlighting the potential of HERON to guide early optical and X-ray counterpart searches with Rubin, the Argus Array, and NewAthena.",
-   "date": "2026-12-16",
-   "added": "2026-12-17T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "HERON pipeline for LISA massive black-hole binary pre-merger detection with Galactic foreground overlap on Sangria-like data; LISA analysis, though not global fit or SGWB.",
      "score": 2
     }
    ]
