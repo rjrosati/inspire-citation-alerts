@@ -1,7 +1,250 @@
 {
- "updated": "2026-12-18T11:28:44+00:00",
+ "updated": "2026-12-19T10:53:31+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.29379",
+   "recid": "3245013",
+   "arxiv": "2612.29379",
+   "title": "Extremality Horizons and the Boundaries of Complex Moduli Space",
+   "authors": [
+    "Muldrow Etheredge",
+    "Ben Heidenreich",
+    "Matthew Reece",
+    "Tom Rudelius"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "We derive extremal gravitational instanton solutions for theories of coupled axions, moduli, and gravity through the gradient flow of a scalar function. This scalar function, evaluated on the asymptotic field values, is equal to the classical action evaluated on the instanton solution (up to a boundary term in the instanton core). Using this result, we show that for axion theories obtained by compactifying a gauge theory on a circle, there are classical extremal instanton solutions whose action matches that expected from wrapping the worldline of an extremal charged black hole on the circle. Such extremal instanton solutions have zero action along a null surface in complexified field space, which we call the extremality horizon. An infinite tower of extremal black holes also becomes massless at the extremality horizon, signaling a breakdown of local quantum field theory. In examples, we find that the extremality horizon and the null surface associated with decompactification bound the region of complexified field space in which local quantum field theory is valid. This motivates a natural conjecture, generalizing the Distance Conjecture, that local quantum field theory must break down at or before points in complexified field space which are connected to infinite-distance boundaries of the real field space by null geodesics.",
+   "date": "2026-12-17",
+   "added": "2026-12-19T10:53:31+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.29224",
+   "recid": "3244993",
+   "arxiv": "2612.29224",
+   "title": "Exact Multifield Perturbations Beyond de Sitter",
+   "authors": [
+    "Margherita Putti",
+    "Diederik Roest"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-th"
+   ],
+   "abstract": "We derive solutions for inflationary backgrounds with turns in field space that are exact in constant Hubble flow parameter, turn rate, and entropy mass. Identifying the curvature momentum and the entropy perturbation as relevant variables, we show that the mode equations obey a coupled Bessel system, with Bessel indices set by the Hubble flow parameter and entropy mass. We prove that systems with integer-shifted Bessel indices are canonically equivalent and {construct outgoing solutions for continuous shifts}. Imposing Bunch-Davies initial conditions, we construct the exact mode functions and calculate the late-time power spectra. It follows that turning suppresses the tensor-to-scalar ratio while leaving the curvature spectral index invariant. To our knowledge, this is the first exact solution for multifield inflation beyond slow roll that is compatible with CMB observations.",
+   "date": "2026-12-17",
+   "added": "2026-12-19T10:53:31+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Diederik Roest"
+    }
+   ],
+   "tags": [
+    "cosmology",
+    "inflation"
+   ]
+  },
+  {
+   "id": "2612.28780",
+   "recid": "3244975",
+   "arxiv": "2612.28780",
+   "title": "What's the speed limit for classical gravitational wave inference?",
+   "authors": [
+    "James Alvey",
+    "Lawrence Berry",
+    "Chiara Cecchini",
+    "Robin Chan",
+    "Iman Faisal",
+    "Will Handley",
+    "Toby Lovick",
+    "Harsh Narola"
+   ],
+   "author_count": 16,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "abstract": "Parameter estimation and model comparison underpin many of the results in gravitational wave (GW) astronomy. As sensitivity improves, new detectors promise to come online, and catalogues grow, these techniques are pushed to their limits. Classical stochastic sampling methods remain a standard tool for this task, but are commonly thought of as computationally expensive. On the other hand, amortised simulation-based inference methods have set a definitive benchmark of seconds per event. In this work, we show that combining algorithmic development, hardware optimisation, and an adaptive inference pipeline finally brings full fidelity, flexible GW inference with classical sampling back in line with this machine learning frontier.",
+   "date": "2026-12-17",
+   "added": "2026-12-19T10:53:31+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Mauro Pieroni"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.27370",
+   "recid": "3244828",
+   "arxiv": "2612.27370",
+   "title": "Positivity theorems for 5d supergravities and their role in Quantum Gravity",
+   "authors": [
+    "Vicente Cortes",
+    "Lukas Kaufmann",
+    "David Lindemann",
+    "Timo Weigand"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "math.DG"
+   ],
+   "abstract": "We establish new positivity theorems for general five-dimensional N=1 supergravity theories. In particular, we define the notion of a tension functional on a projective special real manifold M and show that it is non-negative, vanishing only at infinite distance boundaries. If M is the vector multiplet moduli space of a five-dimensional N=1 supergravity theory, the tension functional has a natural interpretation in terms of the gravitationally coupled solitonic BPS string solutions of the supergravity. Our results imply the existence of a Kähler basis for the vector multiplet moduli in which the cubic Chern--Simons couplings are non-negative. Combined with previous work, this severely constrains the universal behaviour of the gauge couplings in infinite distance limits in the vector multiplet moduli space of any five-dimensional supergravity, in precise agreement with the Emergent String Conjecture. It also implies polynomial volume growth for any projective special real manifold whenever its index cone is finitely generated. The mathematical details of our geometric proofs are presented in a companion paper.",
+   "date": "2026-12-16",
+   "added": "2026-12-19T10:53:31+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.27348",
+   "recid": "3244829",
+   "arxiv": "2612.27348",
+   "title": "Collapsing Einstein spaces, spectral gaps and scale separation",
+   "authors": [
+    "Aravind Aikot",
+    "Fien Apers",
+    "Valentina Bevilacqua",
+    "Huai-Dong Cao",
+    "Niccolò Cribiori",
+    "G. Bruno De Luca",
+    "Nicolò De Ponti",
+    "Lorenzo Foscolo"
+   ],
+   "author_count": 20,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "math.DG"
+   ],
+   "abstract": "We announce a machine-checked proof, in the Lean theorem prover, that closed seven-dimensional Einstein spaces with fixed positive Einstein constant can have arbitrarily small diameter. The spaces are the internal spaces of smooth 11-dimensional uplifts of type IIA orientifold vacua, and give supersymmetric anti-de Sitter (AdS$_4$) vacua with an unbounded spin-two gap, contrary to a conjectured universal bound. We discuss implications for holography.",
+   "date": "2026-12-16",
+   "added": "2026-12-19T10:53:31+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.29074",
+   "recid": "3245546",
+   "arxiv": "2612.29074",
+   "title": "GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients",
+   "authors": [
+    "None Abac",
+    "None Abe",
+    "None Abouelfettouh",
+    "None Acernese",
+    "None Ackley",
+    "None Adam",
+    "None Adhicary",
+    "None Adhikari"
+   ],
+   "author_count": 1790,
+   "collaborations": [
+    "LIGO Scientific",
+    "VIRGO",
+    "KAGRA"
+   ],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "The Gravitational-Wave Transient Catalog (GWTC) is a collection of candidate gravitational-wave transient signals identified and characterized by the LIGO--Virgo--KAGRA Collaboration. Producing the contents of the GWTC from detector data requires complex analysis methods. These comprise techniques to model the signal; identify the transients in the data; evaluate the quality of the data and mitigate possible instrumental issues; infer the parameters of each transient; compare the data with the waveform models for compact binary coalescences, and handle the large amount of results associated with all these different analyses. In this paper, we describe the methods employed to produce the catalog's sixth release, GWTC-6.0, focusing on the analysis of the third and final part of the fourth observing run of LIGO, Virgo and KAGRA.",
+   "date": "2026-12-15",
+   "added": "2026-12-19T10:53:31+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Neil Cornish"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.29073",
+   "recid": "3245021",
+   "arxiv": "2612.29073",
+   "title": "GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
+   "authors": [
+    "None Abac",
+    "None Abe",
+    "None Abouelfettouh",
+    "None Acernese",
+    "None Ackley",
+    "None Adam",
+    "None Adhicary",
+    "None Adhikari"
+   ],
+   "author_count": 1789,
+   "collaborations": [
+    "LIGO Scientific",
+    "VIRGO",
+    "KAGRA"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "abstract": "The Gravitational-Wave Transient Catalog (GWTC) is a collection of short-duration (transient) gravitational-wave candidates identified by the LIGO-Virgo-KAGRA Collaboration in gravitational-wave data produced by the eponymous detectors. The catalog provides information about the identified candidates, such as the arrival time and amplitude of the signal and properties of the signal's source as inferred from the observational data. GWTC is the release of this dataset and version 6.0 extends the catalog to include observations made during the third (and final) part of the fourth observing run, up until 2025 November 18. This paper marks an introduction to a collection of articles related to this version of the catalog, GWTC-6.0. This update increases the number of merging binary systems of black holes and neutron stars with a probability of astrophysical origin $p_{astro} \\geq$ 0.5 to 490, enabling many follow-up studies toward understanding the gravitational-wave universe. The collection of articles accompanying the catalog provides documentation of the methods used to analyze the data, summaries of the catalog of events, observational measurements drawn from the population, and detailed discussions of selected candidates.",
+   "date": "2026-12-14",
+   "added": "2026-12-19T10:53:31+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Neil Cornish"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
   {
    "id": "2612.27379",
    "recid": "3244546",
@@ -9609,100 +9852,6 @@
    "categories": [],
    "abstract": "We investigate the thermodynamic extremality, topological charge structure, and thermodynamic curvature of non-Abelian dilaton black holes. The dilaton coupling significantly alters thermodynamic properties, enabling the verification of extremality conditions. By analyzing normalized thermodynamic vector fields, we classify topological charges through the identification of critical zero points, with their stability confirmed via winding number analysis. These topological sectors vary distinctly with the dilaton parameter. The free energy landscape is interpreted as a scalar field over parameter space, with its extrema corresponding to topological phases. This allows consistent charge assignments aligned with known solutions, such as the AdS Reissner-Nordström black hole. We further explore the topology of photon spheres and demonstrate their crucial role in black hole stability, establishing a strong link between thermodynamic topology and spacetime geometry. Finally, thermodynamic curvature is used to probe microscopic interactions, revealing predominantly attractive behavior with possible repulsive transitions near criticality. Our results indicate a rich phase structure and a non-trivial microstructure shaped by the interplay of dilaton and non-Abelian gauge fields.",
    "date": "2025-12-20",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.17124",
-   "recid": "3094436",
-   "arxiv": "2512.17124",
-   "title": "Realism and Ontology in Quantum Mechanics and String Theory",
-   "authors": [
-    "Richard Dawid",
-    "Guilherme Franzmann"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "physics.hist-ph",
-    "hep-th",
-    "quant-ph"
-   ],
-   "abstract": "Dualities in physics have challenged traditional forms of scientific realism by undermining the idea that theories describe a unique underlying ontology. In this paper, we develop a new perspective on scientific realism that responds to this challenge. We argue that while realist commitment remains appropriate at the level of a theory's full formal structure, ontological commitment should be treated as tied to specific empirical contexts rather than to a fixed, real ontology. Our proposal draws inspiration from Dennett's notion of a \"compression algorithm\" as a defining criterion of a scientific theory. On this basis, we separate realism from ontological commitment. To clarify the stakes of this distinction, we contrast our approach with common core realism, which locates ontology in the invariant structure shared by dual models. Focusing on dualities in quantum mechanics and string theory, we show how our view accommodates ontological pluralism while preserving a robust form of structural realism.",
-   "date": "2025-12-18",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Swampland"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.17095",
-   "recid": "3094519",
-   "arxiv": "2512.17095",
-   "title": "TASI Lectures on de Sitter Vacua",
-   "authors": [
-    "Liam McAllister",
-    "Andreas Schachner"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th"
-   ],
-   "abstract": "These lectures provide a self-contained introduction to flux compactifications of type IIB string theory on Calabi-Yau orientifolds. The first lecture begins with geometric foundations, then presents vacuum solutions in Calabi-Yau compactifications, as well as the geometry and physics of the moduli problem. The second lecture develops the classical theory of type IIB flux compactifications, both in ten dimensions and in the four-dimensional effective theory. The third lecture turns to the quantum theory of flux compactifications, including perturbative and non-perturbative corrections. With this foundation, in the fourth lecture we give a detailed treatment of the candidate de Sitter vacua recently constructed in arXiv:2406.13751. These notes are intended to be accessible to graduate students working in adjacent fields, and so extensive background material is included throughout.",
-   "date": "2025-12-18",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Swampland"
-    },
-    {
-     "kind": "author",
-     "label": "Liam McAllister"
-    }
-   ],
-   "tags": [
-    "inflation",
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.16389",
-   "recid": "3093940",
-   "arxiv": "2512.16389",
-   "title": "Compactified 2HDM under the Non-SUSY AdS instability conjecture",
-   "authors": [
-    "M.A. Rbah",
-    "S. Saoud",
-    "R. Sammani",
-    "E.H. Saidi",
-    "R. Ahl Laamara"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "hep-ph"
-   ],
-   "abstract": "We investigate how extra-dimensional dynamics influence Higgs-sector phenomenology by compactifying a Two-Higgs-Doublet Model (2HDM) coupled to 4D gravity on a circle \\(S^1\\). The resulting effective potential includes tree-level 2HDM interactions, one-loop Coleman--Weinberg corrections from the Kaluza--Klein towers, and an effective radion stabilization contribution inspired by the broader modulus-stabilization literature. We derive the corresponding 3D effective action and show that, for the observed Higgs mass \\(m_h=125\\,\\mathrm{GeV}\\), the compactified potential admits a stabilized configuration with near-zero vacuum energy. By imposing the non-supersymmetric AdS instability conjecture as a quantum-gravity consistency requirement, we obtain a constraint within our numerical setup on the heavy Higgs sector, finding that the additional scalar states must satisfy approximately \\(M_H \\gtrsim 680\\,\\mathrm{GeV}\\) in order to avoid perturbatively stable non-supersymmetric AdS\\(_3\\) minima. Our results demonstrate how Swampland-inspired constraints can yield phenomenologically relevant predictions for extended Higgs sectors.",
-   "date": "2025-12-18",
    "added": "2026-11-16T17:04:01+00:00",
    "why": [
     {
