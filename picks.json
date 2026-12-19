@@ -1,5 +1,5 @@
 {
- "triaged_through": "2026-12-18T10:30:02+00:00",
+ "triaged_through": "2026-12-19T10:30:02+00:00",
  "items": [
   {
    "id": "2612.29224",
@@ -96,38 +96,6 @@
     {
      "kind": "agent",
      "label": "Forecasts cosmological-collider exchange bispectra in dark-ages 21 cm including quadratic mixing; adjacent topic of heavy-field non-Gaussianity.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.27379",
-   "arxiv": "2612.27379",
-   "recid": null,
-   "title": "Batched nested sampling with adaptive differential-evolution moves",
-   "authors": [
-    "James Alvey",
-    "Chiara Cecchini",
-    "Mauro Pieroni"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.IM",
-    "gr-qc",
-    "physics.data-an"
-   ],
-   "abstract": "Nested sampling (NS) yields the Bayesian evidence and posterior distribution in a single run. Most of its cost lies in drawing new points above a rising likelihood threshold. Building on differential-evolution (DE) kernels already proposed in the literature, we present NS-ADE, a gradient-free nested sampler relying on adaptive DE (ADE) moves, naturally following the shape of the live points and adapting their step size and the number of updated coordinates during the run. The public JAX-based package NestDE implements this strategy. By evolving live points in parallel, with one likelihood call per step, NS-ADE achieves a high GPU evaluation rate. The adaptive part of the algorithm also improves the overall efficiency as far as the total number of evaluations is concerned. On benchmarks with known solutions and of different complexity, we verified that NS-ADE recovers the evidence and posterior in up to 100-dimensional setups with accuracy and performance competitive with other publicly available samplers. Finally, we demonstrate the effectiveness of NS-ADE for gravitational-wave data analysis by applying it to GW150914.",
-   "date": "2026-12-16",
-   "added": "2026-12-18T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Presents a batched GPU nested sampler with adaptive differential-evolution moves, tested on GW150914; a new sampler method transferable to LISA analysis.",
      "score": 2
     }
    ]
