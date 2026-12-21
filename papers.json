@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-20T10:57:09+00:00",
+ "updated": "2026-12-21T13:18:30+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.31355",
+   "recid": "3245930",
+   "arxiv": "2612.31355",
+   "title": "Stasis in the string landscape",
+   "authors": [
+    "Muthusamy Rajaguru",
+    "Flavio Tonioni"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution of the modulus controlling its masses, which in turn decrease precisely as the inverse scale factor. The coherently-oscillating tower, the rolling modulus and radiation thus maintain constant energy fractions, realizing cosmological stasis. Within the expected mass-slope window, in dimension $d$, stasis with radiation survives the inclusion of an exponential potential provided its slope is at least $d$ times the mass slope. We exhibit explicit realizations in GKP and Scherk-Schwarz compactifications, in which the potential respectively becomes dynamically irrelevant or saturates this bound and itself participates in stasis. Remarkably, even for arbitrarily steep potentials, populating the tower can prevent the universe from approaching radiation domination, while leaving its asymptotic expansion history unchanged. It is the energy transfer between the tower and the modulus that sustains stasis, while the very evolution of the tower masses makes gravitational decays increasingly inefficient. Once a tower is populated, the challenge may thus be to end stasis.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T13:18:30+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.29942",
+   "recid": "3245755",
+   "arxiv": "2612.29942",
+   "title": "How LISA can guide telescopes before massive black holes merge",
+   "authors": [
+    "Argyro Sasli",
+    "Michael W. Coughlin",
+    "Nikolaos Karnesis",
+    "Michael L. Katz",
+    "K.E. Saavik Ford",
+    "Barry McKernan",
+    "Vuk Mandic",
+    "Nikolaos Stergioulas"
+   ],
+   "author_count": 8,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "abstract": "The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence. Here we investigate how the Laser Interferometer Space Antenna (LISA) can guide complementary observations with the Argus Optical Array, the Vera C. Rubin Observatory, and NewAthena. Argus provides pre-alert photometry across the northern sky, Rubin rapidly covers southern and equatorial localizations, and NewAthena enables targeted X-ray observations when sufficient time remains before merger. We extend our machine-learning-based \\heron pipeline to six gravitational-wave harmonics and analyse four simulated binaries in the presence of Galactic foregrounds. Six hours before the merger of a $3\\times10^6\\,\\Msun$ binary at $z=0.5$, including higher harmonics corrects a localization bias exceeding $20^\\circ$, reduces the $90\\%$ sky area from $316$ to $32\\,\\mathrm{deg}^2$, and reduces the number of Rubin pointings from 29 to four, one of which contains the host. The analysis takes only minutes on a single GPU. Using $10^6$ simulated quasar light curves and accounting for finite exposure times and weak gravitational lensing, we find that higher harmonics increase the expected number of candidates passing both pre-merger chirp and post-merger fading tests by a factor of $1.5$--$2.5$ over a four-year LISA mission.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T13:18:30+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Nikos Karnesis"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
   {
    "id": "2612.29379",
    "recid": "3245013",
@@ -9834,34 +9902,6 @@
    ],
    "tags": [
     "inflation"
-   ]
-  },
-  {
-   "id": "inspire:3103468",
-   "recid": "3103468",
-   "arxiv": null,
-   "title": "Thermodynamic signatures of non-Abelian dilaton black holes",
-   "authors": [
-    "Ankit Anand",
-    "Aditya Singh",
-    "Saeed Noori Gashti",
-    "Behnam Pourhassan"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [],
-   "abstract": "We investigate the thermodynamic extremality, topological charge structure, and thermodynamic curvature of non-Abelian dilaton black holes. The dilaton coupling significantly alters thermodynamic properties, enabling the verification of extremality conditions. By analyzing normalized thermodynamic vector fields, we classify topological charges through the identification of critical zero points, with their stability confirmed via winding number analysis. These topological sectors vary distinctly with the dilaton parameter. The free energy landscape is interpreted as a scalar field over parameter space, with its extrema corresponding to topological phases. This allows consistent charge assignments aligned with known solutions, such as the AdS Reissner-Nordström black hole. We further explore the topology of photon spheres and demonstrate their crucial role in black hole stability, establishing a strong link between thermodynamic topology and spacetime geometry. Finally, thermodynamic curvature is used to probe microscopic interactions, revealing predominantly attractive behavior with possible repulsive transitions near criticality. Our results indicate a rich phase structure and a non-trivial microstructure shaped by the interplay of dilaton and non-Abelian gauge fields.",
-   "date": "2025-12-20",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
    ]
   },
   {
