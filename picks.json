@@ -1,6 +1,243 @@
 {
- "triaged_through": "2026-12-20T10:30:01+00:00",
+ "triaged_through": "2026-12-21T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.31355",
+   "arxiv": "2612.31355",
+   "recid": null,
+   "title": "Stasis in the string landscape",
+   "authors": [
+    "Muthusamy Rajaguru",
+    "Flavio Tonioni"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution of the modulus controlling its masses, which in turn decrease precisely as the inverse scale factor. The coherently-oscillating tower, the rolling modulus and radiation thus maintain constant energy fractions, realizing cosmological stasis. Within the expected mass-slope window, in dimension $d$, stasis with radiation survives the inclusion of an exponential potential provided its slope is at least $d$ times the mass slope. We exhibit explicit realizations in GKP and Scherk-Schwarz compactifications, in which the potential respectively becomes dynamically irrelevant or saturates this bound and itself participates in stasis. Remarkably, even for arbitrarily steep potentials, populating the tower can prevent the universe from approaching radiation domination, while leaving its asymptotic expansion history unchanged. It is the energy transfer between the tower and the modulus that sustains stasis, while the very evolution of the tower masses makes gravitational decays increasingly inefficient. Once a tower is populated, the challenge may thus be to end stasis.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "strings",
+    "swampland"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Studies cosmological stasis driven by towers of light states and a rolling modulus with steep potentials in string compactifications, giving explicit cosmological dynamics tied to swampland distance conjecture.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.31199",
+   "arxiv": "2612.31199",
+   "recid": null,
+   "title": "Rule of thumb for tensor perturbations from generic sources during inflation",
+   "authors": [
+    "Kai Schmitz",
+    "Oleksandr Sobol",
+    "Levin Wissing"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "We consider gravitational waves (GWs) induced during cosmic inflation by a generic source of anisotropic stress. Usually, the GW spectrum requires an involved, model-specific computation. We show that it is captured by a simple rule of thumb, $\\mathcal{P}_h(k)\\simeq 96\\,\\langleβα\\rangle_k^2$, where the brackets denote a time integral of the energy fraction $α$ of the source times the anisotropy $β$ of its stress, weighted according to its characteristic momentum. With parameters estimated from elementary considerations, the rule reproduces the spectra from axion inflation, a spectator axion, a first-order phase transition, and bursts of scalar particles during inflation with remarkable accuracy. As a supplement of advanced, possibly machine-driven methods, our rule and the simple physical picture behind it thus stand out as a means to strengthen the human understanding of complex GW signals.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Gives a rule of thumb for inflation-era tensor modes sourced by anisotropic stress, covering axion inflation and phase transitions; adjacent topic, with no LISA forecast.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.31042",
+   "arxiv": "2612.31042",
+   "recid": null,
+   "title": "Robust neural inference for gravitational waves through test-time adaptation",
+   "authors": [
+    "Maximilian Dax",
+    "Stephen R. Green",
+    "Annalena Kofler",
+    "Nihar Gupte",
+    "Lorenzo Pompili",
+    "Alexandre Göttel",
+    "Michael Pürrer",
+    "Aldo Gamboa"
+   ],
+   "author_count": 13,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM",
+    "cs.LG"
+   ],
+   "abstract": "We improve the efficiency, robustness, and scope of neural gravitational-wave inference. Building on networks pretrained on simulations, we develop two techniques that refine their predictions at test time, using the likelihood for the specific observation of interest. First, we introduce unchaining, a neural framework for likelihood marginalization, which here averages out network errors on all parameters that do not enter the waveform model. This raises typical importance sampling efficiencies more than tenfold, to above 50%, enabling complete analyses with fewer than $10^4$ waveform evaluations. Second, test-time training optimizes the network to match its own likelihood-weighted predictions, which resolves the remaining failure cases and adapts to settings not seen in pretraining. The resulting DINGO-Unchained approach then extends to analyses that have previously been infeasible for neural inference. We analyze a neutron star-black hole merger within minutes, recover a tight posterior for a simulated event with a signal-to-noise ratio of 1000, and jointly infer eccentricity, spin precession and noise glitches. Our results show that combining simulation-based pretraining with likelihood-based adaptation outperforms either paradigm alone.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Neural simulation-based inference for GWs with test-time adaptation and joint glitch inference; ground-based but a method that could transfer to LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.30839",
+   "arxiv": "2612.30839",
+   "recid": null,
+   "title": "Non-Gaussianity from an upward step in a single-field inflationary potential and its imprint on primordial black holes and scalar-induced gravitational waves",
+   "authors": [
+    "Xiang Zhang",
+    "Zhao-Huan Yu"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "abstract": "The non-Gaussianity of the curvature perturbation produced by a small upward step in a single-field inflationary potential is computed and propagated to generation of both primordial black holes and scalar-induced gravitational waves. Rather than truncating the perturbation at quadratic order, we use the full nonlinear relation between the curvature perturbation and its Gaussian part, which is reproduced almost exactly by a logarithmic map with a single parameter. This non-Gaussianity leaves the bulk of the distribution nearly Gaussian but makes its tail exponential, so that the abundance of primordial black holes grows by many orders of magnitude, whereas the induced gravitational-wave spectrum changes by only a few percent. Future experiments have the potential to probe the predicted signals.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes non-Gaussianity from a step in single-field potential and its effect on PBHs and scalar-induced GWs; adjacent, though single-field.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.30837",
+   "arxiv": "2612.30837",
+   "recid": null,
+   "title": "SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit",
+   "authors": [
+    "Niklas Houba",
+    "Arianna Renzini"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM",
+    "cs.LG",
+    "physics.data-an",
+    "physics.ins-det"
+   ],
+   "abstract": "LISA will observe millions of overlapping gravitational-wave signals, of which thousands are expected to be individually resolvable. We show that source discovery can be amortized: SlotFlow-Max uses simulation-trained networks to propose variable-size sets of Galactic binaries and massive-black-hole binary mergers, followed by likelihood-based refinement. On the public Sangria data challenge, it recovers all 15 mergers and produces a Galactic-binary catalog comparable to established global fits over 0.30-30 mHz, in 22 minutes on one four-GPU node (46 core-hour equivalents).",
+   "date": "2026-12-18",
+   "added": "2026-12-21T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Amortized neural source discovery for the LISA global fit, tested on the Sangria data challenge.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.30600",
+   "arxiv": "2612.30600",
+   "recid": null,
+   "title": "Primordial Black Holes from Subdominant Phase Transitions during Inflation",
+   "authors": [
+    "Jose A. R. Cembranos",
+    "Jesús Luque",
+    "Javier Rubio"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "First-order phase transitions during inflation can seed primordial black holes even when their energy is subdominant: variations in conversion time alter the inflaton trajectory, generating curvature gradients enhanced by slow roll and bubble expansion. Unlike in the radiation era, black hole masses depend exponentially on nucleation time rather than on the transition energy scale. Monte Carlo realizations reveal strongly aspherical candidates and nearly spherical perturbations from isolated bubbles passing calibrated collapse thresholds. Their contribution to dark matter could be significant.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Primordial black holes seeded by subdominant first-order phase transitions during inflation altering the inflaton trajectory; inflationary PBH formation mechanism, adjacent topic.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.29942",
+   "arxiv": "2612.29942",
+   "recid": null,
+   "title": "How LISA can guide telescopes before massive black holes merge",
+   "authors": [
+    "Argyro Sasli",
+    "Michael W. Coughlin",
+    "Nikolaos Karnesis",
+    "Michael L. Katz",
+    "K. E. Saavik Ford",
+    "Barry McKernan",
+    "Vuk Mandic",
+    "Nikolaos Stergioulas"
+   ],
+   "author_count": 8,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "abstract": "The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence. Here we investigate how the Laser Interferometer Space Antenna (LISA) can guide complementary observations with the Argus Optical Array, the Vera C.\\ Rubin Observatory, and NewAthena. Argus provides pre-alert photometry across the northern sky, Rubin rapidly covers southern and equatorial localizations, and NewAthena enables targeted X-ray observations when sufficient time remains before merger. We extend our machine-learning-based \\heron{} pipeline to six gravitational-wave harmonics and analyse four simulated binaries in the presence of Galactic foregrounds. Six hours before the merger of a $3\\times10^6\\,\\Msun$ binary at $z=0.5$, including higher harmonics corrects a localization bias exceeding $20^\\circ$, reduces the $90\\%$ sky area from $316$ to $32\\,\\mathrm{deg}^2$, and reduces the number of Rubin pointings from 29 to four, one of which contains the host. The analysis takes only minutes on a single GPU. Using $10^6$ simulated quasar light curves and accounting for finite exposure times and weak gravitational lensing, we find that higher harmonics increase the expected number of candidates passing both pre-merger chirp and post-merger fading tests by a factor of $1.5$--$2.5$ over a four-year LISA mission.",
+   "date": "2026-12-18",
+   "added": "2026-12-21T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Extends ML-based LISA pipeline with higher harmonics for fast pre-merger localization of massive black hole binaries; a LISA analysis method.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.28732",
    "arxiv": "2612.28732",
