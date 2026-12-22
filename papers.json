@@ -1,7 +1,178 @@
 {
- "updated": "2026-12-21T13:18:30+00:00",
+ "updated": "2026-12-22T12:50:47+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.33014",
+   "recid": "3246366",
+   "arxiv": "2612.33014",
+   "title": "Evolving dark dimension and the refined trans-Planckian censorship conjecture",
+   "authors": [
+    "Armin Ghazi",
+    "Ahmad Moradpouri"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "String theory is widely believed to be incompatible with a stable de Sitter vacuum, and the de Sitter conj String theory is widely believed to be incompatible with a stable de Sitter vacuum, and the de Sitter conjecture and trans-Planckian Censorship Conjecture (TCC) attempt to quantify this subtlety. The dark dimension scenario, in turn, relates the smallness of the cosmological constant to the existence of an additional mesoscopic dimension. In this paper, we employ a refined version of the TCC, which is consistent only with an evolving dark dimension. We first present supporting evidence for the refined TCC from string theory and M-theory. We then investigate its cosmological implications and derive a lower bound on the dark matter density arising from Kaluza-Klein modes in the evolving dark dimension. Furthermore, we obtain highly restrictive constraints on the energy scale of inflation, finding that the inflationary energy scale must lie around $V^{\\frac{1}{4}}\\sim (10^{-16}-10^{-17})M_p$.",
+   "date": "2026-12-20",
+   "added": "2026-12-22T12:50:47+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    },
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.32267",
+   "recid": "3246318",
+   "arxiv": "2612.32267",
+   "title": "Directional Search for Persistent Gravitational Waves: Updated Results from the Fourth Observing Run of the LIGO-Virgo-KAGRA Collaboration Using Data from April 2024 to April 2025",
+   "authors": [
+    "A.G. Abac",
+    "A. Abe",
+    "I. Abouelfettouh",
+    "F. Acernese",
+    "K. Ackley",
+    "A. Adam",
+    "S. Adhicary",
+    "D. Adhikari"
+   ],
+   "author_count": 1805,
+   "collaborations": [
+    "LIGO Scientific",
+    "VIRGO",
+    "KAGRA"
+   ],
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "abstract": "We present results from directional searches for astrophysical and cosmological GW backgrounds (GWBs), as well as CW emitters, using data from O1 through April 1, 2025, during O4 of the LVK Collaborations. We apply GW radiometer techniques to generate skymaps and search for both narrowband and broadband persistent GW sources. Additionally, we use spherical harmonic decomposition to probe spatially extended sources. The GWB also carries anisotropies that can arise from source distributions or propagation effects and may correlate with existing tracers of large-scale structure. For the first time, we include searches for GWB-EM correlations in the LVK Collaboration analysis. No evidence of persistent GW signals is found, and we update the constraints on such emissions. For narrowband point sources, our sensitivity to the effective strain amplitude lies in the range $(2.58-173.97)\\times10^{-26}$ across all sky and frequency range 20-160 Hz. For targeted sources---Scorpius X-1, SN 1987A, the Galactic Center, Terzan 5, and NGC 6397---we constrain the strain amplitude with best limits ranging from $5.9\\times10^{-26}$ to $7.4\\times10^{-26}$, improving on previous searches by a factor of 2 to 2.5 on average. Of this improvement, the increased statistics contribute a factor of ~1.3 across all frequencies, while the new method contributes a factor of ~1.8 at low frequencies and is negligible at high frequencies. For persistent broadband sources, we constrain the GW flux $F_{α,\\hat n}^{95\\%,{\\rm UL}}(25\\,{\\rm Hz})<(0.006-3.4)\\times10^{-8}\\,{\\rm erg\\,cm^{-2}\\,s^{-1}\\,Hz^{-1}}$, depending on the sky direction $\\hat n$ and spectral index $α=0,2/3,3$. Finally, for extended sources, we place ULs on the energy density angular power spectrum $C_\\ell^{1/2}<(4.9-12)\\times10^{-10}\\,{\\rm sr}^{-1}$, and on the GWB-GC angular power spectrum $C_\\ell^{\\rm GWB-GC}<(1.8-94)\\times10^{-11}\\,{\\rm sr}^{-2}$.",
+   "date": "2026-12-19",
+   "added": "2026-12-22T12:50:47+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Neil Cornish"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.31519",
+   "recid": "3246261",
+   "arxiv": "2612.31519",
+   "title": "An Invitation to Dark Bubble Cosmology: Dark Energy, Braneworlds, and the Swampland",
+   "authors": [
+    "Ivano Basile",
+    "Alessandro Borys",
+    "Joaquin Masias",
+    "Benjamin Muntz",
+    "Daniel Panizo"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "The Dark Bubble model proposes that a four-dimensional cosmology with a positive cosmological constant can emerge on an expanding brane mediating a transition between two metastable anti-de Sitter vacua. Motivated by the Swampland program, this novel braneworld construction offers an alternative route to realizing lower-dimensional cosmologies within string theory. This review serves as a self-contained pedagogical introduction to the Dark Bubble model, surveying the progress made since its inception in 2018, and discusses outstanding open questions.",
+   "date": "2026-12-18",
+   "added": "2026-12-22T12:50:47+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    },
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.31479",
+   "recid": "3246243",
+   "arxiv": "2612.31479",
+   "title": "Conformal manifolds of $\\mathcal{N}=1$ orbifold theories - Part II: Special loci and the swampland",
+   "authors": [
+    "Fabio Mantegazza",
+    "Elli Pomoni",
+    "Torben Skrzypek",
+    "Timo Weigand"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "Motivated by general quantum gravity principles, we investigate the appearance of BPS towers near special loci on the conformal manifold of four-dimensional ${\\cal N}=1$ orbifold theories. Their conformal manifolds are generated by gauge-coupling and superpotential deformations and feature two classes of special loci, decoupling limits and symmetry-enhancement loci. Decoupling limits sit at infinite geodesic distance on the conformal manifold. They feature infinite towers of BPS operators with exponentially growing degeneracy complementing the higher-spin towers predicted by the CFT Distance Conjecture in the decoupled sector. Symmetry-enhancement points on the other hand sit at finite distance and feature emergent BPS towers with only polynomial growth. Making use of the spectral technology developed in Part I, we explicitly study partial decoupling limits in both the $\\mathbb{Z}_4$ and $\\mathbb{Z}_2\\times\\mathbb{Z}_2$ orbifold theories, as well as finite-distance flavour symmetry enhancement in the $\\mathbb{Z}_4$ theory, and discuss their implications for the string dual theory. In particular, the two-node decoupling limits suggest an emergent dual description in terms of a string sigma model on a target space of non-critical dimension.",
+   "date": "2026-12-18",
+   "added": "2026-12-22T12:50:47+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.31480",
+   "recid": "3246247",
+   "arxiv": "2612.31480",
+   "title": "Yang-Mills and Gravity from Grassmannians",
+   "authors": [
+    "Mattia Arundine",
+    "Daniel Baumann",
+    "Luigi de Gennaro",
+    "Chia-Kai Kuo",
+    "Mang Hei Gordon Lee",
+    "Guilherme L. Pimentel",
+    "Facundo Rost"
+   ],
+   "author_count": 7,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "Cosmological correlators of gluons and gravitons are notoriously complicated, but simplify substantially in Grassmannian space, where the de Sitter isometries are manifest. We extend this framework to five points, where the analogs of Mandelstam invariants become quadratic in the Grassmannian minors, and we identify the minors that control the factorization channels and the energy singularities of tree-level correlators. Using these ingredients, we find simple closed-form expressions for gluon correlators up to five points. Like the Parke-Taylor formula for amplitudes, each is a sum over orderings of the external legs, in which every term is a simple ratio of Grassmannian minors. These expressions are fixed by consistent factorization and the flat-space limit, and reproduce discontinuities of the known wavefunction coefficients in momentum space. We then show that graviton correlators are obtained as a double copy. At three and four points, each gluon term is simply squared, except for the poles associated with factorization. At five points, every term is instead a product of two gluon terms with different orderings of the legs of the same diagram, reminiscent of the KLT relations for amplitudes. Beyond five points, the gluon formula still has the factorization channels of half-ladder diagrams, but it misses other topologies, starting with the star diagrams at six points. Finding an all-multiplicity formula for tree-level correlators of Yang-Mills theory and gravity therefore remains an important challenge.",
+   "date": "2026-12-18",
+   "added": "2026-12-22T12:50:47+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Daniel Baumann"
+    }
+   ],
+   "tags": [
+    "cosmology",
+    "inflation"
+   ]
+  },
   {
    "id": "2612.31355",
    "recid": "3245930",
