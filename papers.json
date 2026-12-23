@@ -1,7 +1,322 @@
 {
- "updated": "2026-12-22T12:50:47+00:00",
+ "updated": "2026-12-23T12:30:02+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.37263",
+   "recid": "3247306",
+   "arxiv": "2612.37263",
+   "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
+   "authors": [
+    "Amjad Ashoorioon",
+    "Navid Talebizadeh"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "On a negatively curved field space, the inflationary trajectory can remain close to the radial slow-roll solution long after that solution has lost stability. We show that the residual angular velocity controls both the delay before hyperinflation resumes and the amplitude of the curvature perturbations generated in the transition. A $δN$ argument based on the conservation of angular momentum gives the curvature power spectrum in terms of the angular velocity at horizon exit, in agreement with the full coupled perturbation equations. We construct a potential with two \\emph{moderate} changes in its logarithmic slope, which produces two stages of hyperinflation separated by an intermediate slow-roll phase. For the same potential shape, inflationary duration and scalar amplitude at the CMB pivot, the peak curvature power is about $1.5\\times10^7$ times larger in the hyperbolic model than in flat field space. For a pivot scale that exits the Hubble radius 60 e-folds before the end of inflation, we obtain $n_s\\simeq0.970$ and $r\\simeq1.7\\times10^{-3}$, while the curvature power spectrum develops a peak $\\mathcal{P}_{\\mathcal{R}}\\simeq3.7\\times10^{-2}$ at $k\\simeq5.5\\times10^{13}\\,\\mathrm{Mpc}^{-1}$. Assuming radiation domination at horizon re-entry, this yields an extended primordial black hole mass distribution peaked at $M\\simeq2.6\\times10^{18}\\,\\mathrm{g}$. In the Press--Schechter estimate adopted here, primordial black holes can account for all of the dark matter for some values of the collapse threshold. We discuss the sensitivity of the abundance to the collapse threshold and to the counting conventions, and compare the mass distribution with selected observational constraints.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palma BH"
+    }
+   ],
+   "tags": [
+    "inflation"
+   ]
+  },
+  {
+   "id": "2612.37743",
+   "recid": "3247365",
+   "arxiv": "2612.37743",
+   "title": "Tracking String Theory across Dimensions",
+   "authors": [
+    "Elisabetta Armanini",
+    "Andrea Guerrieri",
+    "Kelian Häring"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\\mathcal{R}^4$ term in the effective action. We use the S-matrix bootstrap to bound it from below in every dimension from eleven to five, and compare the bound with the minimum value predicted by String Theory. Below nine dimensions the graviton loops enter at the same order as $α_d$ or before it, and in six and five dimensions the total cross section is infinite, as in Rutherford scattering. We overcome these obstacles by including the exact loops in the primal ansatz and by imposing positivity on wave packets. From eleven to seven dimensions the bound lies just below String Theory, and both change sign between eight and seven dimensions. We explore several observables for the amplitude at the minimum of $α_d$, including the spectrum and cross section.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.37393",
+   "recid": "3247300",
+   "arxiv": "2612.37393",
+   "title": "Flattened Axion Monodromy Inflation in the Large Volume Scenario",
+   "authors": [
+    "Michele Cicoli",
+    "Francesco Cominelli",
+    "Alexander Westphal"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "We embed axion monodromy inflation in the type IIB Large Volume Scenario which provides a mechanism to stabilise all Kähler moduli. We derive the backreaction of the Kähler moduli on the inflationary dynamics, showing that it causes a flattening of the linear inflaton potential. We analyse the effect of this flattening on CMB observables, finding a considerable reduction of the tensor-to-scalar ratio from $r\\simeq 0.07$ to $r\\simeq 0.047$ for $n_s\\simeq 0.965$, close to the allowed $2σ$ region. We check our results numerically for different uplifting contributions, and show with a scan over the underlying UV parameters that this prediction is robust. Successful moduli stabilisation and flattening improve the theoretical robustness of axion monodromy inflation and its accordance with current observational bounds.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Alex Westphal"
+    }
+   ],
+   "tags": [
+    "inflation",
+    "strings"
+   ]
+  },
+  {
+   "id": "2612.37416",
+   "recid": "3247318",
+   "arxiv": "2612.37416",
+   "title": "Distributed sequential simulation-based inference for massive black hole binaries",
+   "authors": [
+    "Huifang Lyu",
+    "James Alvey",
+    "Philippa S. Cole",
+    "Valerie Domcke",
+    "Paraskevas Lampropoulos",
+    "Mauro Pieroni",
+    "Christoph Weniger"
+   ],
+   "author_count": 7,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "abstract": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching posterior estimation. Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between rounds allow for robust zooming-in on the posterior region. The resulting posteriors are accurate, as confirmed by high importance-sampling efficiencies, close agreement with nested sampling, and rank-based coverage tests, both on a specific MBHB event in LDC1-1 (Radler) and 100 random injections. Because our pipeline is distributed by construction, it immediately extends to the joint inference of two and three MBHBs whose signals overlap. We use this to demonstrate the scalability of the method, and show, for example, that the required number of simulations grows only moderately with the number of sources.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Mauro Pieroni"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.37050",
+   "recid": "3247244",
+   "arxiv": "2612.37050",
+   "title": "Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection",
+   "authors": [
+    "Yuriy Popovych",
+    "Aaron Brown",
+    "Stephen Fegan",
+    "Luca Fiedler",
+    "Benjamin Godfrey",
+    "Jamie Holder",
+    "Paul Horowitz",
+    "Andrew W. Howard"
+   ],
+   "author_count": 17,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "abstract": "Detecting ultra-high-energy (UHE) gamma rays requires instrumenting large effective areas, which motivates the deployment of arrays of compact, cost-effective imaging atmospheric Cherenkov telescopes (IACTs). The Panoramic Search for Extraterrestrial Intelligence (PANOSETI) implements this approach using small IACTs equipped with 0.5 m Fresnel lenses and 1024-pixel silicon photomultiplier (SiPM) cameras at Palomar Observatory. Each telescope provides a field of view (FoV) of approximately 10°, enabling observations of large sky regions and supporting a broad range of applications both within and beyond gamma-ray astronomy, including searches for ultra-heavy dark matter for the Dark100 project. The concept is designed to scale to large arrays, enabling coverage of very large effective areas. A detailed understanding of the detector response, including optics, mechanical alignment, and focal plane electronics, is essential for reliable event reconstruction and gamma-hadron separation. We present results from calibration and characterization campaigns performed in laboratory and field environments, including test bench measurements, photoelectron (PE) calibration, and characterization of the optical point spread function (PSF), as well as studies of detector stability and uniformity. These efforts establish the basis for consistent performance across multiple units and demonstrate the viability of a cost-effective, wide-field IACT array for gamma-ray astronomy at the highest energies.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Aaron D. Johnson"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "PTAs",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.34115",
+   "recid": "3246742",
+   "arxiv": "2612.34115",
+   "title": "Krylov complexity in three-field inflation",
+   "authors": [
+    "Tao Li",
+    "Hai-Bing Fu",
+    "Lei-Hua Liu"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "We investigate the quantum dynamics of primordial perturbations in three-field inflation through Krylov complexity. From the quadratic Hamiltonian, we construct a six-mode squeezed state retaining all same-field and cross-field pairings. The Lanczos coefficients and squared commutator response reveal that inflationary squeezing enhances state spreading and dynamical sensitivity within a closed linear operator space, distinguishing expansion-induced instability from sustained chaotic operator growth. We derive Krylov entropy bounds and show that weaker squeezing channels contribute appreciably to quantum entanglement despite the dominance of a single channel in Krylov complexity. The approximate exponential growth of Krylov complexity observed in single-field and coupled two-field inflation persists in three-field inflation. The effective mass hierarchy produces unequal amplification rates, with the fastest growing channel governing the overall growth. These findings demonstrate the robustness of late-time Krylov complexity growth against increasing scalar degrees of freedom and the sensitivity of its channel distribution to field dynamics. They extend the physical interpretation of Krylov complexity from quantifying the overall amplification of quantum fluctuations to resolving the distribution of state spreading among multiple dynamical channels.",
+   "date": "2026-12-21",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Manyfield inflation prior dependence"
+    },
+    {
+     "kind": "cites",
+     "label": "Rapid-turn solutions"
+    }
+   ],
+   "tags": [
+    "inflation",
+    "landscape"
+   ]
+  },
+  {
+   "id": "2612.35628",
+   "recid": "3247035",
+   "arxiv": "2612.35628",
+   "title": "Schwinger production of wrapped branes in de Sitter and Festine Lente",
+   "authors": [
+    "Saquib Hassan"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "abstract": "We obtain a new bound on the tension and Wess-Zumino coupling of branes in de Sitter space in a regime in which calculations in the existing literature do not apply. This result further generalizes the Festina Lente conjecture, in which one finds instanton solutions in the background of a charged black hole in de Sitter space. We obtain an instanton mediating false vacuum decay that nucleates an annular bubble, a pair of branes that wraps around the black hole. Moreover, we are able to reduce the instanton on the Nariai black hole to that of the ordinary Schwinger effect in $(1+1)d$ flat spacetime. We show that this calculation gives a novel bound in the regime where existing calculations do not hold, and we also argue that D-branes satisfy these bounds. However, in the regime in which the new instanton and the previous one are both valid, it is the previous calculation that yields a stronger bound.",
+   "date": "2026-12-21",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.35392",
+   "recid": "3246971",
+   "arxiv": "2612.35392",
+   "title": "EFTs in de Sitter: Limits on Locality and a Path towards Positivity",
+   "authors": [
+    "Mariana Carrillo Gonzalez",
+    "Claudia de Rham",
+    "Sadra Jazayeri",
+    "Andrew J. Tolley"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO"
+   ],
+   "abstract": "The physical requirements of unitarity and causality place powerful constraints on the space of consistent quantum effective field theories (EFTs). The direct extension of one such class of constraints, positivity bounds, from Minkowski to de Sitter space is challenged by the different notions of decoupling and locality that arise due to the time dependence of the de Sitter background carried by $H$. For instance, integrating out heavy physics at mass scale $Λ$ generates effects in the effective action that are non-perturbative in $H/Λ$, with no analogue in Minkowski space. These effects are particularly transparent in the computation of loops via the heat-kernel representation, where the semiclassical expansion receives contributions from multiple worldline saddles and naturally acquires a trans-series structure. The issue for positivity arguments is that even in the presence of a large microscopic mass gap $Λ$, the analytic structure of de Sitter correlation functions contains non-perturbative branch-cut contributions at scales of order $H$, leading to a restricted notion of locality. Despite this, the usual rules of EFT can be understood to apply order by order, but with a limitation. For $Λ\\gg H$, the non-perturbative effects are exponentially suppressed, and local EFT observables provide controlled approximations provided the derivative expansion is truncated at order $N_*\\lesssim πΛ/( 2 H \\ln (2 Λ/(d H)))$, in $(d+1)$ dimensions. Beyond this order, the derivative expansion of the EFT is no longer an expansion in $1/Λ$ but becomes an expansion in $1/H$, which is of limited use. (abridged)",
+   "date": "2026-12-21",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Claudia de Rham"
+    }
+   ],
+   "tags": [
+    "cosmology"
+   ]
+  },
+  {
+   "id": "2612.33804",
+   "recid": "3246734",
+   "arxiv": "2612.33804",
+   "title": "Post-Inflationary Solitons: Profiles and Properties",
+   "authors": [
+    "Chiara Testini",
+    "Richard Easther"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "Many inflationary scenarios are followed by a matter-dominated epoch in which the inflaton oscillates about its minimum. This phase can support local gravitational collapse and the formation of inflaton halos with central solitons or ``inflaton stars''. This is initially well-described by the Schrödinger-Poisson equation but we show that the self-interactions, which are necessarily part of any viable inflationary model, can easily come to control the soliton dynamics. The solitons depend critically on the sign of the quartic term in the inflaton potential (assuming an even function) -- in the positive case solitons grow more quickly but become unstable above some critical mass when it is negative. The soliton properties in representative models are correlated with the inflationary gravitational wave background amplitude and we speculate about the implications of these results for primordial black hole formation and gravitational wave production late in the post-inflationary phase.",
+   "date": "2026-12-21",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Richard Easther"
+    }
+   ],
+   "tags": [
+    "cosmology",
+    "inflation"
+   ]
+  },
+  {
+   "id": "2612.36976",
+   "recid": "3247226",
+   "arxiv": "2612.36976",
+   "title": "Towards bra-ket wormholes for inflation",
+   "authors": [
+    "Alessandro Fumagalli",
+    "Victor Gorbenko",
+    "Oliver Janssen",
+    "Mattia Varrone"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "Bra-ket wormholes are smooth spacetime geometries that connect the bra and the ket of the wave function of the universe. We explore whether such geometries can give a dominant contribution to the state of the universe at the beginning of inflation. The construction includes a pre-inflationary phase dominated by a fluid with an appropriate equation of state so that it can support such a wormhole. We study several models in which matter is realized by a scalar field. Depending on the kinetic term, potential and the integration contour for the metric, some of the models provide a large contribution which is enhanced by both the volume and Hubble scale. We also discuss various stability criteria of our solutions with respect to the short wavelength perturbations.",
+   "date": "2026-12-14",
+   "added": "2026-12-23T12:30:02+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Oliver Janssen"
+    }
+   ],
+   "tags": [
+    "cosmology",
+    "inflation"
+   ]
+  },
   {
    "id": "2612.33014",
    "recid": "3246366",
@@ -32,46 +347,6 @@
    "tags": [
     "strings",
     "swampland"
-   ]
-  },
-  {
-   "id": "2612.32267",
-   "recid": "3246318",
-   "arxiv": "2612.32267",
-   "title": "Directional Search for Persistent Gravitational Waves: Updated Results from the Fourth Observing Run of the LIGO-Virgo-KAGRA Collaboration Using Data from April 2024 to April 2025",
-   "authors": [
-    "A.G. Abac",
-    "A. Abe",
-    "I. Abouelfettouh",
-    "F. Acernese",
-    "K. Ackley",
-    "A. Adam",
-    "S. Adhicary",
-    "D. Adhikari"
-   ],
-   "author_count": 1805,
-   "collaborations": [
-    "LIGO Scientific",
-    "VIRGO",
-    "KAGRA"
-   ],
-   "categories": [
-    "gr-qc",
-    "astro-ph.HE"
-   ],
-   "abstract": "We present results from directional searches for astrophysical and cosmological GW backgrounds (GWBs), as well as CW emitters, using data from O1 through April 1, 2025, during O4 of the LVK Collaborations. We apply GW radiometer techniques to generate skymaps and search for both narrowband and broadband persistent GW sources. Additionally, we use spherical harmonic decomposition to probe spatially extended sources. The GWB also carries anisotropies that can arise from source distributions or propagation effects and may correlate with existing tracers of large-scale structure. For the first time, we include searches for GWB-EM correlations in the LVK Collaboration analysis. No evidence of persistent GW signals is found, and we update the constraints on such emissions. For narrowband point sources, our sensitivity to the effective strain amplitude lies in the range $(2.58-173.97)\\times10^{-26}$ across all sky and frequency range 20-160 Hz. For targeted sources---Scorpius X-1, SN 1987A, the Galactic Center, Terzan 5, and NGC 6397---we constrain the strain amplitude with best limits ranging from $5.9\\times10^{-26}$ to $7.4\\times10^{-26}$, improving on previous searches by a factor of 2 to 2.5 on average. Of this improvement, the increased statistics contribute a factor of ~1.3 across all frequencies, while the new method contributes a factor of ~1.8 at low frequencies and is negligible at high frequencies. For persistent broadband sources, we constrain the GW flux $F_{α,\\hat n}^{95\\%,{\\rm UL}}(25\\,{\\rm Hz})<(0.006-3.4)\\times10^{-8}\\,{\\rm erg\\,cm^{-2}\\,s^{-1}\\,Hz^{-1}}$, depending on the sky direction $\\hat n$ and spectral index $α=0,2/3,3$. Finally, for extended sources, we place ULs on the energy density angular power spectrum $C_\\ell^{1/2}<(4.9-12)\\times10^{-10}\\,{\\rm sr}^{-1}$, and on the GWB-GC angular power spectrum $C_\\ell^{\\rm GWB-GC}<(1.8-94)\\times10^{-11}\\,{\\rm sr}^{-2}$.",
-   "date": "2026-12-19",
-   "added": "2026-12-22T12:50:47+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Neil Cornish"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
    ]
   },
   {
