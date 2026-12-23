@@ -1,6 +1,236 @@
 {
- "triaged_through": "2026-12-22T10:30:02+00:00",
+ "triaged_through": "2026-12-23T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.37732",
+   "arxiv": "2612.37732",
+   "recid": null,
+   "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
+   "authors": [
+    "Fabio Bernardo",
+    "Andrea Ianniccari",
+    "Antonio Junior Iovino",
+    "Philipp Schicho"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "abstract": "Strong and slow first-order phase transitions in the early universe can produce a stochastic gravitational-wave background within reach of the Laser Interferometer Space Antenna (LISA). Applying a modified version of Wilson's naturalness criterion to the Abelian Higgs model, we find that naturalness is progressively lost as the transition becomes strong enough to be observed by LISA. Conversely, the large sensitivity to the model parameters that renders such a signal unnatural implies that its detection would allow one to determine a combination of these parameters with high precision. Along the way, using an effective theory for strong transitions, we derive the gauge-invariant effective potential and the nucleation rate at next-to-next-to-leading order.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Examines naturalness of strong first-order phase transitions detectable by LISA in the Abelian Higgs model; cosmological GW source with LISA relevance but no data analysis.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.37416",
+   "arxiv": "2612.37416",
+   "recid": null,
+   "title": "Distributed sequential simulation-based inference for massive black hole binaries",
+   "authors": [
+    "Huifang Lyu",
+    "James Alvey",
+    "Philippa S. Cole",
+    "Valerie Domcke",
+    "Paraskevas Lampropoulos",
+    "Mauro Pieroni",
+    "Christoph Weniger"
+   ],
+   "author_count": 7,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "abstract": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching posterior estimation. Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between rounds allow for robust zooming-in on the posterior region. The resulting posteriors are accurate, as confirmed by high importance-sampling efficiencies, close agreement with nested sampling, and rank-based coverage tests, both on a specific MBHB event in LDC1-1 (Radler) and 100 random injections. Because our pipeline is distributed by construction, it immediately extends to the joint inference of two and three MBHBs whose signals overlap. We use this to demonstrate the scalability of the method, and show, for example, that the required number of simulations grows only moderately with the number of sources.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Distributed sequential simulation-based inference pipeline for LISA massive black hole binaries, tested on LDC data including overlapping sources.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.37393",
+   "arxiv": "2612.37393",
+   "recid": null,
+   "title": "Flattened Axion Monodromy Inflation in the Large Volume Scenario",
+   "authors": [
+    "Michele Cicoli",
+    "Francesco Cominelli",
+    "Alexander Westphal"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "We embed axion monodromy inflation in the type IIB Large Volume Scenario which provides a mechanism to stabilise all Kähler moduli. We derive the backreaction of the Kähler moduli on the inflationary dynamics, showing that it causes a flattening of the linear inflaton potential. We analyse the effect of this flattening on CMB observables, finding a considerable reduction of the tensor-to-scalar ratio from $r\\simeq 0.07$ to $r\\simeq 0.047$ for $n_s\\simeq 0.965$, close to the allowed $2σ$ region. We check our results numerically for different uplifting contributions, and show with a scan over the underlying UV parameters that this prediction is robust. Successful moduli stabilisation and flattening improve the theoretical robustness of axion monodromy inflation and its accordance with current observational bounds.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation",
+    "strings"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Embeds axion monodromy inflation in Large Volume Scenario with moduli stabilisation, computing backreaction flattening and CMB observables.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.37349",
+   "arxiv": "2612.37349",
+   "recid": null,
+   "title": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures",
+   "authors": [
+    "Hyukjung Kim",
+    "Heeseung Zoe"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "We study two successive stages of thermal inflation driven by two flatons, $S$ and $φ$, both ending via first-order phase transitions, to dilute cosmological moduli and generate a stochastic gravitational-wave (GW) background. We evolve the four-component Boltzmann system continuously across both transitions using physical flaton decay widths, and determine the post-transition energy partition from bubble-wall reflection friction. At the first exit, the bubble walls run away and transfer negligible energy into radiation. When $S$ has a PeV-scale mass, however, its decay sustains a thermal bath during the intermediate matter-dominated era that keeps $φ$ trapped until the second vacuum dominates, without requiring rapid reheating at the first exit. At the second exit, reflection friction yields a scalar-wall energy fraction $κ_φ\\simeq 0.5$-$0.8$, whereas first-stage GWs are strongly diluted. For a TeV modulus with relic abundance below $10^{-16}$, we find a viable mass window $m_S \\simeq 1.4$-$5.1\\,\\mathrm{PeV}$ with a second-exit GW peak at $f \\simeq 1.5$-$1.7\\,\\mathrm{Hz}$. At our benchmark point, the four-year BBO signal-to-noise ratio reaches $\\mathrm{SNR} \\simeq 10$ from scalar walls alone and $\\mathrm{SNR} \\simeq 32$ when reflected-particle shells are included in the bulk-flow model. Finally, we show that this PeV-TeV mass hierarchy arises naturally in sequestered Large Volume Scenario compactifications.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "strings"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Double thermal inflation with phase-transition GW signals and BBO SNR forecast, linked to Large Volume Scenario; forecast is for BBO, not LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.37263",
+   "arxiv": "2612.37263",
+   "recid": null,
+   "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
+   "authors": [
+    "Amjad Ashoorioon",
+    "Navid Talebizadeh"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "abstract": "On a negatively curved field space, the inflationary trajectory can remain close to the radial slow-roll solution long after that solution has lost stability. We show that the residual angular velocity controls both the delay before hyperinflation resumes and the amplitude of the curvature perturbations generated in the transition. A $δN$ argument based on the conservation of angular momentum gives the curvature power spectrum in terms of the angular velocity at horizon exit, in agreement with the full coupled perturbation equations. We construct a potential with two \\emph{moderate} changes in its logarithmic slope, which produces two stages of hyperinflation separated by an intermediate slow-roll phase. For the same potential shape, inflationary duration and scalar amplitude at the CMB pivot, the peak curvature power is about $1.5\\times10^7$ times larger in the hyperbolic model than in flat field space. For a pivot scale that exits the Hubble radius 60 e-folds before the end of inflation, we obtain $n_s\\simeq0.970$ and $r\\simeq1.7\\times10^{-3}$, while the curvature power spectrum develops a peak $\\mathcal{P}_{\\mathcal{R}}\\simeq3.7\\times10^{-2}$ at $k\\simeq5.5\\times10^{13}\\,\\mathrm{Mpc}^{-1}$. Assuming radiation domination at horizon re-entry, this yields an extended primordial black hole mass distribution peaked at $M\\simeq2.6\\times10^{18}\\,\\mathrm{g}$. In the Press--Schechter estimate adopted here, primordial black holes can account for all of the dark matter for some values of the collapse threshold. We discuss the sensitivity of the abundance to the collapse threshold and to the counting conventions, and compare the mass distribution with selected observational constraints.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Hyperinflation on negatively curved field space with angular velocity controlling curvature perturbations, producing a PBH-generating peak; squarely multifield hyperbolic inflation.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.36940",
+   "arxiv": "2612.36940",
+   "recid": null,
+   "title": "How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays",
+   "authors": [
+    "Giulia Cusin",
+    "Cyril Pitrou"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.HE"
+   ],
+   "abstract": "Pulsar timing arrays (PTAs) have found evidence of a gravitational-wave background through the Hellings--Downs (HD) correlation of the timing residuals. We describe the PTA correlations of an anisotropic background through the multipoles $\\mathcal{A}_{LM}$ of the angular distribution of the gravitons, including the pulsar term and the finite number of pulsars. Averaged over the pairs at fixed separation, the correlation keeps the HD shape for any sky, and the expected anisotropies shift the measured HD curve by much less than its error. We forecast the errors on $\\mathcal{A}_{LM}$ with a Fisher matrix, and give an analytic estimate which reproduces them within $20\\%$ up to $L=10$ for an IPTA-like array. The multipoles $L\\le2$ are measured mostly by the auto-correlations of the pulsars, provided their noise is known, while for $L\\ge3$ the pulsar term acts as a noise, even for noiseless pulsars. For an unresolved background of supermassive black hole binaries, the clustering and the kinematic dipole are out of reach, even with $10^4$ noiseless pulsars and in cross-correlation with galaxy surveys, because of the noise of the reconstructed map. The discreteness of the sources, a signature of their astrophysical origin, is however within reach: the shot noise of the unresolved population could be detected by the SKAO PTA with a signal-to-noise ratio of 4 in ten years, if its pulsars have a timing precision of 30~ns and their noise is known, as shown in a companion paper.",
+   "date": "2026-12-22",
+   "added": "2026-12-23T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Forecasts detectability of anisotropies of the nanohertz background with pulsar timing arrays using Fisher matrices; PTA stochastic-background methods transfer partly, but astrophysical focus.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.35612",
+   "arxiv": "2612.35612",
+   "recid": null,
+   "title": "Unitarity/thermodynamic bounds on Scherk-Schwarz potentials I",
+   "authors": [
+    "Alek Bedroya",
+    "Nicolas Patino",
+    "Paul J. Steinhardt"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "We identify conditions for which the scalar potential of a Scherk-Schwarz compactification with $d\\geq3$ noncompact dimensions is related to the thermal free-energy density of the $(d{+}1)$-dimensional parent theory by $V_{\\rm SS}=βf$, where $β$ is the circumference of the circle and the inverse temperature. We find the relation between the canonically normalized radion field $ρ$ in the Scherk-Schwarz picture and temperature in the thermodynamic picture and argue that it is protected under loop-corrections. Using this relation for real potentials, we find two bounds on the scalar potential along $ρ$ when Wilson-line axions are set to zero: (i) $-\\partial_ρV_{\\rm SS}<c_d V_{\\rm SS}$ and (ii) $\\partial_ρ^2 V_{\\rm SS} +\\tfrac{d+2}{2}c_d\\,\\partial_ρV_{\\rm SS}+\\tfrac{d}{2}c_d^2 V_{\\rm SS}<0$ in $d$-dimensional reduced Planck units with $c_d=2/\\sqrt{(d-1)(d-2)}$. The inequalities can be derived either from unitarity or from thermodynamic positivity of entropy and specific heat. We use the inequalities to show that all critical points of the Scherk-Schwarz potential are perturbatively unstable and prove the refined de Sitter conjecture with explicit constants for Scherk-Schwarz compactifications. A corollary is that it is impossible to realize inflation in the Scherk-Schwarz landscape, and dark energy in this corner must be time-varying. Notably, the slope upper bound $c_4=\\sqrt{2/3}$ matches the range preferred by current observations. We also show that axions descending from higher-dimensional gauge fields cannot be tachyonic for trivial holonomy and are strictly massive if charge completeness holds. In a companion paper, we extend our work to twisted compactifications and complex potentials, and we show that our results are non-trivially satisfied in weakly-coupled string theory.",
+   "date": "2026-12-21",
+   "added": "2026-12-23T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "strings",
+    "swampland"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Proves refined de Sitter conjecture for Scherk-Schwarz potentials, ruling out inflation there and constraining dark energy slope; swampland with cosmological statements.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.34610",
    "arxiv": "2612.34610",
@@ -99,37 +329,6 @@
     {
      "kind": "agent",
      "label": "Irregular universe in Nieh-Yan teleparallel gravity with step-feature inflation enhancing scalar and tensor spectra, giving PBHs and chiral SGWB for LISA-Taiji.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.33014",
-   "arxiv": "2612.33014",
-   "recid": null,
-   "title": "Evolving dark dimension and the refined trans-Planckian censorship conjecture",
-   "authors": [
-    "Armin Ghazi",
-    "Ahmad Moradpouri"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th"
-   ],
-   "abstract": "String theory is widely believed to be incompatible with a stable de Sitter vacuum, and the de Sitter conj String theory is widely believed to be incompatible with a stable de Sitter vacuum, and the de Sitter conjecture and trans-Planckian Censorship Conjecture (TCC) attempt to quantify this subtlety. The dark dimension scenario, in turn, relates the smallness of the cosmological constant to the existence of an additional mesoscopic dimension. In this paper, we employ a refined version of the TCC, which is consistent only with an evolving dark dimension. We first present supporting evidence for the refined TCC from string theory and M-theory. We then investigate its cosmological implications and derive a lower bound on the dark matter density arising from Kaluza-Klein modes in the evolving dark dimension. Furthermore, we obtain highly restrictive constraints on the energy scale of inflation, finding that the inflationary energy scale must lie around $V^{\\frac{1}{4}}\\sim (10^{-16}-10^{-17})M_p$.",
-   "date": "2026-12-20",
-   "added": "2026-12-22T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "inflation",
-    "strings",
-    "swampland"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Uses a refined TCC with evolving dark dimension to constrain dark matter density and the inflationary energy scale; swampland applied to cosmology.",
      "score": 2
     }
    ]
