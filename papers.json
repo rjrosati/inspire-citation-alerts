@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-23T12:30:02+00:00",
+ "updated": "2026-12-24T12:38:47+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.39412",
+   "recid": "3247826",
+   "arxiv": "2612.39412",
+   "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
+   "authors": [
+    "Huilong Tian",
+    "Anna Tokareva"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "How much can gravitational waves reveal about the expansion history of the inflationary Universe? We show that a rapid drop in the Hubble rate can produce a potentially observable gravitational-wave background through the amplification of scalar perturbations. We develop an analytical description of this mechanism and determine the largest signals compatible with perturbative control and causality. For a CMB-normalised initial spectrum, our consistency conditions limit the curvature power spectrum to approximately $10^{-3}$ in the absence of higher-derivative corrections, while leaving gravitational-wave signals within the projected reach of future detectors. We further establish when the expansion history alone determines the signal in multifield inflation. In two explicit models, the single-field prediction reproduces the induced peak to within 0.06% in one case and underestimates it by more than thirteen orders of magnitude in the other.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T12:38:47+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palma BH"
+    }
+   ],
+   "tags": [
+    "inflation"
+   ]
+  },
+  {
+   "id": "2612.38213",
+   "recid": "3247639",
+   "arxiv": "2612.38213",
+   "title": "TriPre-GW for data simulation and preprocessing in space-based gravitational-wave detectors",
+   "authors": [
+    "Pan-Pan Wang",
+    "Cheng-Gang Shao"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "Space-based gravitational-wave (GW) detectors rely on optical and auxiliary measurements to separate GW signals from instrumental noise. We present TriPre-GW, a simulation and preprocessing framework for triangular space-based GW detectors. It connects five types of optical readout to time-delay interferometry (TDI) through consistent clock coordinates and Doppler-weighted delay operators. The same ordered optical paths determine how the science measurements, clock-transfer observables and angular readouts enter each combination. The resulting preprocessing algorithm applies to all geometric TDI combinations. We illustrate the algorithm with two days of simulated Laser Interferometer Space Antenna (LISA) data. For a Beacon-type combination with zero pseudorandom noise (PRN) ranging errors and zero constant ranging biases, clock calibration reduces the root-mean-square fractional-frequency output by a factor of 8.46 over 2 to 5 mHz. Subsequent tilt-to-length subtraction reduces the output by a factor of 5.15 over 10 to 100 mHz, with a root-mean-square coupling-coefficient error of $3.35 \\times 10^{-5}$ m/rad. We compare the directional responses and noise spectra of 45 representative geometric TDI combinations at 1 mHz. We further investigate GW signal recovery using six representative TDI combinations from the Sagnac, Relay, Monitor, Michelson, and Beacon families. The maximum absolute relative deviation of the recovered strain amplitude from the injected value is 2.61%. Differencing the calibrated outputs of two simulations with identical noise realizations, with and without GW injection, reduces this deviation to below 0.1%.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T12:38:47+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "TDI w/o clocks"
+    },
+    {
+     "kind": "cites",
+     "label": "TTL w/ signals"
+    }
+   ],
+   "tags": [
+    "L01",
+    "LISA"
+   ]
+  },
+  {
+   "id": "2612.39419",
+   "recid": "3247773",
+   "arxiv": "2612.39419",
+   "title": "A complete calculation of the inflationary one-loop power spectrum with enhanced small-scale fluctuations",
+   "authors": [
+    "Matteo Braglia",
+    "Sebastián Céspedes",
+    "Lucas Pinol"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO"
+   ],
+   "abstract": "We present the first complete calculation of the one-loop power spectrum of the curvature perturbation for arbitrary deviations from slow-roll (SR). We identify the dominant cubic and quartic interactions in canonical single-field models, and we show that both tadpoles and UV divergences can be renormalized by a shift in the first SR parameter $ε$. IR divergences vanish once we consider the local curvature perturbation $ζ_{\\rm loc}$ measured by comoving observers. We write convergent in-in integrals for any time-dependence of the background, and numerically solve them for two popular scenarios featuring a strong enhancement of small-scale fluctuations: a transient Ultra-Slow-Roll (USR) stage and a localized oscillatory feature. At large scales, loop corrections decay as $p^2$ and are thus always negligible. However, they can be sizeable at small scales, and we use this to set perturbativity bounds: for a transient USR stage amplifying the tree-level power spectrum up to $\\mathcal{P}_ζ\\sim\\mathcal{O}(0.1)$, perturbation theory is never violated, while oscillatory features are tightly constrained.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T12:38:47+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Matteo Braglia"
+    }
+   ],
+   "tags": [
+    "GW",
+    "cosmology",
+    "inflation"
+   ]
+  },
   {
    "id": "2612.37263",
    "recid": "3247306",
