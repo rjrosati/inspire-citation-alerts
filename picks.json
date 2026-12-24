@@ -1,6 +1,191 @@
 {
- "triaged_through": "2026-12-23T10:30:02+00:00",
+ "triaged_through": "2026-12-24T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.39419",
+   "arxiv": "2612.39419",
+   "recid": null,
+   "title": "A complete calculation of the inflationary one-loop power spectrum with enhanced small-scale fluctuations",
+   "authors": [
+    "Matteo Braglia",
+    "Sebastián Céspedes",
+    "Lucas Pinol"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO"
+   ],
+   "abstract": "We present the first complete calculation of the one-loop power spectrum of the curvature perturbation for arbitrary deviations from slow-roll (SR). We identify the dominant cubic and quartic interactions in canonical single-field models, and we show that both tadpoles and UV divergences can be renormalized by a shift in the first SR parameter $ε$. IR divergences vanish once we consider the local curvature perturbation $ζ_{\\rm loc}$ measured by comoving observers. We write convergent in-in integrals for any time-dependence of the background, and numerically solve them for two popular scenarios featuring a strong enhancement of small-scale fluctuations: a transient Ultra-Slow-Roll (USR) stage and a localized oscillatory feature. At large scales, loop corrections decay as $p^2$ and are thus always negligible. However, they can be sizeable at small scales, and we use this to set perturbativity bounds: for a transient USR stage amplifying the tree-level power spectrum up to $\\mathcal{P}_ζ\\sim\\mathcal{O}(0.1)$, perturbation theory is never violated, while oscillatory features are tightly constrained.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Computes the full one-loop power spectrum for ultra-slow-roll and oscillatory features, constraining inflationary small-scale enhancement in single-field models.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.39412",
+   "arxiv": "2612.39412",
+   "recid": null,
+   "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
+   "authors": [
+    "Huilong Tian",
+    "Anna Tokareva"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "How much can gravitational waves reveal about the expansion history of the inflationary Universe? We show that a rapid drop in the Hubble rate can produce a potentially observable gravitational-wave background through the amplification of scalar perturbations. We develop an analytical description of this mechanism and determine the largest signals compatible with perturbative control and causality. For a CMB-normalised initial spectrum, our consistency conditions limit the curvature power spectrum to approximately $10^{-3}$ in the absence of higher-derivative corrections, while leaving gravitational-wave signals within the projected reach of future detectors. We further establish when the expansion history alone determines the signal in multifield inflation. In two explicit models, the single-field prediction reproduces the induced peak to within 0.06% in one case and underestimates it by more than thirteen orders of magnitude in the other.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Studies scalar-induced gravitational waves from a sharp inflationary Hubble drop, and tests when single-field predictions hold in multifield models.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.39174",
+   "arxiv": "2612.39174",
+   "recid": null,
+   "title": "PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture",
+   "authors": [
+    "Golam M. Shaifullah"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "abstract": "Context. Slow variations in pulse arrival times can arise from spin evolution or time-correlated noise. Fitting both jointly propagates noise uncertainty into the timing estimates, but recalculating the residuals for a non-linear timing model is costly. Aims. PTABlox is designed to obtain robust joint estimates of pulsar timing and noise parameters using the full Tempo2 timing model. Methods. During warm-up, PTABlox learns how parameters vary together and uses that information to propose joint changes. For selected timing blocks, a preliminary test combines a quadratic approximation to the log-likelihood change with the prior to decide whether to recalculate the Tempo2 residuals. A second test uses the full likelihood to correct for the approximation and preserve the target posterior. Tests use EPTA DR2new and DR2full observations of PSR J0030+0451. Results. In the 22-parameter DR2new fit, the central 90% credible interval endpoints for all four timing parameters shifted by at most 0.054 posterior standard deviations across sampling windows. At 160 states from eight chains, PTABlox and an independent Enterprise evaluator returned identical log likelihoods and log priors at the recorded precision. In the 40-parameter benchmark on the DR2full dataset, two chains of 600,000 iterations reached $\\widehat R < 1.01$ for every parameter. Each took approximately 2.85 h on one core. Together they used 0.2\\% of the computing allocation of the reference TempoNest run, which also computed the Bayesian evidence. The medians of the ten timing parameters agreed within 0.11 combined posterior standard deviations. The central 68\\% intervals from PTABlox were 36-45% wider than those from TempoNest. Within the PTABlox posterior, the central 68\\% spin-down interval was 44\\% wider in the highest than in the lowest quartile of red-noise power at a period comparable to the observing span.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Introduces a delayed-acceptance sampler for joint pulsar timing and noise inference, an adjacent PTA analysis method with possible transfer to LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.38481",
+   "arxiv": "2612.38481",
+   "recid": null,
+   "title": "GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps",
+   "authors": [
+    "Kai Kuang",
+    "Bo Liang",
+    "Minghui Du",
+    "Wei Bian",
+    "Peng Xu",
+    "Ziren Luo"
+   ],
+   "author_count": 6,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "abstract": "The gravitational-wave signal of a supermassive black hole binary (SMBHB) stays in the band of space-based detectors for days to months, whereas scheduled maintenance and unscheduled outages are expected every few days, so it will often contain gaps. This science requires reliable inference from gapped data, yet standard Markov chain Monte Carlo (MCMC) analyses applied directly to such data can give inaccurate or even biased parameters. We present gap-aware flow matching posterior estimation (GFMPFE), trained on simulations with a protected merger whose observations each carry a random noise realization and a random observing window, so the network learns how varying gap patterns affect the data. For a Taiji-like constellation, probability--probability tests over 1000 simulated events confirm correct posterior coverage for all eleven parameters, with Kolmogorov--Smirnov $p$-values of 0.21--0.85. For a binary at $z\\approx7.5$ with a signal-to-noise ratio of 547, we compare full-band GFMPFE, including merger and ringdown, with a standard MCMC using a gap-agnostic Whittle likelihood on every eighth frequency bin below 5~mHz. Both recover all eleven parameters within two standard deviations; GFMPFE constrains the mass ratio and ecliptic latitude 4.9 and 2.4 times more tightly and, in this realization, lies closer to the injected coalescence time, distance, and sky position, while the MCMC better constrains the chirp mass. As the window enters only through the simulator, the approach extends to inference from other gapped time series, such as other gravitational-wave sources, pulsar timing arrays, and time-domain astronomy.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Gap-aware flow-matching inference of massive black hole binaries for a Taiji-like detector, directly addressing data gaps in space-based GW analysis.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.38213",
+   "arxiv": "2612.38213",
+   "recid": null,
+   "title": "TriPre-GW for data simulation and preprocessing in space-based gravitational-wave detectors",
+   "authors": [
+    "Pan-Pan Wang",
+    "Cheng-Gang Shao"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "Space-based gravitational-wave (GW) detectors rely on optical and auxiliary measurements to separate GW signals from instrumental noise. We present TriPre-GW, a simulation and preprocessing framework for triangular space-based GW detectors. It connects five types of optical readout to time-delay interferometry (TDI) through consistent clock coordinates and Doppler-weighted delay operators. The same ordered optical paths determine how the science measurements, clock-transfer observables and angular readouts enter each combination. The resulting preprocessing algorithm applies to all geometric TDI combinations. We illustrate the algorithm with two days of simulated Laser Interferometer Space Antenna (LISA) data. For a Beacon-type combination with zero pseudorandom noise (PRN) ranging errors and zero constant ranging biases, clock calibration reduces the root-mean-square fractional-frequency output by a factor of 8.46 over 2 to 5 mHz. Subsequent tilt-to-length subtraction reduces the output by a factor of 5.15 over 10 to 100 mHz, with a root-mean-square coupling-coefficient error of $3.35 \\times 10^{-5}$ m/rad. We compare the directional responses and noise spectra of 45 representative geometric TDI combinations at 1 mHz. We further investigate GW signal recovery using six representative TDI combinations from the Sagnac, Relay, Monitor, Michelson, and Beacon families. The maximum absolute relative deviation of the recovered strain amplitude from the injected value is 2.61%. Differencing the calibrated outputs of two simulations with identical noise realizations, with and without GW injection, reduces this deviation to below 0.1%.",
+   "date": "2026-12-23",
+   "added": "2026-12-24T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Presents a simulation and preprocessing pipeline linking optical readouts to TDI, demonstrated on simulated LISA data.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.37786",
+   "arxiv": "2612.37786",
+   "recid": null,
+   "title": "(Multi-)Field Inflation and Reheating in Unimodular Quadratic Gravity",
+   "authors": [
+    "Alberto Salvio"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "A non-perturbative, background-independent and unitary formulation of unimodular quadratic gravity with a general matter sector is investigated and applied to inflation and reheating. This theory offers an understanding of scale hierarchies, including the observed value of the cosmological constant, through a combination of the multiverse and unimodular ideas, and provides at low energy a complete definition of unimodular gravity within the effective field theory of quantum gravity. It is explained, at the level of the path integral, how to go from the defining (Jordan) frame to the Einstein frame, where the effective scalar associated with the square of the Ricci scalar in the action - the scalaron - is explicit and non-minimal couplings are absent. The implications of unimodularity on the inflationary quantum perturbations are worked out in the Einstein frame. In particular, it is shown that the extra isocurvature mode due to the Weyl-squared term and the scalaron perturbation are suppressed and there are no divergences in the superhorizon limit in the conformal Newtonian gauge. Nevertheless, the scalaron can assist an inflaton and ensure successful reheating. This is illustrated explicitly taking the inflaton mostly along a pseudo-Nambu-Goldstone boson, but with a small non-vanishing component along the scalaron.",
+   "date": "2026-12-22",
+   "added": "2026-12-24T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Studies scalaron-assisted multifield inflation and reheating in unimodular quadratic gravity, including isocurvature behaviour, touching the multifield reheating interest.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.37732",
    "arxiv": "2612.37732",
@@ -35,78 +220,6 @@
    ]
   },
   {
-   "id": "2612.37416",
-   "arxiv": "2612.37416",
-   "recid": null,
-   "title": "Distributed sequential simulation-based inference for massive black hole binaries",
-   "authors": [
-    "Huifang Lyu",
-    "James Alvey",
-    "Philippa S. Cole",
-    "Valerie Domcke",
-    "Paraskevas Lampropoulos",
-    "Mauro Pieroni",
-    "Christoph Weniger"
-   ],
-   "author_count": 7,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "astro-ph.HE",
-    "astro-ph.IM"
-   ],
-   "abstract": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching posterior estimation. Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between rounds allow for robust zooming-in on the posterior region. The resulting posteriors are accurate, as confirmed by high importance-sampling efficiencies, close agreement with nested sampling, and rank-based coverage tests, both on a specific MBHB event in LDC1-1 (Radler) and 100 random injections. Because our pipeline is distributed by construction, it immediately extends to the joint inference of two and three MBHBs whose signals overlap. We use this to demonstrate the scalability of the method, and show, for example, that the required number of simulations grows only moderately with the number of sources.",
-   "date": "2026-12-22",
-   "added": "2026-12-23T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Distributed sequential simulation-based inference pipeline for LISA massive black hole binaries, tested on LDC data including overlapping sources.",
-     "score": 3
-    }
-   ]
-  },
-  {
-   "id": "2612.37393",
-   "arxiv": "2612.37393",
-   "recid": null,
-   "title": "Flattened Axion Monodromy Inflation in the Large Volume Scenario",
-   "authors": [
-    "Michele Cicoli",
-    "Francesco Cominelli",
-    "Alexander Westphal"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "We embed axion monodromy inflation in the type IIB Large Volume Scenario which provides a mechanism to stabilise all Kähler moduli. We derive the backreaction of the Kähler moduli on the inflationary dynamics, showing that it causes a flattening of the linear inflaton potential. We analyse the effect of this flattening on CMB observables, finding a considerable reduction of the tensor-to-scalar ratio from $r\\simeq 0.07$ to $r\\simeq 0.047$ for $n_s\\simeq 0.965$, close to the allowed $2σ$ region. We check our results numerically for different uplifting contributions, and show with a scan over the underlying UV parameters that this prediction is robust. Successful moduli stabilisation and flattening improve the theoretical robustness of axion monodromy inflation and its accordance with current observational bounds.",
-   "date": "2026-12-22",
-   "added": "2026-12-23T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "inflation",
-    "strings"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Embeds axion monodromy inflation in Large Volume Scenario with moduli stabilisation, computing backreaction flattening and CMB observables.",
-     "score": 2
-    }
-   ]
-  },
-  {
    "id": "2612.37349",
    "arxiv": "2612.37349",
    "recid": null,
@@ -134,36 +247,6 @@
      "kind": "agent",
      "label": "Double thermal inflation with phase-transition GW signals and BBO SNR forecast, linked to Large Volume Scenario; forecast is for BBO, not LISA.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.37263",
-   "arxiv": "2612.37263",
-   "recid": null,
-   "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
-   "authors": [
-    "Amjad Ashoorioon",
-    "Navid Talebizadeh"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "hep-th"
-   ],
-   "abstract": "On a negatively curved field space, the inflationary trajectory can remain close to the radial slow-roll solution long after that solution has lost stability. We show that the residual angular velocity controls both the delay before hyperinflation resumes and the amplitude of the curvature perturbations generated in the transition. A $δN$ argument based on the conservation of angular momentum gives the curvature power spectrum in terms of the angular velocity at horizon exit, in agreement with the full coupled perturbation equations. We construct a potential with two \\emph{moderate} changes in its logarithmic slope, which produces two stages of hyperinflation separated by an intermediate slow-roll phase. For the same potential shape, inflationary duration and scalar amplitude at the CMB pivot, the peak curvature power is about $1.5\\times10^7$ times larger in the hyperbolic model than in flat field space. For a pivot scale that exits the Hubble radius 60 e-folds before the end of inflation, we obtain $n_s\\simeq0.970$ and $r\\simeq1.7\\times10^{-3}$, while the curvature power spectrum develops a peak $\\mathcal{P}_{\\mathcal{R}}\\simeq3.7\\times10^{-2}$ at $k\\simeq5.5\\times10^{13}\\,\\mathrm{Mpc}^{-1}$. Assuming radiation domination at horizon re-entry, this yields an extended primordial black hole mass distribution peaked at $M\\simeq2.6\\times10^{18}\\,\\mathrm{g}$. In the Press--Schechter estimate adopted here, primordial black holes can account for all of the dark matter for some values of the collapse threshold. We discuss the sensitivity of the abundance to the collapse threshold and to the counting conventions, and compare the mass distribution with selected observational constraints.",
-   "date": "2026-12-22",
-   "added": "2026-12-23T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Hyperinflation on negatively curved field space with angular velocity controlling curvature perturbations, producing a PBH-generating peak; squarely multifield hyperbolic inflation.",
-     "score": 3
     }
    ]
   },
@@ -18262,37 +18345,6 @@
     {
      "kind": "agent",
      "label": "Forecasts LISA-like detector sensitivity to axion-like dark matter across TDI combinations (Monitor, Beacon, Relay, Sagnac), touching the core TDI topic as a significant part of the work.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.14727",
-   "arxiv": "2511.14727",
-   "recid": null,
-   "title": "The first data-driven bounds on the quantum decoherence of inflationary gravitational waves",
-   "authors": [
-    "Jessie de Kruijf",
-    "Giacomo Galloni",
-    "Nicola Bartolo"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "abstract": "The (large-scale) structures we observe in the Universe are classical, but within the inflationary scenario they do originate from quantum fluctuations. This leads to the question: ''How did this quantum-to-classical transition occur?''. A potential explanation is quantum decoherence due to interactions between different fields present during inflation. The tensor modes (i.e. primordial gravitational waves) can interact with a scalar sector, causing their quantum decoherence to occur and inducing a change in the gravitational wave (GW) background. The power spectrum of these GWs can be constrained using the upper bounds found by Planck, BICEP/Keck Array, LIGO-Virgo-KAGRA, Big Bang Nucleosynthesis, and the Pulsar Timing Array detections. These impose constraints on the interaction between the fields. We find that the observational upper bounds mainly constrain scenarios with a strong interaction, especially if the interaction is also strongly time dependent. Furthermore, we find which observationally allowed scenarios have not completed decoherence by the end of inflation, thus possibly leaving quantum signatures in the GW background. Lastly, we show that, interestingly enough, there are decoherence scenarios corresponding to the signal observed by PTA experiments. This highlights the importance of the quantum decoherence effect on GWs.",
-   "date": "2025-11-18",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Quantum decoherence of inflationary tensor modes via coupling to a scalar sector during inflation, constrained by PTA and LIGO bounds; adjacent to multifield and inflationary-GW topics, though not a LISA forecast.",
      "score": 2
     }
    ]
