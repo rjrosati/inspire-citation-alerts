@@ -1,7 +1,72 @@
 {
- "updated": "2026-12-24T12:38:47+00:00",
+ "updated": "2026-12-25T12:25:34+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.39898",
+   "recid": "3247976",
+   "arxiv": "2612.39898",
+   "title": "The Core-Cusp Problem and the Cascading Dark Matter Tower",
+   "authors": [
+    "David Fulcher",
+    "Georges Obied",
+    "Cumrun Vafa",
+    "David H. Wu",
+    "Oliver Zier"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO",
+    "hep-ph",
+    "hep-th"
+   ],
+   "abstract": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products. In this paper, we show that such cascading dark matter can alleviate the core-cusp problem in dwarf galaxies. Since the decay rate of a KK mode of mass $m$ scales as $m^{7/2}$, we find that the present-day dark matter lifetime is $τ_0 = 7t_0/2 \\approx 48\\;{\\rm Gyr}$, where $t_0$ is the age of the Universe. The resulting velocity kicks flatten the inner density profiles of dark matter halos, producing cores in place of the central cusps characteristic of the Navarro-Frenk-White (NFW) profile for stable cold dark matter. Fitting the rotation curves of seven halos from the LITTLE THINGS catalog, we find that these cored profiles provide a substantially better fit than NFW profiles, with an interpolated best-fit $Δχ^2 = -187$ and a present-day kick velocity of $v_{\\rm kick,0} \\approx 55 \\pm 5\\;{\\rm km/s}$. The inferred kick velocity yields a prediction for the radius of the Dark Dimension, $R = (11 \\pm 3\\,μ{\\rm m})\\,β^{2/3}δ^{5/3}$, where $β$ and $δ$ are parameters of order unity. This prediction is consistent with theoretical expectations.",
+   "date": "2026-12-23",
+   "added": "2026-12-25T12:25:34+00:00",
+   "why": [
+    {
+     "kind": "author",
+     "label": "Cumrun Vafa"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.23387",
+   "recid": "3243078",
+   "arxiv": "2612.23387",
+   "title": "Observational predictions and constraints for USR in Singular α-Attractor models",
+   "authors": [
+    "Michael Bacchi",
+    "Luiz Filipe Guimarães",
+    "Felipe Tovar Falciano"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "abstract": "In light of the most recent ACT data release, we study a singular α-attractor model of inflation, compatible with the larger values of the spectral index now favoured by the data, in which a Gaussian bump in the potential induces a phase of ultra slow-roll (USR). The departure from the slow-roll attractor amplifies the scalar power spectrum at small scales, opening the possibility of producing primordial black holes (PBHs) and scalar-induced gravitational waves (SIGWs). USR models are usually explored through benchmark choices of their parameters. Here, instead, we perform a systematic exploration of the parameter space and constrain it with observational data, following the approach previously applied to a multi-field model. We compute the background evolution, the power spectrum and the bispectrum. Then, we impose large-scale constraints at CMB scales, accounting for the uncertainty in the duration of reheating, and constrain the parameter space further with the abundance of PBHs. The models producing a significant enhancement occupy a narrow region of the parameter space, and the constraint on ns dominates the exclusion of models. The dependence on reheating is weaker than in the multi-field case, and the PBH overproduction has less constraining power than in the multi-field case. For the surviving models, we compute the signal-to-noise ratio of the SIGWs and find that a substantial fraction of them can be detected by future interferometers such as LISA, ET and BBO. This shows that the model can satisfy all large- and small-scale constraints while leading to testable predictions.",
+   "date": "2026-12-14",
+   "added": "2026-12-25T12:25:34+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palma BH"
+    }
+   ],
+   "tags": [
+    "inflation"
+   ]
+  },
   {
    "id": "2612.39412",
    "recid": "3247826",
@@ -180,81 +245,6 @@
    "tags": [
     "inflation",
     "strings"
-   ]
-  },
-  {
-   "id": "2612.37416",
-   "recid": "3247318",
-   "arxiv": "2612.37416",
-   "title": "Distributed sequential simulation-based inference for massive black hole binaries",
-   "authors": [
-    "Huifang Lyu",
-    "James Alvey",
-    "Philippa S. Cole",
-    "Valerie Domcke",
-    "Paraskevas Lampropoulos",
-    "Mauro Pieroni",
-    "Christoph Weniger"
-   ],
-   "author_count": 7,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "astro-ph.HE",
-    "astro-ph.IM"
-   ],
-   "abstract": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching posterior estimation. Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between rounds allow for robust zooming-in on the posterior region. The resulting posteriors are accurate, as confirmed by high importance-sampling efficiencies, close agreement with nested sampling, and rank-based coverage tests, both on a specific MBHB event in LDC1-1 (Radler) and 100 random injections. Because our pipeline is distributed by construction, it immediately extends to the joint inference of two and three MBHBs whose signals overlap. We use this to demonstrate the scalability of the method, and show, for example, that the required number of simulations grows only moderately with the number of sources.",
-   "date": "2026-12-22",
-   "added": "2026-12-23T12:30:02+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Mauro Pieroni"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "cosmology",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "2612.37050",
-   "recid": "3247244",
-   "arxiv": "2612.37050",
-   "title": "Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection",
-   "authors": [
-    "Yuriy Popovych",
-    "Aaron Brown",
-    "Stephen Fegan",
-    "Luca Fiedler",
-    "Benjamin Godfrey",
-    "Jamie Holder",
-    "Paul Horowitz",
-    "Andrew W. Howard"
-   ],
-   "author_count": 17,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.IM",
-    "astro-ph.HE"
-   ],
-   "abstract": "Detecting ultra-high-energy (UHE) gamma rays requires instrumenting large effective areas, which motivates the deployment of arrays of compact, cost-effective imaging atmospheric Cherenkov telescopes (IACTs). The Panoramic Search for Extraterrestrial Intelligence (PANOSETI) implements this approach using small IACTs equipped with 0.5 m Fresnel lenses and 1024-pixel silicon photomultiplier (SiPM) cameras at Palomar Observatory. Each telescope provides a field of view (FoV) of approximately 10°, enabling observations of large sky regions and supporting a broad range of applications both within and beyond gamma-ray astronomy, including searches for ultra-heavy dark matter for the Dark100 project. The concept is designed to scale to large arrays, enabling coverage of very large effective areas. A detailed understanding of the detector response, including optics, mechanical alignment, and focal plane electronics, is essential for reliable event reconstruction and gamma-hadron separation. We present results from calibration and characterization campaigns performed in laboratory and field environments, including test bench measurements, photoelectron (PE) calibration, and characterization of the optical point spread function (PSF), as well as studies of detector stability and uniformity. These efforts establish the basis for consistent performance across multiple units and demonstrate the viability of a cost-effective, wide-field IACT array for gamma-ray astronomy at the highest energies.",
-   "date": "2026-12-22",
-   "added": "2026-12-23T12:30:02+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Aaron D. Johnson"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "PTAs",
-    "data analysis"
    ]
   },
   {
@@ -772,85 +762,6 @@
    ]
   },
   {
-   "id": "2612.29074",
-   "recid": "3245546",
-   "arxiv": "2612.29074",
-   "title": "GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients",
-   "authors": [
-    "None Abac",
-    "None Abe",
-    "None Abouelfettouh",
-    "None Acernese",
-    "None Ackley",
-    "None Adam",
-    "None Adhicary",
-    "None Adhikari"
-   ],
-   "author_count": 1790,
-   "collaborations": [
-    "LIGO Scientific",
-    "VIRGO",
-    "KAGRA"
-   ],
-   "categories": [
-    "gr-qc"
-   ],
-   "abstract": "The Gravitational-Wave Transient Catalog (GWTC) is a collection of candidate gravitational-wave transient signals identified and characterized by the LIGO--Virgo--KAGRA Collaboration. Producing the contents of the GWTC from detector data requires complex analysis methods. These comprise techniques to model the signal; identify the transients in the data; evaluate the quality of the data and mitigate possible instrumental issues; infer the parameters of each transient; compare the data with the waveform models for compact binary coalescences, and handle the large amount of results associated with all these different analyses. In this paper, we describe the methods employed to produce the catalog's sixth release, GWTC-6.0, focusing on the analysis of the third and final part of the fourth observing run of LIGO, Virgo and KAGRA.",
-   "date": "2026-12-15",
-   "added": "2026-12-19T10:53:31+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Neil Cornish"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "2612.29073",
-   "recid": "3245021",
-   "arxiv": "2612.29073",
-   "title": "GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
-   "authors": [
-    "None Abac",
-    "None Abe",
-    "None Abouelfettouh",
-    "None Acernese",
-    "None Ackley",
-    "None Adam",
-    "None Adhicary",
-    "None Adhikari"
-   ],
-   "author_count": 1789,
-   "collaborations": [
-    "LIGO Scientific",
-    "VIRGO",
-    "KAGRA"
-   ],
-   "categories": [
-    "gr-qc",
-    "astro-ph.HE"
-   ],
-   "abstract": "The Gravitational-Wave Transient Catalog (GWTC) is a collection of short-duration (transient) gravitational-wave candidates identified by the LIGO-Virgo-KAGRA Collaboration in gravitational-wave data produced by the eponymous detectors. The catalog provides information about the identified candidates, such as the arrival time and amplitude of the signal and properties of the signal's source as inferred from the observational data. GWTC is the release of this dataset and version 6.0 extends the catalog to include observations made during the third (and final) part of the fourth observing run, up until 2025 November 18. This paper marks an introduction to a collection of articles related to this version of the catalog, GWTC-6.0. This update increases the number of merging binary systems of black holes and neutron stars with a probability of astrophysical origin $p_{astro} \\geq$ 0.5 to 490, enabling many follow-up studies toward understanding the gravitational-wave universe. The collection of articles accompanying the catalog provides documentation of the methods used to analyze the data, summaries of the catalog of events, observational measurements drawn from the population, and detailed discussions of selected candidates.",
-   "date": "2026-12-14",
-   "added": "2026-12-19T10:53:31+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Neil Cornish"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ]
-  },
-  {
    "id": "2612.27379",
    "recid": "3244546",
    "arxiv": "2612.27379",
@@ -1116,35 +1027,6 @@
    ]
   },
   {
-   "id": "2612.23131",
-   "recid": "3243005",
-   "arxiv": "2612.23131",
-   "title": "A gravitational-wave background from the QCD axion: transition lines from self-gravitating superradiant clouds",
-   "authors": [
-    "Joshua N. Benabou"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "hep-ph",
-    "astro-ph.CO"
-   ],
-   "abstract": "Gravitational self-interactions can deplete the fastest-growing level of a superradiant axion cloud around a rotating black hole (BH), suppressing the annihilation signal expected in ground-based gravitational-wave (GW) searches. In this work, we show that the axion's self-gravity (SG) also generates a GW signal from transition lines, in the deci-hertz band, $\\sim10^3$ times below the frequency of the suppressed annihilation signal. We calculate the transition-line radiation from a superradiant cloud of the QCD axion. This emission comes mostly from a sequence of $n44\\to322$ lines as higher levels become populated. We establish that the population of BHs throughout cosmic history produces a stochastic GW background at $0.01$-$30\\,$Hz with $h^2Ω_{\\rm GW}\\lesssim 2\\times10^{-10}$. We demonstrate that this signal is detectable by the proposed space-based GW observatories DECIGO and BBO for QCD axion masses from $\\simeq2\\times10^{-13}\\,$eV up to $\\sim6\\times10^{-12}\\,$eV, and up to $\\sim 10^{-11}\\,$eV if relativistic corrections remain modest. In this case the ground-based Einstein Telescope and Cosmic Explorer could also detect the background for masses $3\\times10^{-12}\\lesssim m_a\\lesssim10^{-11}\\,$eV. The transition signal thus recovers the mass range in which SG suppresses the expected Advanced LIGO annihilation signal, and could probe unconstrained masses almost twice as large as those constrained by BH spins.",
-   "date": "2026-12-14",
-   "added": "2026-12-16T16:09:18+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "SGWBinner release"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ]
-  },
-  {
    "id": "2612.23246",
    "recid": "3243053",
    "arxiv": "2612.23246",
@@ -1396,38 +1278,6 @@
     "GW",
     "LISA",
     "PTAs",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "2612.15292",
-   "recid": "3240310",
-   "arxiv": "2612.15292",
-   "title": "Parameter Estimation of Compact Binary Coalescence Triggers with Sub-solar Mass Components in the Second Part of LIGO-Virgo-KAGRA's Fourth Observing Run",
-   "authors": [
-    "Andres Santiago Villares Guanga",
-    "Nelson Christensen",
-    "Neil Cornish",
-    "Florian Kühnel",
-    "Mairi Sakellariadou"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "gr-qc"
-   ],
-   "abstract": "The LIGO-Virgo-KAGRA collaboration has reported the results of its search for compact binary coalescence with sub-solar mass components in data from the second part of the fourth observing run O4b. No detection candidates were identified, but the three most significant triggers were reported. We present the results of Bayesian parameter inference on these triggers, together with a data quality study and a signal injection study. For one trigger (at 2024-12-29 13:52:36.83 UTC), the parameter estimation is consistent with a binary with a sub-solar mass secondary component of $m_2 \\sim 0.43 \\, M_\\odot$ and a primary component of $m_1 \\sim 1.13 \\, M_\\odot$. This trigger lies in good quality data, and its network signal-to-noise ratio is above the value of $\\sim 7.8$ that our injection study shows is needed to recover sub-solar mass parameters. For a second trigger, the parameter estimation did not recover results consistent with the search pipeline values, and the data show non-stationary noise features close to the merger time. The third trigger was observed with LIGO Livingston and Virgo but not with LIGO Hanford; Virgo has the largest signal-to-noise ratio. The antenna response of the detector network for the third trigger is examined at the sky position inferred from the parameter estimation. The combined analysis recovers the search pipeline parameter values, but the Virgo data alone give a different mass ratio and contain noise transients. The antenna response of the network does not explain the absence of a signal in LIGO Hanford, so we consider this third trigger more likely to be of instrumental origin. Our analysis has not raised the detection confidence for the first trigger, but we do produce parameter estimation results that are consistent with the results from the search pipeline.",
-   "date": "2026-12-09",
-   "added": "2026-12-10T21:03:16+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Neil Cornish"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
     "data analysis"
    ]
   },
@@ -9373,32 +9223,6 @@
    ]
   },
   {
-   "id": "inspire:3131859",
-   "recid": "3131859",
-   "arxiv": null,
-   "title": "Sfide nel settore stocastico dell’analisi dei dati di LISA",
-   "authors": [
-    "Federico Pozzoli"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [],
-   "abstract": "Il Laser Interferometer Space Antenna (LISA) è un osservatorio spaziale pionieristico, progettato per rilevare onde gravitazionali nella banda di frequenze dei millihertz. Nel corso della sua missione, LISA si propone di studiare una vasta gamma di fenomeni astrofisici, che spaziano dalle fusioni di buchi neri massivi nell’Universo primordiale agli inspirali di oggetti compatti di origine stellare all’interno della nostra Galassia. In particolare, LISA sarà in grado di risolvere oltre diecimila sistemi binari di nane bianche quasi monocromatici, offrendo una comprensione senza precedenti della popolazione galattica di sistemi binari compatti.Oltre ai binari risolvibili singolarmente, la maggior parte delle sorgenti galattiche rimarrà irrisolta, generando un segnale limitato dalla confusione, noto come foreground galattico, che si prevede domini la gamma di frequenze [0.5,3] mHz. Inoltre, processi astrofisici e cosmologici contribuiranno ai flussi di dati di LISA, dando origine a molteplici fondi stocastici di onde gravitazionali.Il flusso di dati di LISA sarà estremamente ricco di segnali, con sorgenti di onde gravitazionali che emetteranno continuamente all’interno della banda di frequenze dello strumento. Tale complessità rende necessario lo sviluppo del cosiddetto Global Fit. Tra i diversi approcci proposti, il più consolidato prevede l’utilizzo di un algoritmo di Blocked Gibbs sampling per analizzare congiuntamente differenti classi di sorgenti di onde gravitazionali, includendo il rumore strumentale e i fondi stocastici.In questa tesi ci concentriamo sulle sfide di modellizzazione relative ai settori stocastico e del rumore nel contesto del Global Fit, con particolare attenzione ai contributi astrofisici provenienti da sistemi binari di nane bianche, binari di buchi neri di origine stellare e inspirali a rapporto di massa estremo.",
-   "date": "2026-02-11",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "SGWBinner release"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ]
-  },
-  {
    "id": "2602.05921",
    "recid": "3116956",
    "arxiv": "2602.05921",
@@ -9754,36 +9578,6 @@
    "tags": [
     "strings",
     "swampland"
-   ]
-  },
-  {
-   "id": "2601.14394",
-   "recid": "3109778",
-   "arxiv": "2601.14394",
-   "title": "Gravitational Waves in an A4 Neutrino Mass Model",
-   "authors": [
-    "Mu-Chun Chen",
-    "Harold J. Matias",
-    "Cameron Moffett-Smith"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "hep-ph"
-   ],
-   "abstract": "The A4 flavor symmetry has provided tremendous insight into the flavor structure of the lepton sector of the Standard Model, predicting a very good approximation to neutrino mixing angles, Tri-Bimaximal Mixing. A4 is spontaneously broken by a scalar called the flavon, and when this happens a number of degenerate vacua can form, resulting in so-called domain walls. These objects are not observed and hence need to be annihilated. This is usually done by explicitly breaking A4 by adding a bias term to the scalar potential. In this paper, we construct a new model invariant under A4 and Z4, which creates cosmologically viable domain walls, lifts the degeneracy of the vacuum giving a natural mechanism for domain walls to annihilate, as well as predicts realistic neutrino mixing angles; all utilizing cross couplings between flavons. The annihilation of the domain walls, with proper choice of wall tension and the consequent bias term, leads to a gravitational wave signal that is potentially detectable in near future gravitational wave experiments, and interestingly intersects with the observed Pulsar Timing Array signal.",
-   "date": "2026-01-20",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "SGWBinner release"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
    ]
   },
   {
@@ -10379,66 +10173,6 @@
    "tags": [
     "strings",
     "swampland"
-   ]
-  },
-  {
-   "id": "2512.21392",
-   "recid": "3095770",
-   "arxiv": "2512.21392",
-   "title": "Sensitivity of Weak Lensing Surveys to Gravitational Waves from Inspiraling Supermassive Black Hole Binaries",
-   "authors": [
-    "Tal Adi",
-    "Kris Pardo",
-    "Olivier Doré"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "astro-ph.IM",
-    "gr-qc"
-   ],
-   "abstract": "We explore the sensitivity of weak lensing surveys to gravitational waves (GWs) emitted by inspiraling supermassive black hole binaries (SMBHBs) in the nanohertz to microhertz frequency band, bridging the gap between pulsar timing arrays and space-based interferometers. Building on the formalism for GW-induced shear distortions, we develop a signal-to-noise framework that incorporates survey characteristics such as cadence, angular resolution, and depth. We model the effective galaxy population to evaluate the noise power spectral density and derive characteristic strain sensitivity curves. Applying this framework to both LSST-like and idealized survey configurations, we show that current surveys are limited by angular resolution and measurement noise, while an idealized, cosmic-variance-limited survey could in principle probe this frequency range. We emphasize that such sensitivity requires observational capabilities far beyond those of existing or planned facilities, and our results should be interpreted as an ultimate limit on the information accessible through weak lensing measurements.",
-   "date": "2025-12-24",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "GWTA"
-    }
-   ],
-   "tags": [
-    "GW",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "2512.21234",
-   "recid": "3095604",
-   "arxiv": "2512.21234",
-   "title": "Gravitational open effective field theory of inflation",
-   "authors": [
-    "Perseas Christodoulidis",
-    "Jinn-Ouk Gong"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "astro-ph.CO",
-    "gr-qc"
-   ],
-   "abstract": "We construct a gravitational open extension of the effective field theory of inflation in the Schwinger-Keldysh framework. While physical symmetries allow many open operators in the Schwinger-Keldysh action, most of them overconstrain the equations of motion, yielding inconsistent dynamics. We identify a minimal open operator compatible with propagating scalar and tensor modes and build a local gravitational action, recovering known dissipative models of inflation.",
-   "date": "2025-12-24",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Perseas Christodoulidis"
-    }
-   ],
-   "tags": [
-    "inflation"
    ]
   },
   {
