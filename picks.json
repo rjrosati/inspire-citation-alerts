@@ -1,5 +1,5 @@
 {
- "triaged_through": "2026-12-25T10:30:02+00:00",
+ "triaged_through": "2026-12-26T10:30:02+00:00",
  "items": [
   {
    "id": "2612.41389",
@@ -931,40 +931,6 @@
     {
      "kind": "agent",
      "label": "Cosmological collider search for heavy fermions with chemical potential, computing bispectrum shape and fitting Planck; adjacent non-Gaussianity topic, though single-field.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.23387",
-   "arxiv": "2612.23387",
-   "recid": null,
-   "title": "Observational predictions and constraints for USR in Singular α-Attractor models",
-   "authors": [
-    "Michael Bacchi",
-    "Luiz Filipe Guimarães",
-    "Felipe Tovar Falciano"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph",
-    "hep-th"
-   ],
-   "abstract": "In light of the most recent ACT data release, we study a singular α-attractor model of inflation, compatible with the larger values of the spectral index now favoured by the data, in which a Gaussian bump in the potential induces a phase of ultra slow-roll (USR). The departure from the slow-roll attractor amplifies the scalar power spectrum at small scales, opening the possibility of producing primordial black holes (PBHs) and scalar-induced gravitational waves (SIGWs). USR models are usually explored through benchmark choices of their parameters. Here, instead, we perform a systematic exploration of the parameter space and constrain it with observational data, following the approach previously applied to a multi-field model. We compute the background evolution, the power spectrum and the bispectrum. Then, we impose large-scale constraints at CMB scales, accounting for the uncertainty in the duration of reheating, and constrain the parameter space further with the abundance of PBHs. The models producing a significant enhancement occupy a narrow region of the parameter space, and the constraint on ns dominates the exclusion of models. The dependence on reheating is weaker than in the multi-field case, and the PBH overproduction has less constraining power than in the multi-field case. For the surviving models, we compute the signal-to-noise ratio of the SIGWs and find that a substantial fraction of them can be detected by future interferometers such as LISA, ET and BBO. This shows that the model can satisfy all large- and small-scale constraints while leading to testable predictions.",
-   "date": "2026-12-14",
-   "added": "2026-12-16T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Ultra-slow-roll alpha-attractor with PBH and SIGW constraints plus LISA detectability; single-field, compared with multifield case, so adjacent topic.",
      "score": 2
     }
    ]
@@ -18159,101 +18125,6 @@
     {
      "kind": "agent",
      "label": "YOLO-based automatic time-frequency localization of detector glitches; LIGO-specific, but the glitch-identification method addresses a LISA-relevant data-quality problem.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.16801",
-   "arxiv": "2511.16801",
-   "recid": null,
-   "title": "Numerical tiling-based simulations of decoherence in multifield models of inflation",
-   "authors": [
-    "Johor D. Peñalba Quispitupa",
-    "Guillermo F. Quispe Peña",
-    "Jose T. Galvez Ghersi"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "hep-th",
-    "quant-ph"
-   ],
-   "abstract": "In previous work, we developed a method for computing two-point correlators by decomposing the mode degrees of freedom into fast and slow components. Building on this framework, we present a numerical implementation to study the evolution of primordial scalar perturbations under controlled state deformations induced by the simplest environment corrections from the Lindblad equation. The primary contribution of this work is the development of a numerically stable and flexible framework for implementing open-system effects in inflationary perturbations, rather than the extraction of concrete predictions for the primordial spectrum. Our approach generalizes to an arbitrary number of degrees of freedom and does not rely on the slow-roll approximation. The computational routine is numerically efficient and allows users to configure arbitrary sequences of decoherence events, with full control over their duration, shape, amplitude and effective wavelength range. The resulting outputs are compatible with nonlinear numerical codes, enabling studies of how decoherence effects propagate during reheating.",
-   "date": "2025-11-20",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Builds a numerical Lindblad decoherence framework for perturbations in multifield inflation, generalizing to many fields; the open-system focus is adjacent, not core multifield dynamics.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.16750",
-   "arxiv": "2511.16750",
-   "recid": null,
-   "title": "CLAWDIA: A dictionary learning framework for gravitational-wave data analysis",
-   "authors": [
-    "Miquel Llorens-Monteagudo",
-    "Alejandro Torres-Forné",
-    "José A. Font"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.IM",
-    "gr-qc"
-   ],
-   "abstract": "Deep-learning methods are becoming increasingly important in gravitational-wave data analysis, yet their performance often relies on large training datasets and models whose internal representations are difficult to interpret. Sparse dictionary learning (SDL) offers a complementary approach: it performs well in scarce-data regimes and yields physically interpretable representations of gravitational-wave morphology. Here we present CLAWDIA (Comprehensive Library for the Analysis of Waves via Dictionary-based Algorithms), an open-source Python framework that integrates SDL-based denoising and classification under realistic detector noise. We systematise previously isolated SDL workflows into a unified, modular environment with a consistent, user-friendly interface. The current release provides several time-domain denoising strategies based on LASSO-regularised sparse coding and a classifier based on Low-Rank Shared Dictionary Learning. A companion toolbox, GWADAMA, supports dataset construction and realistic conditioning of real and simulated interferometer data. We demonstrate CLAWDIA's performance by denoising the signal from binary neutron star event GW170817 and by classifying families of instrumental glitches from LIGO's third observing run, highlighting robustness at low signal-to-noise ratios. CLAWDIA is intended as a community-driven, interoperable library extensible to additional tasks, including detection and parameter estimation.",
-   "date": "2025-11-20",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Sparse dictionary learning framework for denoising and glitch classification in GW data; LIGO-focused, but the glitch and denoising methods could transfer to LISA.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.16725",
-   "arxiv": "2511.16725",
-   "recid": null,
-   "title": "Growth of Cosmic Strings with Field-Dependent Tension",
-   "authors": [
-    "Luca Brunelli"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "A novel mechanism to produce a cosmic network of fundamental superstrings based on a time-varying string tension has been recently proposed. It has been found that fundamental superstrings can grow in a kinating background driven by the rolling of the volume modulus of Type IIB string compactifications towards the minimum of its potential. In this talk, I will generalise this analysis using dynamical systems techniques. First, I will analyse the cosmological growth of strings with a field-dependent tension in a Universe filled with a perfect fluid, finding a growth region in the phase space of this system. This machinery is then applied to both fundamental superstrings and effective strings obtained from wrapping $p$-branes on $(p-1)$- dimensional cycles. I will show how cosmological growth can be achieved in both cases not only in kinating backgrounds, but also in scaling fixed points. This talk is based on arXiv:2502.14953.",
-   "date": "2025-11-20",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "cosmology",
-    "strings"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Cosmological growth of superstrings with field-dependent tension driven by a rolling volume modulus in Type IIB compactifications; string cosmology with cosmological statements.",
      "score": 2
     }
    ]
