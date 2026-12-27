@@ -1,5 +1,5 @@
 {
- "triaged_through": "2026-12-26T10:30:02+00:00",
+ "triaged_through": "2026-12-27T10:30:01+00:00",
  "items": [
   {
    "id": "2612.41389",
@@ -18022,110 +18022,6 @@
      "kind": "agent",
      "label": "Two-field sigma-model perturbations through a closed-FRW bounce, with turning cells, curvature-isocurvature transfer and Starobinsky-branch observables, matching core multifield dynamics interests.",
      "score": 3
-    }
-   ]
-  },
-  {
-   "id": "2511.17500",
-   "arxiv": "2511.17500",
-   "recid": null,
-   "title": "How Significant are Cosmological Collider Signals in the Planck Data?",
-   "authors": [
-    "Petar Suman",
-    "Dong-Gang Wang",
-    "Wuhyun Sohn",
-    "James R. Fergusson",
-    "E. P. S. Shellard"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph",
-    "hep-th"
-   ],
-   "abstract": "The search for primordial non-Gaussianities (PNG) is theoretically well motivated but remains observationally challenging. Tight constraints with low significance for the standard non-Gaussian shapes suggest that detection may lie beyond the reach of near-future experiments. However, tests of PNG are highly template-dependent. From a theory perspective, a whole new family of bispectrum shapes arise in the cosmological collider program, with distinct signatures of heavy particles during inflation. In this work, we provide a class of simplified collider templates for these particles that encompasses a broader range of masses, sound speeds, and interactions. We propose that, given the current state of observations, the most effective strategy to search for PNG signals is through orthogonalizing the collider templates, such that they are uncorrelated with the tightly constrained single field predictions. Our results show that removing the single-field contribution enhances the signal across all four templates studied. Using the {\\it Modal} pipeline and \\textit{Planck} CMB data, we perform a systematic parameter scan of the (\\textit{orthogonalized}) collider templates with the most significant result reaching $2.4σ$ for spin-0, after taking into account the look-elsewhere effect; indicative results for spin-1 and spin-2 peak around 2$σ$. These results indicate that, with refined collider templates and improved data analysis strategies, there are credible prospects with forthcoming observations to detect PNG {\\it and also} identify the presence of massive particles during inflation.",
-   "date": "2025-11-21",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Builds orthogonalized cosmological-collider templates for heavy-particle non-Gaussianity and tests them on Planck data; adjacent to multifield non-Gaussianity.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.16879",
-   "arxiv": "2511.16879",
-   "recid": null,
-   "title": "Accelerating parameter estimation for parameterized tests of general relativity with gravitational-wave observations",
-   "authors": [
-    "Dhruv Kumar",
-    "Ish Gupta",
-    "Bangalore Sathyaprakash"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "hep-th"
-   ],
-   "abstract": "Tests of general relativity (GR) with gravitational waves (GWs) introduce additional deviation parameters in the waveform model. The enlarged parameter space makes inference computationally costly, which has so far limited systematic, large-scale studies that are essential to quantify parameter degeneracies, check the effect of waveform systematics, and assess robustness across non-stationary and non-Gaussian noise effects. The need is even sharper for next-generation observatories where signals are longer, signal-to-noise ratios (SNRs) are higher, and likelihood evaluations increase substantially. We address this by applying relative binning to the TIGER framework for parameterized tests of GR. Relative binning replaces dense frequency waveform evaluations with evaluations on adaptively chosen frequency bins, reducing the cost per likelihood call while preserving posterior accuracy. Using simulated binary black hole signals, we demonstrate unbiased recovery for GR-consistent cases and targeted non-GR deviations, and we map how bin resolution controls accuracy, with finer binning primarily required for the $-1$ post-Newtonian term. A high-SNR simulated signal at next-generation sensitivity further shows accurate recovery with tight posteriors. Applied to GW150914 and GW250114, both single and multi-parameter TIGER analyses finish within a day, yielding bounds consistent with GR at 90\\% credibility and in agreement with previous results. Across analyses, the method reduces wall time by factors of $\\mathcal{O}(10)$ to $\\mathcal{O}(100)$, depending on frequency range and binning scheme, without degrading parameter estimation accuracy.",
-   "date": "2025-11-21",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Applies relative binning to accelerate TIGER parameterized GR tests; the likelihood-acceleration method is general and would transfer to LISA analyses.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.16861",
-   "arxiv": "2511.16861",
-   "recid": null,
-   "title": "GSpyNetTreeS: a machine learning solution for glitch localization in time and frequency",
-   "authors": [
-    "Man Leong Chan",
-    "Jess McIver",
-    "Yannick Lecoeuche",
-    "Dhatri Raghunathan",
-    "Sofía Álvarez-López",
-    "Julian Ding",
-    "Annudesh Liyanage",
-    "Raymond Ng"
-   ],
-   "author_count": 9,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.IM",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "Data from ground-based gravitational wave detectors are often contaminated by non-Gaussian instrumental artifacts or detector noise transients. Unbiased source property estimation relies on the ability to correctly identify and characterize these artifacts and remove them if necessary. To this end, the LIGO-Virgo-KAGRA Collaboration has implemented candidate vetting for all significant candidates to identify the presence of artifacts and assess the need for mitigation. The current candidate vetting process requires human experts to identify the frequency ranges and the time windows associated with any data quality issues present. Differences in judgment between human experts may cause inconsistency, making results difficult to reproduce across gravitational wave events. We present GSpyNetTreeS, an extension to GSpyNetTree based on the You Only Look Once algorithm, for the automatic detection, classification, and time-frequency localization of detector noise transients. As a proof of concept, we tested GSpyNetTreeS's performance on the data collected by the LIGO detectors during the third observing run for gravitational waves as well as common detector glitch classes included in GSpyNetTree: Blip, Low frequency blip, Low frequency line and Scratchy. We also demonstrated that GSpyNetTreeS is capable of accurately identifying common glitch classes and capturing the frequency and time information associated with detected detector noise transients, establishing its potential as an automatic event validation tool for LIGO-Virgo-KAGRA's observing runs.",
-   "date": "2025-11-21",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "YOLO-based automatic time-frequency localization of detector glitches; LIGO-specific, but the glitch-identification method addresses a LISA-relevant data-quality problem.",
-     "score": 2
     }
    ]
   },
