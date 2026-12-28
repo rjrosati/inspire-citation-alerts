@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:55:37+00:00",
+ "updated": "2026-12-28T14:36:44+00:00",
  "warnings": [],
  "items": [
   {
@@ -10136,33 +10136,6 @@
    ],
    "abstract": "The conjecture by two of the authors (N.E.M. and S.S.) that a \\cPT-symmetric phase plays a role in understanding singular renormalisation group (RG) flows for a Chern-Simons (CS) gauge theory of axions, has been reexamined and significantly improved. We have used the more complete Wetterich equation, which includes gravitational couplings in a systematic way from the start, to understand the emergence of this phase. The singular structure of the RG flows has persisted on including gravitational-couplings, thereby offering further support to the conjecture that \\cPT -symmetric phases of (repulsive) gravity characterise string-effective CS gravitational theories, where the axion is the massless string-model independent axion, which can also play a role of a totally-antisymmetric torsion degree of freedom. This has suggested a novel interpretation of the currently observed acceleration of the expansion of the Universe in terms of such a phase at large (cosmological) scales.",
    "date": "2025-12-29",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.22694",
-   "recid": "3096074",
-   "arxiv": "2512.22694",
-   "title": "The species scale and the refined TCC bounds",
-   "authors": [
-    "Ahmad. Moradpouri"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "hep-th"
-   ],
-   "abstract": "The species scale $Λ_s$, is the energy scale at which quantum corrections to Einstein's theory of gravity become significant. In many cases, this scale corresponds to the string mass scale, or the higher-dimensional Planck scale, which can be much lower than the Planck scale in the weak coupling limit. In this note, we explore two variants of the trans-Planckian censorship conjecture (TCC), which we refer to as the refined TCC conjectures. These versions are related to the species scale as a new cutoff in quantum gravity, and we study whether stringy or quantum modes remain stringy or quantum and never exceed the Hubble horizon. The refined TCCs predict a shorter lifetime for de-Sitter spacetime and impose a bound on the cosmological constant. We also show that one of these conjectures violates some decelerating expansions as opposed to the standard TCC bound. We present supporting evidence for the refined TCCs where its consequences are compatible with other swampland results. The most clear consequence of it is the lower bound for $|\\frac{Λ'_s}{Λ_s}|>\\frac{1}{\\sqrt{(d-1)(d-2)}}$ which is expected from other swampland criteria. Furthermore, it is argued that both the TCC and the refined TCC are incompatible with the big-bang singularity. Therefore, if the TCC and the refined TCC hold, the big-bang singularity must be ruled out. In scenarios such as string gas cosmology, where the TCC is realized, the spacetime background remains completely regular. In addition to this line of reasoning, we argue for a lower bound on the $\\frac{d(1/H)}{dt}$ which excludes the de-Sitter spacetime, which is a regular spacetime.",
-   "date": "2025-12-27",
    "added": "2026-11-16T17:04:01+00:00",
    "why": [
     {
