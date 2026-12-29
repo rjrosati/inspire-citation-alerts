@@ -1,6 +1,132 @@
 {
- "triaged_through": "2026-12-28T10:30:02+00:00",
+ "triaged_through": "2026-12-29T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.45278",
+   "arxiv": "2612.45278",
+   "recid": null,
+   "title": "Search for a Gravitational-Wave Background with Gaia DR4 Quasar Epoch Astrometry",
+   "authors": [
+    "Pedro Bautista Navarro",
+    "Carlo R. Contaldi",
+    "Giorgio Mentasti",
+    "Andrea Mitridate",
+    "David Wright"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.GA"
+   ],
+   "abstract": "Astrometric surveys provide a probe of the nanohertz gravitational-wave spectrum that is complementary to pulsar timing arrays. In this work, we perform the first search for a stationary, isotropic and unpolarized gravitational-wave background (GWB) in the epoch astrometry of Gaia Data Release 4 (DR4). Previous astrometric searches relied on quasar proper motions, i.e. the linear motion of the sources fitted over the observing span $T$, which restricts their sensitivity to $f\\lesssim1/T\\simeq6$ nHz. We analyze the time series of $1.2\\times10^{8}$ along-scan position measurements of $1.67\\times10^{6}$ quasars of the Gaia-CRF4, which extends the sensitivity to higher frequencies. After marginalizing over instrumental errors common to all quasars, we find no evidence for a GWB, and we place upper limits on its spectrum between $6$ and $150$ nHz. For a power-law spectrum with $α_{\\rm gwb}=-2/3$, we find $A_{\\rm gwb}<8.2\\times10^{-12}$ at $95\\%$ credibility. Although not yet competitive with pulsar timing arrays, these are the first astrometric constraints on a GWB above $1/T$, and for $α_{\\rm gwb}\\gtrsim-0.3$ they are tighter than those obtained from the Gaia-CRF4 quasar proper motions.",
+   "date": "2026-12-28",
+   "added": "2026-12-29T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Searches Gaia DR4 quasar epoch astrometry for a nanohertz gravitational-wave background, a core non-pulsar tracking method of detection.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.44964",
+   "arxiv": "2612.44964",
+   "recid": null,
+   "title": "Inflationary Bispectrum with a Massive Triangle Loop",
+   "authors": [
+    "Zhong-Zhi Xianyu",
+    "Xing-Bo Yuan",
+    "Jiaju Zang"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "We derive the analytical solution to the inflaton bispectrum mediated by a massive scalar triangle as an explicit series that converges throughout the physical momentum region. In the squeezed region with one soft and two hard momenta, the series is a double expansion in the soft momentum and the magnitude difference between the two hard momenta. Remarkably, at each fixed order in soft momentum, the coefficient is always a polynomial in hard momentum difference. For the oscillatory signal, the series coefficients are available in closed form to all orders, while for the smooth background, the coefficients can be mechanically generated with a set of algebraic recursions. The solution is computed by analytically continuing the standard Schwinger-Keldysh integrals to Euclidean Anti-de Sitter space.",
+   "date": "2026-12-28",
+   "added": "2026-12-29T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives an analytic inflaton bispectrum from a massive scalar triangle loop, squarely a cosmological collider signal calculation.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.44578",
+   "arxiv": "2612.44578",
+   "recid": null,
+   "title": "Probing Cosmic Topology with the Stochastic Gravitational-Wave Background: Discrete Spectra,Cubic Selection Rules, and Pulsar-Timing-Array Projection",
+   "authors": [
+    "Li-e Qiang",
+    "Peng Xu"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "abstract": "Compact spatial topology restricts tensor eigenmodes in a Friedmann-Lemaître-Robertson-Walker universe and can leave signatures in the stochastic gravitational-wave background (SGWB). We develop a compact-space tensor-mode treatment for the cubic 3-torus $T^3$, with the 3-sphere $S^3$ as a maximally symmetric comparison. Recovering the flat continuum limit for the polarization-summed dimensionless primordial tensor power requires each compact state to carry $2π^2/K^3$; for $S^3$, the transverse-traceless tensor-Laplacian eigenvalue $q_n^2=(n^2-3)/R^2$ differs from the dynamical wavenumber $K_n^2=(n^2-1)/R^2$ that determines the line frequency and transfer function. A standard high-frequency transfer envelope gives an approximately constant flat reference in $Ω_{\\rm GW}(f)$ for radiation-entry modes. For an equal-sided $T^3$, complete $O_h$ orbits with group-invariant mean weights yield an exact selection rule for the fixed-orientation, orbit-averaged intensity template: $\\bar a_{\\ell m}$, and hence $C_\\ell^{\\rm tpl}$, vanish for $\\ell=1,2,3,5,7,9,\\ldots$. The centered ensemble covariance and realization-dependent angular power $\\widehat C_\\ell$ need not vanish at these multipoles. Allowed template amplitudes depend on shell and frequency window, not symmetry alone. We project the cubic template into pulsar-timing-array response space in the Earth-term approximation. For $L=28\\,{\\rm Gpc}$ and the five lowest Fourier bins of a 16.03-yr data set, a finite-bin estimate gives $ε_4\\leq1.29\\times10^{-8}$, while a conditional fixed-effective-noise forecast for the 67-pulsar NANOGrav configuration gives the mode-optimized envelope $ρ_4<4.40\\times10^{-16}$ in the center-frequency Earth-term model. The exact cubic mean-template rule thereby defines a low-dimensional topology channel, while the benchmark places its fiducial primordial amplitude far below present sensitivity.",
+   "date": "2026-12-28",
+   "added": "2026-12-29T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives cosmic-topology selection rules for stochastic background anisotropies and projects them into pulsar-timing response space, an adjacent PTA background analysis.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.43543",
+   "arxiv": "2612.43543",
+   "recid": null,
+   "title": "Four questions for a frontier de Sitter vacuum",
+   "authors": [
+    "Omer Guleryuz"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "abstract": "De Luca, Silverstein and Torroba recently proposed a metastable de Sitter vacuum of M theory with an explicit potential. We ask four questions about it. Is the vacuum isolated? It is not. We find de Sitter minima of this potential for 18,379 choices of the fluxes, certify each minimum by a computer-assisted proof, and prove that only finitely many choices are possible. A scaling law explains the size of this family and how small the vacuum energy can become. How much may the potential change? Every continuous correction below 900 parts per million of the local Casimir energy leaves a de Sitter minimum in a closed region around the vacuum. How does the vacuum decay? Topology does not protect the magnetic field on the $E_8$ wall, and a Wilson line lets it unwind through a bubble with an action of $8\\times10^{17}$. The M5-branes that lead from the vacuum to other members of the family have actions near $10^{30}$, and the fastest of them removes eleven units of flux at once. Is the vacuum a counterexample to the de Sitter conjecture? It is a candidate, and we identify what has to be established first.",
+   "date": "2026-12-27",
+   "added": "2026-12-29T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "strings",
+    "swampland"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Certifies many M-theory de Sitter minima, studies decay and confronts the de Sitter conjecture; string de Sitter construction with cosmological relevance.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.41389",
    "arxiv": "2612.41389",
@@ -17994,34 +18120,6 @@
      "kind": "agent",
      "label": "Constrains cosmological-collider bispectra with Planck CMB data via separable approximations; primordial non-Gaussianity from heavy-field effects, an adjacent topic.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.18522",
-   "arxiv": "2511.18522",
-   "recid": null,
-   "title": "Covariant Two-Field Perturbations Through a Curvature-Driven Bounce in Closed FRW Cosmology",
-   "authors": [
-    "Oleksandr Kravchenko"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "gr-qc"
-   ],
-   "abstract": "We study perturbations through a locally non-singular bounce in a closed ($K=+1$) FRW universe with a regularised two-field sigma model. Positive curvature drives the bounce in General Relativity without NEC violation; the expanding branch approaches Starobinsky inflation and yields the standard leading slow-roll observables at $N=60$. In the exact fiducial reduced-scalar calculation, kinetic and gradient coefficients remain positive on the declared harmonic-time grid and tensor characteristics are luminal; a wall-free homogeneous-shear scan establishes only sampled robustness. We integrate the scalar sector in two field-space representations of the comoving curvature perturbation, both in Newtonian gauge, with an algebraic Gordon-Wands projection as a third reconstruction: across 64 turning cells the maximum cross-representation residual is $5.6\\times10^{-10}$, and across $H=0$ the Einstein-constraint, tolerance-refinement and DOP853-Radau diagnostics stay at the $10^{-8}$-$10^{-12}$ level. On the fiducial no-turn trajectory we derive and integrate the exact finite-harmonic closed-$S^3$ reduced scalar action, propagating two canonically normalised finite-time states without claiming a unique asymptotic vacuum. This gives an early-plateau tensor-to-scalar ratio $r_{\\ell=60}=1.73\\times10^{-6}$ (state range $[1.62,1.73]\\times10^{-6}$), distinct from the observable-pivot prediction $r\\simeq3.1\\times10^{-3}$, and an entropy-to-curvature power ratio $0.983$ at $\\ell=60$ (state range $[0.896,0.983]$), which is spectator power rather than a transfer coefficient or an isocurvature fraction. At the lowest harmonics the two states span $n_s^{\\rm curv}\\in[0.86,4.17]$; state sensitivity and cosmic variance preclude a likelihood claim. The work establishes a fully specified finite-grid perturbative continuation through a curvature-driven bounce, not a proof of past geodesic completeness.",
-   "date": "2025-11-23",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Two-field sigma-model perturbations through a closed-FRW bounce, with turning cells, curvature-isocurvature transfer and Starobinsky-branch observables, matching core multifield dynamics interests.",
-     "score": 3
     }
    ]
   },
