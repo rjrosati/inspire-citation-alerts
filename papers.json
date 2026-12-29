@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28T14:36:44+00:00",
+ "updated": "2026-12-29T13:45:23+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.43543",
+   "recid": "3248477",
+   "arxiv": "2612.43543",
+   "title": "Four questions for a frontier de Sitter vacuum",
+   "authors": [
+    "Omer Guleryuz"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "abstract": "De Luca, Silverstein and Torroba recently proposed a metastable de Sitter vacuum of M theory with an explicit potential. We ask four questions about it. Is the vacuum isolated? It is not. We find de Sitter minima of this potential for 18,379 choices of the fluxes, certify each minimum by a computer-assisted proof, and prove that only finitely many choices are possible. A scaling law explains the size of this family and how small the vacuum energy can become. How much may the potential change? Every continuous correction below 900 parts per million of the local Casimir energy leaves a de Sitter minimum in a closed region around the vacuum. How does the vacuum decay? Topology does not protect the magnetic field on the $E_8$ wall, and a Wilson line lets it unwind through a bubble with an action of $8\\times10^{17}$. The M5-branes that lead from the vacuum to other members of the family have actions near $10^{30}$, and the fastest of them removes eleven units of flux at once. Is the vacuum a counterexample to the de Sitter conjecture? It is a candidate, and we identify what has to be established first.",
+   "date": "2026-12-27",
+   "added": "2026-12-29T13:45:23+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.39898",
    "recid": "3247976",
