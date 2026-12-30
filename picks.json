@@ -1,6 +1,128 @@
 {
- "triaged_through": "2026-12-29T10:30:02+00:00",
+ "triaged_through": "2026-12-30T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.47074",
+   "arxiv": "2612.47074",
+   "recid": null,
+   "title": "Finite-distance overlap reduction functions for astrometry and pulsar timing in an isotropic gravitational-wave background",
+   "authors": [
+    "Kun Zhou",
+    "Jin Li"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc"
+   ],
+   "abstract": "We derive the first unified real-space closed forms for astrometric and timing--astrometric overlap reduction functions at arbitrary angles and finite distances, retaining all star and pulsar terms. For an isotropic, parity-even background of luminal waves, the 24 timing, astrometric, and mixed kernels reduce by symmetry to 21 expressions with five elementary and five exponential-integral terms. Let $a_i=2πf L_i/c$. As sources recede at fixed $r=a_v/a_u>0$ and angle $0<γ<π$, the mixed scalar interference kernel grows logarithmically for a longitudinal redshift but tends to $\\sinγ/(12\\sqrt2)$ for a longitudinal deflection. At equal distances, emission coherence and overlap of enhanced longitudinal responses span angles of order $a_u^{-1}$ and $a_u^{-1/2}$, respectively. At fixed transverse phase $2\\sqrt{a_u a_v}\\sin(γ/2)>0$, reversing a finite radial phase difference $a_v-a_u$ preserves separation in wavelengths but conjugates the limiting tensor and breathing kernels for timing and for mixed correlations divided by $\\sinγ$. At fixed $r$ the longitudinal mixed peak grows as $\\sqrt{a_u}$ while its normalized height vanishes. After linearizing at nonzero separation, let $a_u\\to\\infty$ with $a_u(1-\\cosγ)\\toτ_0<\\infty$. The normalized longitudinal astrometric correlation approaches unity, yet only this sector retains a positive great-circle deflection difference kernel for $(r,τ_0)\\ne(1,0)$. For equal distances and $0<γ=o(a_u^{-1})$, the fixed-angle approximation underestimates the nonzero breathing contribution to the separation-change spectrum by a fraction approaching $3/8$. Piecewise evaluation meets an absolute tolerance of $10^{-10}$ in all 182 tests. After setup the median single-thread speedup over sky quadrature is 6.49.",
+   "date": "2026-12-29",
+   "added": "2026-12-30T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives finite-distance overlap reduction functions for astrometry and pulsar timing, an analysis method for stochastic backgrounds that also touches timing-based detection.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.46778",
+   "arxiv": "2612.46778",
+   "recid": null,
+   "title": "Spotlights in the sky: a transdimensional Gaussian-Beam framework for mapping the Gravitational Wave Background with Pulsar Timing Arrays",
+   "authors": [
+    "Kushagra N. Nag",
+    "Nihan S. Pol"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "abstract": "Characterizing anisotropy in the gravitational Wave background (GWB) is crucial for understanding its physical origin. Current pulsar timing array (PTA) anisotropy searches typically employ fixed basis decompositions with a priori truncation, imposing an angular resolution that is not adapted to the information content of the PTA data. We present a data-driven approach to GWB map making using a transdimensional Gaussian beam framework, in which the resolution, strength, location, and number of anisotropic structures are inferred directly from the data. Through injection-recovery studies with both idealized and realistic PTA simulations, we demonstrate that the framework reliably recovers anisotropic signals while allowing the data to determine the appropriate model complexity and angular resolution. We also demonstrate the sensitivity of model selection to the choice of a Signal-to-Noise ratio prior, while showing that the reconstructed angular power distribution remains robust. Our transdimensional Bayesian framework jointly enables parameter estimation and model selection, while null-hypothesis testing provides an independent assessment of detection significance.",
+   "date": "2026-12-29",
+   "added": "2026-12-30T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Introduces transdimensional Gaussian-beam mapping of background anisotropy with pulsar timing arrays, a sampling method transferable to LISA.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.46595",
+   "arxiv": "2612.46595",
+   "recid": null,
+   "title": "Optimal Statistic for Searching for Alternative Polarizations in Pulsar Timing Arrays: Distribution and Significance",
+   "authors": [
+    "Yu Hu",
+    "Ji-Ming Yu",
+    "Cheng-Gang Shao"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "abstract": "Pulsar timing arrays are capable of detecting nanohertz stochastic gravitational-wave backgrounds (SGWBs) and offer a direct test of gravitational-wave polarizations beyond general relativity. The spatial correlation patterns corresponding to these polarizations serve as the primary signature for identifying them within PTA data. However, even disregarding the influence of noise, the measured correlation will deviate from theoretical curves due to the cosmic variance arising from the stochastic nature of the SGWB. In this work, we investigate the significance of the frequentist approach to searching for alternative polarizations and the impact of cosmic variance upon it. We first derived the single-component optimal statistics in the whitened frequency domain, encompassing both the standard estimator and the minimum-variance estimator that accounts for signal-induced cosmic variance. Since the OS estimators are quadratic forms in a zero-mean Gaussian vector, they follow exact generalized chi-square distributions under the null hypothesis, which determines the frequentist statistical significance for searching for alternative polarizations. Its long tail implies that the significance associated with a high signal-to-noise ratio is overestimated when compared to a Gaussian distribution. The same signal-to-noise ratio value for different polarizations corresponds to different levels of significance. On the other hand, in the presence of a signal, the cosmic variance of the SGWB itself causes the chi-squared distribution of the statistic to be broader than expected. To enable quantitative assessment of the significance of various polarizations within an SGWB signal, we formulate exact $p$-values, false alarm rates, and detection rates calibrated to each polarization.",
+   "date": "2026-12-29",
+   "added": "2026-12-30T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Derives optimal-statistic null distributions and cosmic-variance effects for stochastic background polarization searches, an adjacent pulsar-timing analysis method.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.45415",
+   "arxiv": "2612.45415",
+   "recid": null,
+   "title": "Quantum gravity despite ghosts?",
+   "authors": [
+    "Alessandro Strumia"
+   ],
+   "author_count": 1,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "abstract": "Four-derivative gravity is a renormalizable theory of quantum gravity, but contains a massive spin-2 ghost. We show that ghosts (classical or quantum) become problematic when degenerate with normal particles, and that this degeneracy is unavoidable in relativistic quantum field theories. We find that the problem at degeneracy is not solved by known attempts to make sense of ghosts: negative energy, indefinite norm, positivized PT norm, norm operator, Lee--Wick, fakeons. For fakeons, the open question was what happens if a collider produces one on-shell. We find that a fakeon then behaves as a Lee--Wick resonance, dynamically acquiring an arrow of time opposite to that of normal particles, while ghost pairs remain virtual, as demanded by unitarity. We expected to show that all attempts fail, but this fakeon/Lee--Wick hybrid survived: each half provides what the other was missing. We compute its cosmological collider signals, finding sensible corrections to the bispectrum and trispectrum of Einstein gravity.",
+   "date": "2026-12-28",
+   "added": "2026-12-30T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Examines ghosts in four-derivative gravity and computes cosmological collider bispectrum and trispectrum signals, touching an adjacent topic significantly.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.45278",
    "arxiv": "2612.45278",
@@ -93,36 +215,6 @@
     {
      "kind": "agent",
      "label": "Derives cosmic-topology selection rules for stochastic background anisotropies and projects them into pulsar-timing response space, an adjacent PTA background analysis.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.43543",
-   "arxiv": "2612.43543",
-   "recid": null,
-   "title": "Four questions for a frontier de Sitter vacuum",
-   "authors": [
-    "Omer Guleryuz"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "hep-ph"
-   ],
-   "abstract": "De Luca, Silverstein and Torroba recently proposed a metastable de Sitter vacuum of M theory with an explicit potential. We ask four questions about it. Is the vacuum isolated? It is not. We find de Sitter minima of this potential for 18,379 choices of the fluxes, certify each minimum by a computer-assisted proof, and prove that only finitely many choices are possible. A scaling law explains the size of this family and how small the vacuum energy can become. How much may the potential change? Every continuous correction below 900 parts per million of the local Casimir energy leaves a de Sitter minimum in a closed region around the vacuum. How does the vacuum decay? Topology does not protect the magnetic field on the $E_8$ wall, and a Wilson line lets it unwind through a bubble with an action of $8\\times10^{17}$. The M5-branes that lead from the vacuum to other members of the family have actions near $10^{30}$, and the fastest of them removes eleven units of flux at once. Is the vacuum a counterexample to the de Sitter conjecture? It is a candidate, and we identify what has to be established first.",
-   "date": "2026-12-27",
-   "added": "2026-12-29T10:30:02+00:00",
-   "tags": [
-    "cosmology",
-    "strings",
-    "swampland"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Certifies many M-theory de Sitter minima, studies decay and confronts the de Sitter conjecture; string de Sitter construction with cosmological relevance.",
      "score": 2
     }
    ]
@@ -18016,109 +18108,6 @@
     {
      "kind": "agent",
      "label": "Extends PTtools to temperature- and phase-dependent sound speed for first-order phase transition GW spectra, explicitly aimed at LISA pipeline use; adjacent cosmological GW source.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.19610",
-   "arxiv": "2511.19610",
-   "recid": null,
-   "title": "Effect of Moduli Redefinitions on Fibre Inflation",
-   "authors": [
-    "Dibya Chakraborty",
-    "Mishaal Hai",
-    "Sayeda Tashnuba Jahan",
-    "Ahmed Rakin Kamal",
-    "Md Shaikot Jahan Shuvo"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "In this paper, we have discovered a new avenue of fibre inflation in perturbative large volume scenario (pLVS) due to the redefinition of the base modulus. pLVS offers a novel regime where large volume of the internal space is guaranteed without the need of non-perturbative effects. In this setup, we study the possibility where a base redefinition allows to assess different versions of fibre inflation whose spectral index aligns with Atacama Cosmology Telescope (ACT) data and produces tensor-to-scalar ratio in the range $0.008\\lesssim r\\lesssim 0.01$ in different setups we have considered. The leading order flat direction - which in our case is the fibre modulus - is lifted with the combinations of string loop corrections, leading order $α^{\\prime 3}$$R^4$-correction, higher derivative $F^{4}$ corrections as well as our new ingredient redefinition of the modulus. Since recent Dark Energy Spectroscopic Instrument (DESI) results appear to favour a dynamical explanation for late-time acceleration over a simple cosmological constant, exploring quintessence offers a more suitable approach. In this lore, we also examine the quintessence sector to complete our model and account for both early- and late-time cosmic acceleration. In this framework, the poly-instanton correction generates a potential along the axionic directions, and we find that the resulting quintessence behaviour and the subsequent cosmological predictions about dark matter closely resemble the predictions of the original fibre inflation scenario studied earlier.",
-   "date": "2025-11-24",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "inflation",
-    "strings"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "String fibre inflation in perturbative large-volume scenario with moduli redefinition, ACT-compatible predictions and quintessence; string inflation making cosmological statements, no multifield dynamics.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.19590",
-   "arxiv": "2511.19590",
-   "recid": null,
-   "title": "Searching Stochastic Gravitational Wave Background Landscape Across Frequency Bands",
-   "authors": [
-    "Yunjia Bao",
-    "Tore Boybeyi",
-    "Vuk Mandic",
-    "Lian-Tao Wang"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "astro-ph.HE",
-    "hep-ph"
-   ],
-   "abstract": "Gravitational wave (GW) astrophysics is entering a multi-band era with upcoming GW detectors, enabling detailed mapping of the stochastic GW background across vast frequencies. We highlight this potential via a new physics scenario: hybrid topological defects from a two-step phase transition separated by inflation. We develop a general pipeline to analyze experimental exclusions and apply it to this model. The model offers a possible explanation of the pulsar timing array signal at low frequencies, and future experiments (LISA/Cosmic Explorer/Einstein Telescope) will confirm or rule it out via the higher-frequency probes, showcasing the power of multi-band constraints.",
-   "date": "2025-11-24",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "cosmology"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Builds a pipeline testing a cosmological SGWB from hybrid defects after inflation against PTA and LISA/multi-band exclusions, a spectral forecast for LISA.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.19179",
-   "arxiv": "2511.19179",
-   "recid": null,
-   "title": "Separating the Inseparable: Constraining Arbitrary Primordial Bispectra with Cosmic Microwave Background Data",
-   "authors": [
-    "Oliver H. E. Philcox",
-    "Kunhao Zhong",
-    "Salvatore Samuele Sirletti"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph",
-    "hep-th"
-   ],
-   "abstract": "To efficiently probe primordial non-Gaussianity using Cosmic Microwave Background (CMB) data, we require theoretical predictions that are factorizable, \\textit{i.e.}\\ those whose kinematic dependence can be separated. This property does not hold for many models, hindering their application to data. In this work, we introduce a general framework for constructing separable approximations to primordial bispectra, enabling direct CMB constraints on arbitrary models including those computed using numerical tools. In contrast to other approaches such as modal decompositions, we learn the basis functions directly from the data, allowing high-fidelity representations with just a handful of terms. This is practically implemented using machine-learning techniques, utilizing neural network basis functions and a loss function designed to mimic the CMB cosine similarity. We validate our pipeline using a variety of input bispectra, demonstrating that the approximations are $>99.5\\%$ correlated with the truth with just three terms. By incorporating the neural basis into the \\textsc{PolySpec} code, we derive KSW-type CMB estimators, which reproduce local- and equilateral-type non-Gaussianity to within $0.1σ$. As a proof-of-concept, we constrain two inflationary bispectra from the `cosmological collider' scenario; these feature an additional strongly-mixed particle sector and cannot be computed analytically. By combining the numerical predictions from \\textsc{CosmoFlow} with our factorizable approach (with just three terms), we place novel constraints on the collider models using \\textit{Planck} PR4 data, finding no detection of non-Gaussianity. Our method facilitates detailed studies of the inflationary paradigm, connecting modern theoretical tools with high-resolution observational data.",
-   "date": "2025-11-24",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "cosmology",
-    "inflation"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Constrains cosmological-collider bispectra with Planck CMB data via separable approximations; primordial non-Gaussianity from heavy-field effects, an adjacent topic.",
      "score": 2
     }
    ]
