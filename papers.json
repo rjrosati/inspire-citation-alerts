@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-29T13:45:23+00:00",
+ "updated": "2026-12-30T12:58:28+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.45438",
+   "recid": "3248995",
+   "arxiv": "2612.45438",
+   "title": "Time Delays, Causality and Self-Duality in Nonlinear Electrodynamics",
+   "authors": [
+    "Sera Cremonini",
+    "Mohammad Moezzi"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "abstract": "To explore how classical scattering observables constrain effective field theories (EFTs), we study the propagation of light in the field of a charged source in four-dimensional nonlinear electrodynamics, for Lagrangians that depend algebraically on the field strength. Working at fixed charge in the geometric optics approximation, we compute the time delay, deflection angle and radial transit delay for each polarization, and identify sufficient conditions for all three to be non-negative. We apply our results to a parity-invariant bottom-up EFT through eight-derivative order, and ask to what extent causality and electric-magnetic self-duality constrain its Wilson coefficients. We compare with Born-Infeld theory, where they are fixed by the UV completion. We show that discrete self-duality suffices to determine the first subleading corrections to the time delays from the leading ones. Continuous self-duality further fixes the signs of both six-derivative couplings, independently of causality, and leads to an exact cancellation between the nonlinear correction to the electric field of the source and the next-order optical response, leaving only the contribution from the probe trajectory. Finally, we show that a simple combination of the time delay and deflection angle gives access to the six-derivative couplings of a generic EFT, while in continuously self-dual theories the helicity-flip probability is sensitive to the first possible departure from Born-Infeld theory, at eight-derivative order.",
+   "date": "2026-12-28",
+   "added": "2026-12-30T12:58:28+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.43543",
    "recid": "3248477",
@@ -2172,7 +2201,7 @@
    "id": "2611.22647",
    "recid": "3230348",
    "arxiv": "2611.22647",
-   "title": "Inflation with an Exponential Power-Law Potential:Analytical Slow-Roll Relations, Branch Dynamics, and Conditional Reheating Matching",
+   "title": "Inflation with an Exponential Power-Law Potential: Analytical Slow-Roll Relations, Branch Dynamics, and Conditional Reheating Matching",
    "authors": [
     "Feyzollah Younesizadeh",
     "Younes Younesizadeh",
@@ -10144,36 +10173,6 @@
    "tags": [
     "GW",
     "data analysis"
-   ]
-  },
-  {
-   "id": "2512.23376",
-   "recid": "3096159",
-   "arxiv": "2512.23376",
-   "title": "The axion coupling accelerates the Universe through PT-symmetric phases",
-   "authors": [
-    "Leqian Chen",
-    "Nick E. Mavromatos",
-    "Sarben Sarkar"
-   ],
-   "author_count": 3,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "hep-th"
-   ],
-   "abstract": "The conjecture by two of the authors (N.E.M. and S.S.) that a \\cPT-symmetric phase plays a role in understanding singular renormalisation group (RG) flows for a Chern-Simons (CS) gauge theory of axions, has been reexamined and significantly improved. We have used the more complete Wetterich equation, which includes gravitational couplings in a systematic way from the start, to understand the emergence of this phase. The singular structure of the RG flows has persisted on including gravitational-couplings, thereby offering further support to the conjecture that \\cPT -symmetric phases of (repulsive) gravity characterise string-effective CS gravitational theories, where the axion is the massless string-model independent axion, which can also play a role of a totally-antisymmetric torsion degree of freedom. This has suggested a novel interpretation of the currently observed acceleration of the expansion of the Universe in terms of such a phase at large (cosmological) scales.",
-   "date": "2025-12-29",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
    ]
   },
   {
