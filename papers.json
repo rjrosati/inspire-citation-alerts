@@ -1,7 +1,130 @@
 {
- "updated": "2026-12-30T12:58:28+00:00",
+ "updated": "2026-12-31T13:17:44+00:00",
  "warnings": [],
  "items": [
+  {
+   "id": "2612.48286",
+   "recid": "3249558",
+   "arxiv": "2612.48286",
+   "title": "Combined bosonic and fermionic T-duality of type II superstring with $θ,\\barθ$-dependent Rarita-Schwinger fields: a Swampland perspective",
+   "authors": [
+    "S. Dedić",
+    "B. Nikolić",
+    "D. Obrić"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-th"
+   ],
+   "abstract": "What happens to superstring T-duality and emergent non-geometric superspace when target-space background fields are lifted off the on-shell supergravity equations of motion into the String Swampland? We address this question for the pure spinor type II superstring in the presence of Rarita-Schwinger gravitino fields depending linearly on the fermionic coordinates $θ^α$ and $\\barθ^α$, keeping all constant background components unconstrained. Applying the generalized Buscher procedure along both sequential duality paths, we prove that bosonic and fermionic T-dualities still commute and yield a unique non-local dual theory. At the canonical level, however, departing from on-shell supergravity vacua leaves sharp algebraic signatures alongside bosonic-coordinate-proportional fermionic non-anticommutativity. In particular, unconstrained gravitino couplings trigger anomalous winding-mode brackets and a new Grassmann-odd nonassociative sector that vanishes identically on the String Landscape.",
+   "date": "2026-12-30",
+   "added": "2026-12-31T13:17:44+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Palti swampland review"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
+  {
+   "id": "2612.48853",
+   "recid": "3249493",
+   "arxiv": "2612.48853",
+   "title": "PTA-informed predictions of new physics at higher frequencies",
+   "authors": [
+    "Jeremy M. Wachter",
+    "Matthew C. Lombardo"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "abstract": "We show how using prior distributions informed by pulsar timing array datasets enables more accurate reconstructions of gravitational-wave backgrounds (GWBs) produced by new physics sources at higher frequencies. Informed priors allow us to break degeneracies in the reconstructed parameter-space, so long as the injected parameters are reasonably near to the most-likely region of the prior distributions and the resulting signal is above the instrumental noise floor. We apply this technique to forecasts of GWBs from stable cosmic strings, collapsing domain walls, and first-order phase transitions, using public NANOGrav 15-year datasets, as seen in the LISA band. Domain walls illustrate how informed priors may be effectively used; cosmic strings illustrate a case where informed priors make little impact on reconstructability; and phase transitions are used to test pitfalls in the approach.",
+   "date": "2026-12-30",
+   "added": "2026-12-31T13:17:44+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "SGWBinner release"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.47235",
+   "recid": "3249347",
+   "arxiv": "2612.47235",
+   "title": "Identifying Pre-BBN Kination with Cosmic-String Gravitational Waves: From LISA to LISA--ET",
+   "authors": [
+    "Marco Chianese",
+    "Satyabrata Datta",
+    "Gennaro Miele",
+    "Rome Samanta",
+    "Ninetta Saviano"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "abstract": "The pre-Big Bang Nucleosynthesis (BBN) expansion history remains only weakly constrained. Using gravitational waves from cosmic strings, we test whether radiation domination holds against an early kination epoch through Bayesian model selection, while marginalizing over instrumental noise and astrophysical foregrounds. We find that the Laser Interferometer Space Antenna (LISA) alone can identify kination only within a limited region of parameter space, most notably when the transition occurs close to BBN. By combining observations from LISA and the Einstein Telescope (ET), we leverage the kination-induced enhancement at higher frequencies, thereby enlarging the identifiable region and improving the reconstruction of both the string tension and the transition temperature compared with either detector acting alone. Overall, our results demonstrate how multiband gravitational-wave spectroscopy provides a powerful probe of nonstandard pre-BBN expansion histories.",
+   "date": "2026-12-29",
+   "added": "2026-12-31T13:17:44+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "SGWBinner release"
+    }
+   ],
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ]
+  },
+  {
+   "id": "2612.48654",
+   "recid": "3249629",
+   "arxiv": "2612.48654",
+   "title": "The good, the bad, and the naked: 2.0",
+   "authors": [
+    "Elias Kiritsis",
+    "José Manuel Penín"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "abstract": "Gubser's criteria for the holographic acceptability of gravitational singularities in Einstein-scalar theories are revisited. This extends the analysis to backgrounds with nontrivial blackening functions, curved spatial slicings and scalar potentials with exponential asymptotics. The interplay between higher-dimensional regularity, the severity of the singularities and the computability of linearized holographic correlation functions is carefully established and studied. Gubser's criteria on ''good'' singularities are generalized and the full space of singular solutions is mapped. The connection between higher-dimensional smoothness and the local Friedrichs prescription for regular spherical uplifts is established. Finally, the inclusion of flux is shown to allow for uplifts with finite asymptotic curvature invariants beyond the conventional Gubser bound. Our results provide a refinement of the criteria for holographic acceptability, highlighting the role of higher-dimensional geometry in determining the computability of physical observables in singular backgrounds.",
+   "date": "2026-12-16",
+   "added": "2026-12-31T13:17:44+00:00",
+   "why": [
+    {
+     "kind": "cites",
+     "label": "Swampland"
+    }
+   ],
+   "tags": [
+    "strings",
+    "swampland"
+   ]
+  },
   {
    "id": "2612.45438",
    "recid": "3248995",
@@ -10111,67 +10234,6 @@
    "tags": [
     "GW",
     "LISA",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "inspire:3125267",
-   "recid": "3125267",
-   "arxiv": null,
-   "title": "Conditional Cosmological Recurrence in Finite Hilbert Spaces and Holographic Bounds Within Causal Patches",
-   "authors": [
-    "Nikolaos Chronis",
-    "Nikolaos Sifakis"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [],
-   "abstract": "A conditional framework of $Conditional~ Cosmological~ Recurrence$ (CCR) is introduced, as follows: if a causal patch admits a finite operational Hilbert space dimension $D$ (as motivated by holographic and entropy bounds), then unitary quantum dynamics guarantee almost-periodic evolution, leading to recurrences. The central contribution is the explicit formulation of a micro-to-macro bridge, as follows: (i) finite regions discretize field modes; (ii) gravitational bounds cap entropy and energy; and (iii) the number of accessible states is finite, yielding CCR. The analysis differentiates global microstate recurrences (with double-exponential timescales in $S_\\text{max}$) from operationally relevant coarse-grained returns (exponential in subsystem entropy), with conservative timescale estimates. For predictivity in eternally inflating settings, a causal-diamond measure with xerographic typicality and a single no-Boltzmann-brain constraint is employed, thereby avoiding volume-weighting pathologies. The scope is $explicitly~ conditional$: if future quantum gravity demonstrates $D=\\infty$ for causal patches, CCR is falsified.",
-   "date": "2025-12-30",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Swampland"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2512.24055",
-   "recid": "3096476",
-   "arxiv": "2512.24055",
-   "title": "Kinematic Anisotropies in PTA Observations: Analytical Toolkit",
-   "authors": [
-    "Maximilian Blümke",
-    "Kai Schmitz",
-    "Tobias Schröder",
-    "Deepali Agarwal",
-    "Joseph D. Romano"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "astro-ph.HE",
-    "astro-ph.IM",
-    "hep-ph"
-   ],
-   "abstract": "The reported evidence for an isotropic gravitational-wave background (GWB) from pulsar timing array (PTA) collaborations has motivated searches for extrinsic and intrinsic anisotropies. Kinematic anisotropies may arise as a consequence of a boosted observer moving with respect to the frame in which the GWB appears isotropic. In this work, we present an analytical toolbox to describe the effects of kinematic anisotropies on the overlap reduction function. Our analytical results differ from previous findings at the quadrupole order and are detailed in three appendices. For the first time, we also derive the corresponding auto-correlation using two approaches, taking the pulsar distances to be infinite or finite, respectively. Our formulas can be used in forecasts or Bayesian analysis pipelines.",
-   "date": "2025-12-30",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "author",
-     "label": "Joseph Romano"
-    }
-   ],
-   "tags": [
-    "GW",
     "data analysis"
    ]
   },
