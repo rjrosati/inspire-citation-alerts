@@ -1,6 +1,209 @@
 {
- "triaged_through": "2026-12-30T10:30:02+00:00",
+ "triaged_through": "2026-12-31T10:30:02+00:00",
  "items": [
+  {
+   "id": "2612.49064",
+   "arxiv": "2612.49064",
+   "recid": null,
+   "title": "Gravitational waves from phase transitions: what can simulations teach us?",
+   "authors": [
+    "Juan P. Garcés",
+    "Maya Hager",
+    "David J. Weir"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-lat"
+   ],
+   "abstract": "These lecture notes are based on a four-day lecture series (originally titled \"Primordial sources of gravitational waves: what can simulations teach us?\") given by David J. Weir at the 56th Heidelberg Physics Graduate Days and written by Juan P. Garcés and Maya Hager. We first discuss how to determine the dynamics of phase transitions using Monte Carlo simulations, and then how to describe the evolution of bubble walls and the associated gravitational wave production via \"real-time\" simulations. In addition, recent results on the production of gravitational waves sourced by first-order phase transitions are discussed, as well as specifics of the upcoming LISA experiment and the corresponding prospects for gravitational wave detection. Finally, hands-on worksheets are provided in which simulations are carried out for representative toy models.",
+   "date": "2026-12-30",
+   "added": "2026-12-31T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Lecture notes on simulating first-order phase transitions and their gravitational waves, including LISA detection prospects, an adjacent topic.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.48853",
+   "arxiv": "2612.48853",
+   "recid": null,
+   "title": "PTA-informed predictions of new physics at higher frequencies",
+   "authors": [
+    "Jeremy M. Wachter",
+    "Matthew C. Lombardo"
+   ],
+   "author_count": 2,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "abstract": "We show how using prior distributions informed by pulsar timing array datasets enables more accurate reconstructions of gravitational-wave backgrounds (GWBs) produced by new physics sources at higher frequencies. Informed priors allow us to break degeneracies in the reconstructed parameter-space, so long as the injected parameters are reasonably near to the most-likely region of the prior distributions and the resulting signal is above the instrumental noise floor. We apply this technique to forecasts of GWBs from stable cosmic strings, collapsing domain walls, and first-order phase transitions, using public NANOGrav 15-year datasets, as seen in the LISA band. Domain walls illustrate how informed priors may be effectively used; cosmic strings illustrate a case where informed priors make little impact on reconstructability; and phase transitions are used to test pitfalls in the approach.",
+   "date": "2026-12-30",
+   "added": "2026-12-31T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "PTAs",
+    "cosmology",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Forecasts LISA reconstruction of cosmic-string, domain-wall and phase-transition backgrounds using PTA-informed priors, directly addressing SGWB spectral reconstruction.",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "2612.48569",
+   "arxiv": "2612.48569",
+   "recid": null,
+   "title": "Limits on Detecting Hellings-Downs Correlations with Gamma-Ray Pulsars",
+   "authors": [
+    "Jianli Zhang",
+    "Yunlong Zhang",
+    "Ran Duan"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO"
+   ],
+   "abstract": "Can gamma rays reveal Hellings-Downs correlations? Timing 24 pulsars with Fermi for 18.1 yr sets a 95% credible upper limit on strain $A<3.53\\times10^{-15}$ at $1 \\mathrm{yr}^{-1}$ for $h_c\\propto f^{-2/3}$ and $\\log_{10}A$ uniform on $[-20,-10]$. We simulate an isotropic Gaussian gravitational-wave background on the first 12 harmonics at $A=3.1\\times10^{-15}$, the upper end of the NANOGrav 15 yr 90% interval. With known timing, a quadratic test finds the pattern in 19.47% of trials and gives 5% false alarms for independent signals of equal power. At this rate, no phase test exceeds 30.85% power.",
+   "date": "2026-12-30",
+   "added": "2026-12-31T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "PTAs",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Sets Fermi gamma-ray pulsar timing limits and simulates Hellings-Downs detection power, a timing-array analysis of stochastic backgrounds using pulsars.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.48375",
+   "arxiv": "2612.48375",
+   "recid": null,
+   "title": "Bootstrapping tensor non-Gaussianities from massive spinning fields during inflation",
+   "authors": [
+    "Carlos Duaso-Pueyo",
+    "Kaiyuan Fan",
+    "Xin-Chen He",
+    "Dong-Gang Wang"
+   ],
+   "author_count": 4,
+   "collaborations": [],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "abstract": "Cosmological correlators carry informative fingerprints of new physics in the high energy environment of the primordial Universe. In this paper, we present a systematic study of non-Gaussianities with primordial gravitational waves arising from the exchange of massive spinning particles during inflation, namely the scalar-scalar-tensor, scalar-tensor-tensor, and tensor-tensor-tensor bispectra. Using the bootstrap approach, we classify the characteristic cosmological collider signals in these primordial bispectra and derive their full analytic shape functions for any kinematics. Concretely, we consider boost-breaking interactions among the inflaton, graviton and a massive field with arbitrary spin in de Sitter, and allow the three fields to have their own sound speeds. To account for this, we derive a generalized three-point scalar seed function and examine its analytic structure. Then, starting from this scalar seed, we use spin-raising and weight-shifting operators to compute the aforementioned tensor bispectra from spinning exchanges. We find that the scalar-scalar-tensor and scalar-tensor-tensor bispectra can reach potentially observable sizes, with rich structures in the squeezed-limit oscillations and angular dependence that encode the mass and spin of the exchanged particle, whereas the tensor-tensor-tensor bispectrum remains suppressed. Our results provide a classification of tensor non-Gaussianities in cosmological collider physics and identify their detectability in CMB B-mode experiments.",
+   "date": "2026-12-30",
+   "added": "2026-12-31T10:30:02+00:00",
+   "tags": [
+    "cosmology",
+    "inflation"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Bootstraps tensor bispectra from massive spinning exchange with varying sound speeds, squarely cosmological collider physics with CMB B-mode prospects.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.47235",
+   "arxiv": "2612.47235",
+   "recid": null,
+   "title": "Identifying Pre-BBN Kination with Cosmic-String Gravitational Waves: From LISA to LISA--ET",
+   "authors": [
+    "Marco Chianese",
+    "Satyabrata Datta",
+    "Gennaro Miele",
+    "Rome Samanta",
+    "Ninetta Saviano"
+   ],
+   "author_count": 5,
+   "collaborations": [],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "abstract": "The pre-Big Bang Nucleosynthesis (BBN) expansion history remains only weakly constrained. Using gravitational waves from cosmic strings, we test whether radiation domination holds against an early kination epoch through Bayesian model selection, while marginalizing over instrumental noise and astrophysical foregrounds. We find that the Laser Interferometer Space Antenna (LISA) alone can identify kination only within a limited region of parameter space, most notably when the transition occurs close to BBN. By combining observations from LISA and the Einstein Telescope (ET), we leverage the kination-induced enhancement at higher frequencies, thereby enlarging the identifiable region and improving the reconstruction of both the string tension and the transition temperature compared with either detector acting alone. Overall, our results demonstrate how multiband gravitational-wave spectroscopy provides a powerful probe of nonstandard pre-BBN expansion histories.",
+   "date": "2026-12-29",
+   "added": "2026-12-31T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "cosmology"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Bayesian LISA and Einstein Telescope forecast for detecting early kination via cosmic-string backgrounds, marginalising over noise and astrophysical foregrounds.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "2612.47196",
+   "arxiv": "2612.47196",
+   "recid": null,
+   "title": "Rapid Gravitational-Wave Inference with Batched Parallel Tempering",
+   "authors": [
+    "Hengyu Wu",
+    "Tonghua Liu",
+    "Cheng-Gang Shao",
+    "Shuo Cao",
+    "Bing Sun",
+    "Marek Biesiada",
+    "Kai Liao"
+   ],
+   "author_count": 7,
+   "collaborations": [],
+   "categories": [
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "abstract": "Updates to waveform models or detector calibration can shift the inferred masses and spins of merging black holes. Distinguishing such shifts from Monte Carlo fluctuations requires repeated analyses that can take hours each. Using a multicore processor and a single consumer-grade graphics processing unit (GPU), we reanalyzed five binary black hole mergers in under two hours. These include the two loudest of the 161 new candidates in the Gravitational-Wave Transient Catalog (GWTC-5.0). Gravitational-Wave Parallel Tempering with CUDA (GWPT-CUDA) batches likelihood evaluations across temperatures and jointly samples source and calibration parameters. The processor generates waveforms in parallel, while native CUDA kernels evaluate the network likelihood over the full analysis frequency grid. For 15 source parameters per event, we normalize absolute differences from catalog values by the corresponding 90\\% credible interval width in the catalog. The median normalized differences are 0.78\\% for posterior medians and 1.12\\% for interval widths.",
+   "date": "2026-12-29",
+   "added": "2026-12-31T10:30:02+00:00",
+   "tags": [
+    "GW",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Introduces GPU-batched parallel tempering for fast binary black hole inference with calibration parameters; a sampling method that could transfer to LISA.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.47074",
    "arxiv": "2612.47074",
@@ -18078,36 +18281,6 @@
     {
      "kind": "agent",
      "label": "Dark-bubble string-theory construction of positive cosmological constant with cosmological predictions including early inflation from radiation; a string de Sitter model with cosmological statements.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.20436",
-   "arxiv": "2511.20436",
-   "recid": null,
-   "title": "The effect of sound speed on the gravitational wave spectrum of first order phase transitions in the early universe",
-   "authors": [
-    "Mika Mäki"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "hep-ph"
-   ],
-   "abstract": "Gravitational waves from first-order phase transitions are a promising probe of physics beyond the Standard Model, as many extensions of the standard model result in first-order phase transitions in the early universe, from which the resulting gravitational waves could be detectable with the upcoming Laser Interferometer Space Antenna (LISA). The properties of the phase transition and the resulting gravitational wave spectrum are determined by five key parameters: the nucleation temperature $T_n$, phase transition strength at the nucleation temperature $α_n$, bubble wall speed $v_\\text{wall}$, transition rate $β$ and the sound speed $c_s$. Of these, the sound speed $c_s$ is determined by the equation of state $p(T,φ)$. In most studies, the plasma of the early universe has been assumed to be ultrarelativistic and therefore following the bag equation of state with $c_s = \\frac{1}{\\sqrt{3}}$. In this thesis, the PTtools simulation framework for first-order phase transitions, based on the Sound Shell Model, has been extended to include support for arbitrary equations of state and therefore for a temperature- and phase-dependent sound speed $c_s(T,φ)$. The thesis also functions as a reference manual for PTtools. The framework has been tested with the constant sound speed model, in which the sound speed is a different constant in each phase. The sound speed has been shown to have a significant effect on the resulting gravitational wave spectrum, especially when changing the sound speed results in a change in the type of the solution. This has laid the groundwork for simulating cosmological phase transitions with realistic equations of state. This will result in in gravitational wave spectra that can be used in the LISA data analysis pipeline to search for the existence and parameters of a first-order phase transition in the early universe.",
-   "date": "2025-11-25",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "cosmology"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Extends PTtools to temperature- and phase-dependent sound speed for first-order phase transition GW spectra, explicitly aimed at LISA pipeline use; adjacent cosmological GW source.",
      "score": 2
     }
    ]
