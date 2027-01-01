@@ -1,6 +1,38 @@
 {
- "triaged_through": "2026-12-31T10:30:02+00:00",
+ "triaged_through": "2027-01-01T10:30:01+00:00",
  "items": [
+  {
+   "id": "2612.50154",
+   "arxiv": "2612.50154",
+   "recid": null,
+   "title": "Caustic magnification and the identification of gravitational-wave lensing",
+   "authors": [
+    "Yu Shi",
+    "Sheng Long",
+    "Jiliang Jing"
+   ],
+   "author_count": 3,
+   "collaborations": [],
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "abstract": "Gravitational-wave lensing by galaxy clusters can lift distant millihertz binaries above threshold, yet strong magnification does not guarantee that lensing can be recognized in the waveform. We examine how well local caustic theory predicts both detectability and lensing identification. Near ordinary cusps, we show that the same reduced fourth derivative of the Fermat potential controls cusp formation and physical diffraction widths. In a fold perturbed by a Gaussian random potential at fixed tidal variance, this coupling causes higher detection thresholds to select larger scales that produce fewer but brighter cusps. Tests in a reconstructed cluster lens indicate that the quartic approximation predicts the total local recovery area far more accurately than it predicts which individual sources cross threshold. In a four-year LISA simulation near one cusp, we find that a bright triplet makes a distant binary detectable across a continuous source region, while its short delays mask lensing over the narrow inspiral band. Adding a fourth image outside the triplet exposes lensing across that region at fixed signal-to-noise ratio for any constant phase offset. At the central source and physical phase, it also markedly raises the fraction of noisy trials exceeding a fixed Bayesian evidence threshold. Our analysis further reveals that destructive interference after unlensed fitting allows a weak companion to lower the minimum residual initially, yet we prove that every threshold across a finite range still admits a unique critical amplitude. These results show that detecting a distant binary and recognizing its lensing can probe matter in different regions of the lens.",
+   "date": "2026-12-31",
+   "added": "2027-01-01T10:30:01+00:00",
+   "tags": [
+    "GW",
+    "LISA",
+    "data analysis"
+   ],
+   "why": [
+    {
+     "kind": "agent",
+     "label": "Simulates four years of LISA data with Bayesian evidence tests for identifying caustic lensing of binaries, touching LISA analysis beyond the core topics.",
+     "score": 2
+    }
+   ]
+  },
   {
    "id": "2612.49064",
    "arxiv": "2612.49064",
@@ -31,40 +63,6 @@
      "kind": "agent",
      "label": "Lecture notes on simulating first-order phase transitions and their gravitational waves, including LISA detection prospects, an adjacent topic.",
      "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.48853",
-   "arxiv": "2612.48853",
-   "recid": null,
-   "title": "PTA-informed predictions of new physics at higher frequencies",
-   "authors": [
-    "Jeremy M. Wachter",
-    "Matthew C. Lombardo"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "gr-qc",
-    "astro-ph.CO",
-    "astro-ph.IM"
-   ],
-   "abstract": "We show how using prior distributions informed by pulsar timing array datasets enables more accurate reconstructions of gravitational-wave backgrounds (GWBs) produced by new physics sources at higher frequencies. Informed priors allow us to break degeneracies in the reconstructed parameter-space, so long as the injected parameters are reasonably near to the most-likely region of the prior distributions and the resulting signal is above the instrumental noise floor. We apply this technique to forecasts of GWBs from stable cosmic strings, collapsing domain walls, and first-order phase transitions, using public NANOGrav 15-year datasets, as seen in the LISA band. Domain walls illustrate how informed priors may be effectively used; cosmic strings illustrate a case where informed priors make little impact on reconstructability; and phase transitions are used to test pitfalls in the approach.",
-   "date": "2026-12-30",
-   "added": "2026-12-31T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "PTAs",
-    "cosmology",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Forecasts LISA reconstruction of cosmic-string, domain-wall and phase-transition backgrounds using PTA-informed priors, directly addressing SGWB spectral reconstruction.",
-     "score": 3
     }
    ]
   },
@@ -130,41 +128,6 @@
     {
      "kind": "agent",
      "label": "Bootstraps tensor bispectra from massive spinning exchange with varying sound speeds, squarely cosmological collider physics with CMB B-mode prospects.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2612.47235",
-   "arxiv": "2612.47235",
-   "recid": null,
-   "title": "Identifying Pre-BBN Kination with Cosmic-String Gravitational Waves: From LISA to LISA--ET",
-   "authors": [
-    "Marco Chianese",
-    "Satyabrata Datta",
-    "Gennaro Miele",
-    "Rome Samanta",
-    "Ninetta Saviano"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "hep-ph",
-    "astro-ph.CO",
-    "gr-qc"
-   ],
-   "abstract": "The pre-Big Bang Nucleosynthesis (BBN) expansion history remains only weakly constrained. Using gravitational waves from cosmic strings, we test whether radiation domination holds against an early kination epoch through Bayesian model selection, while marginalizing over instrumental noise and astrophysical foregrounds. We find that the Laser Interferometer Space Antenna (LISA) alone can identify kination only within a limited region of parameter space, most notably when the transition occurs close to BBN. By combining observations from LISA and the Einstein Telescope (ET), we leverage the kination-induced enhancement at higher frequencies, thereby enlarging the identifiable region and improving the reconstruction of both the string tension and the transition temperature compared with either detector acting alone. Overall, our results demonstrate how multiband gravitational-wave spectroscopy provides a powerful probe of nonstandard pre-BBN expansion histories.",
-   "date": "2026-12-29",
-   "added": "2026-12-31T10:30:02+00:00",
-   "tags": [
-    "GW",
-    "LISA",
-    "cosmology"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Bayesian LISA and Einstein Telescope forecast for detecting early kination via cosmic-string backgrounds, marginalising over noise and astrophysical foregrounds.",
      "score": 2
     }
    ]
@@ -18182,105 +18145,6 @@
     {
      "kind": "agent",
      "label": "Tests time-domain Gaussian-process kernels for chromatic noise in NANOGrav PTA data; a noise-modelling method that could transfer to LISA.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.21933",
-   "arxiv": "2511.21933",
-   "recid": null,
-   "title": "Data span and frequency coverage requirements for robust detection and inference in PTAs: A case study with EPTA DR2",
-   "authors": [
-    "Irene Ferranti",
-    "Mikel Falxa",
-    "Federico Fantoccoli",
-    "Alberto Sesana",
-    "Golam Mohiuddin Shaifullah"
-   ],
-   "author_count": 5,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.HE",
-    "astro-ph.CO",
-    "astro-ph.IM"
-   ],
-   "abstract": "Pulsar Timing Arrays (PTAs) are approaching the sensitivity required for a $5σ$ detection of the nanohertz stochastic gravitational-wave background (GWB). This makes it crucial to deeply understand the behaviour of our analysis pipelines. A counterintuitive feature of the European Pulsar Timing Array (EPTA) second data release is that restricting the dataset to the last 10.3 years (DR2new) increases the inferred GWB significance from $\\leq2σ$ for the full 25-year dataset (DR2full) to $\\geq3.5σ$. We investigate whether this behaviour indicates an anomaly or is a possible outcome of the pipeline. Using realistic, DR2-like simulations with varying timespans, we find that the first 10 years contribute little to the GWB evidence due to their limited frequency coverage. This produces substantial overlap between the HD S/N distributions of DR2full and DR2new. Random noise fluctuations therefore yield a higher GWB evidence in DR2new than in DR2full in $15\\%$ of cases. Furthermore, $5\\%$ of simulations match the HD S/N of the real data, indicating that the observed behaviour is consistent with being a $\\sim2σ$ outcome due to noise fluctuations. Regardless of significance, DR2new simulations introduce biases in the GWB parameter estimation due to spectral leakage effects that are ignored in standard analyses and which flatten the inferred spectrum. Including leakage removes these biases, demonstrating the reliability of DR2new when the signal is properly modelled. Furthermore, we demonstrate that combining EPTA DR2full with long-baseline data from NANOGrav and PPTA, as well as low-frequency data from LOFAR and NenuFAR, significantly enhances GWB evidence and parameter accuracy. Finally, we examine the impact of the observation timespan and find that short-baseline datasets introduce strong amplitude biases and are ineffective at constraining the GWB.",
-   "date": "2025-11-26",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Tests EPTA DR2 data-span and frequency coverage effects on PTA stochastic GW background evidence and spectral-leakage bias; methods relevant to background analysis.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.21488",
-   "arxiv": "2511.21488",
-   "recid": null,
-   "title": "Bayesian analysis of the complex singlet model with phase transition gravitational waves",
-   "authors": [
-    "Qingyuan Liang",
-    "Ligong Bian",
-    "Huai-Ke Guo",
-    "Yongcheng Wu"
-   ],
-   "author_count": 4,
-   "collaborations": [],
-   "categories": [
-    "hep-ph",
-    "astro-ph.HE",
-    "gr-qc"
-   ],
-   "abstract": "We explore the prospects of probing the complex singlet extension of the Standard Model (CxSM) with gravitational waves from the electroweak phase transition. The study establishes a connection of the scalar potential parameters, the thermodynamic properties of the phase transition, with the directly measured stochastic gravitational-wave background in the presence of astrophysical background and foreground. Considering the space-based gravitational-wave detector Taiji, we construct a frequency-domain likelihood that incorporates instrumental and astrophysical noises, and we perform both Fisher-matrix forecasts and Bayesian nested sampling analysis. The comparison of these two approaches demonstrates consistent parameter recovery and highlights the sensitivity of Taiji to millihertz gravitational-wave signals. We further propagate the inferred constraints on the gravitational-wave spectrum back to the underlying CxSM parameters, obtaining meaningful limits on the Higgs self-couplings. The results emphasize the complementarity between gravitational-wave observations and collider measurements, showing that future missions such as Taiji can serve as a powerful probe of electroweak-scale new physics and the dynamical origin of the Higgs sector.",
-   "date": "2025-11-26",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Taiji SGWB forecast from a phase-transition source with a frequency-domain likelihood including astrophysical foreground and Bayesian nested sampling; parametric template, not template-free.",
-     "score": 2
-    }
-   ]
-  },
-  {
-   "id": "2511.21362",
-   "arxiv": "2511.21362",
-   "recid": null,
-   "title": "Weak gravity at micron scales from dark bubble cosmology and its cosmological consequences",
-   "authors": [
-    "Ulf Danielsson",
-    "Suvendu Giri"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th",
-    "astro-ph.CO",
-    "gr-qc",
-    "hep-ph"
-   ],
-   "abstract": "The dark bubble model makes a positive cosmological constant natural in string theory, and predicts several new physical phenomena within reach in the near future. In this paper we study the experimental consequences of the model for the strength of gravity at scales of order $10^{-5}$m. Contrary to other models of gravity involving extra dimensions, the dark bubble model predicts gravity to become weaker rather than stronger at small scales, compared to Newtonian gravity. In particular, we provide explicit predictions of measurable deviations using table top experiments. We also show how the same effect reduces the effective force of gravity at high energy densities in cosmology, leading to a period of early inflation without the need for anything beyond radiation. We also discuss the quantum origin of the universe with a 5D black hole acting as a catalyst for the nucleation of the dark bubble and how it accounts for the present matter content in the universe. This leads to a prediction of $Ω_c \\approx 5\\times 10^{-4}$ for a positive curvature of the universe, suggesting an explanation of the why-now-problem of the cosmological constant. We end by speculating on how to incorporate AdS black shells as black hole mimickers within the dark bubble model.",
-   "date": "2025-11-26",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "cosmology",
-    "strings"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Dark-bubble string-theory construction of positive cosmological constant with cosmological predictions including early inflation from radiation; a string de Sitter model with cosmological statements.",
      "score": 2
     }
    ]
