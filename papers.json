@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:17:44+00:00",
+ "updated": "2027-01-01T13:49:27+00:00",
  "warnings": [],
  "items": [
   {
@@ -10167,63 +10167,6 @@
    "categories": [],
    "abstract": "This thesis develops and applies diagnostic frameworks to place constraints on a broad class of theories beyond General Relativity utilizing gravitational wave probes across a hierarchy of physical scales.At the level of perturbation theory, the tidal response of black holes is investigated in the presence of additional degrees of freedom. By extending the formalism to include non-minimally coupled vector-tensor ﬁelds, we demonstrate the existence of hidden underlying symmetries, oﬀering novel use cases for future Earth-based detection eﬀorts.Transitioning to galactic scales, our attention is turned to the Stochastic Gravitational Wave Background within the nano-Hertz frequency band, a regime typically accessible to Pulsar Timing Array experiments. The impact of gravitational wave dispersion on the spectral shape of the background is analyzed, establishing a methodology to place constraints on modiﬁed gravity theories using future timing datasets.On cosmological scales, the generation of second-order induced gravitational waves via inﬂationary magnetogenesis is examined. We demonstrate that deviations from the traditional slow-roll paradigm may induce signiﬁcant enhancements to the gravitational wave energy density, serving as a unique probe of the early Universe’s equation of state.Collectively, this work seeks to highlight the necessity of a multi-band approach to con-straining new models of General Relativity synthesizing constraints from source dynamics, propagation, and primordial initial conditions.",
    "date": "2026-01-01",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "SGWBinner release"
-    }
-   ],
-   "tags": [
-    "GW",
-    "LISA",
-    "data analysis"
-   ]
-  },
-  {
-   "id": "2512.24697",
-   "recid": "3096553",
-   "arxiv": "2512.24697",
-   "title": "Non-SUSY DW's in ISO(7) gauged supergravity",
-   "authors": [
-    "Nathan Bagshaw",
-    "Giuseppe Dibitetto"
-   ],
-   "author_count": 2,
-   "collaborations": [],
-   "categories": [
-    "hep-th"
-   ],
-   "abstract": "We consider 4D maximal $\\mathrm{ISO}(7)$ gauged supergravity, which is known to arise from a consistent truncation of massive IIA supergravity on a six-sphere. Within its $\\mathrm{SU}(3)$ invariant sector, the theory is known to possess eight AdS vacua, preserving various amounts of residual supersymmetry and bosonic symmetry. By making use of fake supergravity and the Hamilton-Jacobi formalism, we find novel non-supersymmetric domain walls (DW) interpolating between different pairs of AdS extrema. We conclude by discussing some holographically relevant quantities such as the free energy and the anomalous dimensions of the operators triggering the dual RG flows.",
-   "date": "2025-12-31",
-   "added": "2026-11-16T17:04:01+00:00",
-   "why": [
-    {
-     "kind": "cites",
-     "label": "Palti swampland review"
-    }
-   ],
-   "tags": [
-    "strings",
-    "swampland"
-   ]
-  },
-  {
-   "id": "2602.02861",
-   "recid": "3111043",
-   "arxiv": "2602.02861",
-   "title": "Probing beyond the Standard Model with gravitational waves from phase transitions",
-   "authors": [
-    "Chiara Caprini"
-   ],
-   "author_count": 1,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.CO",
-    "hep-ph"
-   ],
-   "abstract": "This review article is based on a seminar presented at the Higgs pairs workshop 2025. Stochastic gravitational wave backgrounds can serve as probe of the diverse phenomenology encountered in beyond-Standard-Model scenarios featuring phase transitions in the early Universe. Focussing on gravitational wave production from first-order phase transitions, we present the main results of a recent analysis by the LISA Cosmology Working Group concerning the detectability of such signals with LISA. Strong degeneracies, both among the parameters controlling the phase transition and between these and the parameters of the beyond-Standard-Model scenario underlying the phase transition, complicate the reconstruction of the model from a potential signal. Nonetheless, once a specific scenario is assumed, LISA observations can supply constraints possibly complementary to those obtainable from present and future particle colliders.",
-   "date": "2025-12-31",
    "added": "2026-11-16T17:04:01+00:00",
    "why": [
     {
