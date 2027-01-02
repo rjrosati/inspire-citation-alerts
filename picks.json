@@ -1,5 +1,5 @@
 {
- "triaged_through": "2027-01-01T10:30:01+00:00",
+ "triaged_through": "2027-01-02T10:30:02+00:00",
  "items": [
   {
    "id": "2612.50154",
@@ -18109,43 +18109,6 @@
      "kind": "agent",
      "label": "Shows resonant multi-field inflation dynamics produce small-scale curvature perturbations, PBHs, and induced GWs with explicit LISA detectability forecasts.",
      "score": 3
-    }
-   ]
-  },
-  {
-   "id": "2511.22597",
-   "arxiv": "2511.22597",
-   "recid": null,
-   "title": "The NANOGrav 12.5-year Data Set: Chromatic Noise Characterization & Mitigation with Time-Domain Kernels",
-   "authors": [
-    "Jeffrey S. Hazboun",
-    "Joseph Simon",
-    "Jeremy Baier",
-    "Bjorn Larsen",
-    "Daniel J. Oliver",
-    "Paul T. Baker",
-    "Bence Bécsy",
-    "Siyuan Chen"
-   ],
-   "author_count": 67,
-   "collaborations": [],
-   "categories": [
-    "astro-ph.IM",
-    "astro-ph.HE",
-    "gr-qc"
-   ],
-   "abstract": "Pulsar timing arrays (PTAs) have recently entered the detection era, quickly moving beyond the goal of simply improving sensitivity at the lowest frequencies for the sake of observing the stochastic gravitational wave background (GWB), and focusing on its accurate spectral characterization. While all PTA collaborations around the world use Fourier-domain Gaussian processes to model the GWB and intrinsic long time-correlated (red) noise, techniques to model the time-correlated radio frequency-dependent (chromatic) processes have varied from collaboration to collaboration. Here we test a new class of models for PTA data, Gaussian processes based on time-domain kernels that model the statistics of the chromatic processes starting from the covariance matrix. As we will show, these models can be effectively equivalent to Fourier-domain models in mitigating chromatic noise. This work presents a method for Bayesian model selection across the various choices of kernel as well as deterministic chromatic models for non-stationary chromatic events and the solar wind. As PTAs turn towards high frequency (>1/yr) sensitivity, the size of the basis used to model these processes will need to increase, and these time-domain models present some computational efficiencies compared to Fourier-domain models.",
-   "date": "2025-11-27",
-   "added": "2026-11-17T07:43:17+00:00",
-   "tags": [
-    "GW",
-    "data analysis"
-   ],
-   "why": [
-    {
-     "kind": "agent",
-     "label": "Tests time-domain Gaussian-process kernels for chromatic noise in NANOGrav PTA data; a noise-modelling method that could transfer to LISA.",
-     "score": 2
     }
    ]
   },
